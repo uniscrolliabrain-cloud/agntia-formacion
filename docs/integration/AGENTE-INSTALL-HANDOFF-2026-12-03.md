@@ -30,3 +30,11 @@ Codex: realiza P0 primero y contrasta README con código; no dupliques paquetes,
 ### Empaquetado y rollback
 
 Construir el paquete declarativo con `npm pack ./integration/agente-module --ignore-scripts`. En el macroturno de verificación, instalar el tarball en un consumidor temporal e importar `@agntia-install/agntia-formacion`. Para revertir el ensayo, quitar la dependencia y restaurar el lockfile desde el punto de partida del consumidor. Los artefactos de servicio usan sus mecanismos nativos. La huella SHA-256 identifica bytes y requiere cotejo con procedencia fiable antes de instalar.
+
+## Macroturno de verificación · 2026-12-03
+
+- **GO condicionado · declaración.** Paquete declarativo validado en consumidor aislado.
+- Base de campaña en GitHub: `0c90d84cf2600d973aac73c97d0681208760712a`.
+- Evidencia común: Empaquetado npm del módulo declarativo, instalación offline en un consumidor temporal, importación ESM, estados deshabilitados, huellas reproducibles con ficheros sintéticos, rechazo de entradas inválidas y retirada del paquete comprobados.
+- Pendiente: Fijar los contratos de SOP y LMS antes de incorporar ejecución.
+- La calificación corresponde al alcance indicado. La integración con el registro y las autorizaciones de agente queda pendiente. Sin cambios de estado en el host, conectores reales ni despliegue.
