@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "agntia-formacion",
+  "domain": "formacion",
+  "version": "0.1.0",
+  "kind": "declaration",
+  "state": "DECLARED",
+  "enabled": false,
+  "artifacts": [],
+  "sopReferences": [
+    "docs/README.md",
+    "docs/campaigns/35-sdk-typescript-hono-y-tools.md",
+    "docs/campaigns/36-bridge-de-agente-y-eventos.md"
+  ],
+  "capabilitySources": [
+    "docs/01-producto.md"
+  ],
+  "capabilities": [],
+  "connectors": [
+    {
+      "category": "LMS",
+      "state": "DECLARED",
+      "enabled": false
+    }
+  ]
+}
