@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-015",
+  "serie": "gestoria",
+  "bloque": "Contabilidad",
+  "capacidad": "gestoria.contabilidad.presupuesto_desviacion",
+  "capacidad_titulo": "Desviacion presupuestaria",
+  "resumen_capacidad": "Compara presupuestado y real por partidas.",
+  "area": "contabilidad",
+  "tema": "contabilidad",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Desviación presupuestaria",
+  "gancho": "¿Qué partida se te fue de las manos?",
+  "ensena": "Compara lo presupuestado con lo real por partidas. Ves dónde te desvías y cuánto.",
+  "demo": "«Compara el presupuesto con lo real por partidas».",
+  "texto_pantalla": [
+    "Presupuesto frente a real",
+    "Por partidas",
+    "Dónde te desvías"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "budget chart",
+    "finance spreadsheet",
+    "business planning"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

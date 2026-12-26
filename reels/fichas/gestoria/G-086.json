@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-086",
+  "serie": "gestoria",
+  "bloque": "VeriFactu",
+  "capacidad": "gestoria.verifactu.registro_alta",
+  "capacidad_titulo": "Registro de alta VeriFactu",
+  "resumen_capacidad": "Construye un RegistroAlta completo con huella y encadenamiento.",
+  "area": "verifactu",
+  "tema": "verifactu",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Registro de alta VeriFactu",
+  "gancho": "Un alta VeriFactu completa.",
+  "ensena": "Construye un registro de alta con su huella y su encadenamiento. No firma ni envía: deja el registro preparado.",
+  "demo": "«Construye el registro de alta de esta factura».",
+  "texto_pantalla": [
+    "Registro de alta",
+    "Huella y encadenamiento",
+    "Listo para revisar"
+  ],
+  "publico": "autónomos y pymes con obligación VeriFactu",
+  "cta": "Prepara tu VeriFactu con Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "invoice document",
+    "barcode",
+    "computer accounting"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

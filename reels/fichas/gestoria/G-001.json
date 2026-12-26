@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-001",
+  "serie": "gestoria",
+  "bloque": "Facturación y cobros",
+  "capacidad": "gestoria.cliente.ficha",
+  "capacidad_titulo": "Ficha resumida de cliente",
+  "resumen_capacidad": "Resume borradores y operaciones de un cliente a partir de datos locales.",
+  "area": "facturacion",
+  "tema": "cliente",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Ficha resumida de cliente",
+  "gancho": "Tu cliente, en una sola ficha.",
+  "ensena": "Agntia reúne los borradores y las operaciones de un cliente en una ficha corta. Dejas de abrir cinco pantallas.",
+  "demo": "Pide a Agntia: «Resume la ficha del cliente de ejemplo».",
+  "texto_pantalla": [
+    "Tu cliente en una ficha",
+    "Borradores y operaciones",
+    "Solo lectura"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide esta revisión en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "small office desk",
+    "paperwork folder",
+    "laptop spreadsheet"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

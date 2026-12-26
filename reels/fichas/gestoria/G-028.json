@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-028",
+  "serie": "gestoria",
+  "bloque": "Facturación y cobros",
+  "capacidad": "gestoria.factura.borradores_listar",
+  "capacidad_titulo": "Listar borradores de factura",
+  "resumen_capacidad": "Lista los borradores economicos guardados de la empresa.",
+  "area": "facturacion",
+  "tema": "factura",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Listar borradores de factura",
+  "gancho": "Tus facturas a medio hacer, a la vista.",
+  "ensena": "Lista los borradores guardados de la empresa. Ves qué está pendiente sin revisar carpeta por carpeta.",
+  "demo": "«Lista los borradores de factura que tengo».",
+  "texto_pantalla": [
+    "Borradores guardados",
+    "Pendientes de revisar",
+    "En un solo listado"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide esta revisión en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "documents pile",
+    "office computer",
+    "paper folder"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

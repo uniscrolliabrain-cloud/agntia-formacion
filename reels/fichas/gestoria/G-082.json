@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-082",
+  "serie": "gestoria",
+  "bloque": "VeriFactu",
+  "capacidad": "gestoria.verifactu.numeracion_validar",
+  "capacidad_titulo": "Validar numeracion de serie",
+  "resumen_capacidad": "Detecta duplicados y huecos basicos en una serie de numeros.",
+  "area": "verifactu",
+  "tema": "verifactu",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Validar numeración de serie",
+  "gancho": "¿Huecos o duplicados en tu serie?",
+  "ensena": "Detecta duplicados y huecos básicos en una serie de números. Compruebas la numeración antes de continuar.",
+  "demo": "«Valida la numeración de esta serie de facturas».",
+  "texto_pantalla": [
+    "Numeración",
+    "Duplicados y huecos",
+    "Serie revisada"
+  ],
+  "publico": "autónomos y pymes con obligación VeriFactu",
+  "cta": "Prepara tu VeriFactu con Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "numbered invoices",
+    "sequence numbers",
+    "accounting desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

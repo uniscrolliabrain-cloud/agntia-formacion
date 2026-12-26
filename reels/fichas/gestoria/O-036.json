@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-036",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.l10n_es.verifactu.document.list",
+  "capacidad_titulo": "Documentos VeriFactu Odoo",
+  "resumen_capacidad": "Registros y estado de remision (modulo Odoo Community 19 'l10n_es_edi_verifactu'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "l10n_es_edi_verifactu",
+  "modulo_odoo": "l10n_es_edi_verifactu",
+  "requiere_odoo": true,
+  "titulo": "Documentos VeriFactu de Odoo",
+  "gancho": "Tus registros VeriFactu, a la vista.",
+  "ensena": "Lee los registros y el estado de remisión de VeriFactu en Odoo. Ves qué se envió y qué falta.",
+  "demo": "«Lee los documentos VeriFactu».",
+  "texto_pantalla": [
+    "Documentos VeriFactu",
+    "Estado de remisión",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "digital documents",
+    "server screen",
+    "invoices"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-083",
+  "serie": "gestoria",
+  "bloque": "VeriFactu",
+  "capacidad": "gestoria.verifactu.qr_contenido",
+  "capacidad_titulo": "Contenido y etiquetas del QR",
+  "resumen_capacidad": "Devuelve etiqueta 'QR tributario:', leyenda VERI*FACTU y contenido del QR.",
+  "area": "verifactu",
+  "tema": "verifactu",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Contenido y etiquetas del QR",
+  "gancho": "El QR tributario, con su leyenda.",
+  "ensena": "Devuelve la etiqueta «QR tributario», la leyenda VERI*FACTU y el contenido del QR. Compruebas que el texto es el correcto.",
+  "demo": "«Enseña el contenido y las etiquetas del QR tributario».",
+  "texto_pantalla": [
+    "QR tributario",
+    "Leyenda VERI*FACTU",
+    "Contenido correcto"
+  ],
+  "publico": "autónomos y pymes con obligación VeriFactu",
+  "cta": "Prepara tu VeriFactu con Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "qr code scan",
+    "invoice closeup",
+    "smartphone scan"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

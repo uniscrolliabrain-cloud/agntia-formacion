@@ -1,0 +1,69 @@
+{
+  "schema": "reel-guion/1",
+  "ficha": "G-000",
+  "titulo": "Título del reel",
+  "briefing": "Resumen para el editor: público, idea y límites. Una o dos frases.",
+  "subtitulos": "original",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "duracion_s": 3,
+      "voz": "Frase corta que engancha. Sale también en pantalla.",
+      "texto": "GANCHO EN PANTALLA"
+    },
+    {
+      "tipo": "problema",
+      "duracion_s": 5,
+      "voz": "El problema del cliente, en lenguaje llano.",
+      "texto": "EL PROBLEMA"
+    },
+    {
+      "tipo": "ensena",
+      "duracion_s": 14,
+      "voz": "Qué hace Agntia y cómo se pide. Sin jerga.",
+      "texto": "QUÉ HACE"
+    },
+    {
+      "tipo": "demo",
+      "duracion_s": 10,
+      "voz": "Lo que se pide a Agntia y lo que se ve en pantalla.",
+      "texto": "PÍDELO ASÍ"
+    },
+    {
+      "tipo": "limite",
+      "duracion_s": 5,
+      "voz": "Lo que NO hace, según la ficha. Obligatorio.",
+      "texto": "IMPORTANTE"
+    },
+    {
+      "tipo": "cta",
+      "duracion_s": 4,
+      "voz": "Llamada a la acción corta.",
+      "texto": "PÍDELO EN AGNTIA"
+    }
+  ],
+  "voz_en_off": {
+    "archivo": "media/voces/G-000.mp3",
+    "origen": "servidor propio",
+    "licencia": "voz sintética propia"
+  },
+  "musica": {
+    "archivo": "media/musica/ejemplo.mp3",
+    "titulo": "",
+    "autor": "",
+    "fuente": "",
+    "licencia": "",
+    "volumen": 0.15,
+    "ducking": true
+  },
+  "stock": [
+    {
+      "archivo": "media/stock/ejemplo-1.mp4",
+      "escena": 2,
+      "titulo": "",
+      "autor": "",
+      "fuente": "",
+      "licencia": ""
+    }
+  ]
+}

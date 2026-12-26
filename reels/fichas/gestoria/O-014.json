@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-014",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.crm.pipeline",
+  "capacidad_titulo": "Pipeline comercial ponderado",
+  "resumen_capacidad": "Agrega oportunidades por etapa y probabilidad.",
+  "area": "odoo",
+  "tema": "crm",
+  "modulo_odoo": "crm",
+  "requiere_odoo": false,
+  "titulo": "Pipeline comercial ponderado",
+  "gancho": "¿Cuánto vale tu embudo de verdad?",
+  "ensena": "Agrupa oportunidades por etapa y probabilidad. Ves el valor ponderado sin abrir el CRM.",
+  "demo": "«Calcula el pipeline comercial ponderado».",
+  "texto_pantalla": [
+    "Pipeline ponderado",
+    "Por etapa y probabilidad",
+    "Cifra clara"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "sales chart",
+    "funnel diagram",
+    "office meeting"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

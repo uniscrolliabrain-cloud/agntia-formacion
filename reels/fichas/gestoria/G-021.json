@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-021",
+  "serie": "gestoria",
+  "bloque": "Empresa",
+  "capacidad": "gestoria.empresa.dashboard",
+  "capacidad_titulo": "Panel de negocio",
+  "resumen_capacidad": "Metricas explicables y calidad de datos a partir de registros locales.",
+  "area": "empresa",
+  "tema": "empresa",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Panel de negocio",
+  "gancho": "¿Tus números son fiables?",
+  "ensena": "Calcula métricas explicables y la calidad de los datos a partir de tus registros locales. Ves lo que hay y lo que falta.",
+  "demo": "«Enseña el panel de negocio y la calidad de los datos».",
+  "texto_pantalla": [
+    "Panel de negocio",
+    "Métricas explicables",
+    "Calidad del dato"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Míralo en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "corporativa suave",
+  "stock": [
+    "dashboard screen",
+    "chart analytics",
+    "business laptop"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

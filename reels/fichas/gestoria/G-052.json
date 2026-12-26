@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-052",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.modelo_202",
+  "capacidad_titulo": "Preparacion del modelo 202",
+  "resumen_capacidad": "Resumen y bloqueos de pagos fraccionados del IS.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Preparación del modelo 202",
+  "gancho": "Pagos fraccionados del Impuesto sobre Sociedades.",
+  "ensena": "Resume y marca los bloqueos de los pagos fraccionados del IS. Llegas al plazo con todo revisado.",
+  "demo": "«Prepara el modelo 202 del trimestre».",
+  "texto_pantalla": [
+    "Modelo 202",
+    "Pagos fraccionados",
+    "Sociedades"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "quarterly report",
+    "company finance",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

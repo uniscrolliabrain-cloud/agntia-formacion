@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-005",
+  "serie": "gestoria",
+  "bloque": "Contabilidad",
+  "capacidad": "gestoria.contabilidad.amortizacion_cuadro",
+  "capacidad_titulo": "Cuadro de amortizacion lineal",
+  "resumen_capacidad": "Genera el cuadro anual con cuota, acumulada y valor neto.",
+  "area": "contabilidad",
+  "tema": "contabilidad",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Cuadro de amortización lineal",
+  "gancho": "Cada año de amortización, en su fila.",
+  "ensena": "Genera el cuadro anual con cuota, amortización acumulada y valor neto. Lo tienes listo para revisar.",
+  "demo": "«Genera el cuadro de amortización lineal de este equipo».",
+  "texto_pantalla": [
+    "Cuadro de amortización",
+    "Cuota y acumulada",
+    "Año a año"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "spreadsheet table",
+    "accountant working",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

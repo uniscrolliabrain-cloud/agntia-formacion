@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-060",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.project.task.list",
+  "capacidad_titulo": "Leer tareas de proyecto",
+  "resumen_capacidad": "Tareas, plazos y responsables (modulo Odoo Community 19 'project'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "project",
+  "modulo_odoo": "project",
+  "requiere_odoo": true,
+  "titulo": "Tareas de proyecto (Odoo)",
+  "gancho": "Tareas, plazos y responsables.",
+  "ensena": "Lee las tareas, plazos y responsables de Odoo. Consultas el trabajo pendiente del equipo.",
+  "demo": "«Lee las tareas del proyecto».",
+  "texto_pantalla": [
+    "Tareas",
+    "Plazos y responsables",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "task board",
+    "sticky notes",
+    "office team"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

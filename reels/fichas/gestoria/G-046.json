@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-046",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.modelo_111",
+  "capacidad_titulo": "Preparacion del modelo 111",
+  "resumen_capacidad": "Agrupa retenciones de trabajo y profesionales por contraparte.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Preparación del modelo 111",
+  "gancho": "Retenciones de empleados y profesionales.",
+  "ensena": "Agrupa las retenciones de trabajo y profesionales por contraparte. Tienes el borrador listo para revisar.",
+  "demo": "«Prepara el modelo 111 con estas retenciones».",
+  "texto_pantalla": [
+    "Modelo 111",
+    "Retenciones por contraparte",
+    "Borrador listo"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "payroll taxes",
+    "accounting folder",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

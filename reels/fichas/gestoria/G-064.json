@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-064",
+  "serie": "gestoria",
+  "bloque": "Laboral",
+  "capacidad": "gestoria.laboral.cotizacion",
+  "capacidad_titulo": "Cuotas de cotizacion",
+  "resumen_capacidad": "Calcula cuota de empresa y trabajador con tipos indicados.",
+  "area": "laboral",
+  "tema": "laboral",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Cuotas de cotización",
+  "gancho": "¿Cuánto cuesta la nómina de verdad?",
+  "ensena": "Calcula la cuota de empresa y trabajador con los tipos que indiques. Ves el coste total de la plantilla.",
+  "demo": "«Calcula las cuotas de cotización de esta nómina».",
+  "texto_pantalla": [
+    "Cuotas de cotización",
+    "Empresa y trabajador",
+    "Coste real"
+  ],
+  "publico": "pymes con empleados",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "payslip",
+    "payroll calculator",
+    "spain social security"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

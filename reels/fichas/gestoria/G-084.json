@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-084",
+  "serie": "gestoria",
+  "bloque": "VeriFactu",
+  "capacidad": "gestoria.verifactu.qr_url",
+  "capacidad_titulo": "URL del QR tributario",
+  "resumen_capacidad": "Genera la URL de cotejo del QR tributario (pruebas o produccion).",
+  "area": "verifactu",
+  "tema": "verifactu",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "URL del QR tributario",
+  "gancho": "La URL del QR, de pruebas o real.",
+  "ensena": "Genera la URL de cotejo del QR tributario para pruebas o producción. La comparas con la que imprime tu factura.",
+  "demo": "«Genera la URL del QR tributario en pruebas».",
+  "texto_pantalla": [
+    "URL del QR",
+    "Pruebas o producción",
+    "Lista para comparar"
+  ],
+  "publico": "autónomos y pymes con obligación VeriFactu",
+  "cta": "Prepara tu VeriFactu con Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "url address bar",
+    "qr code",
+    "laptop screen"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

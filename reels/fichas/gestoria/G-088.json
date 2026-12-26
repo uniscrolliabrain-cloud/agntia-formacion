@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-088",
+  "serie": "gestoria",
+  "bloque": "VeriFactu",
+  "capacidad": "gestoria.verifactu.simulacion_remision",
+  "capacidad_titulo": "Simular remision AEAT",
+  "resumen_capacidad": "Simulacion local de aceptados/rechazados; no envia a la AEAT.",
+  "area": "verifactu",
+  "tema": "verifactu",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Simular remisión AEAT",
+  "gancho": "¿Qué aceptaría la AEAT?",
+  "ensena": "Simula en local qué registros se aceptarían y cuáles no. No envía nada a la AEAT.",
+  "demo": "«Simula la remisión de estos registros a la AEAT».",
+  "texto_pantalla": [
+    "Simulación local",
+    "Aceptados y rechazados",
+    "Nada enviado"
+  ],
+  "publico": "autónomos y pymes con obligación VeriFactu",
+  "cta": "Prepara tu VeriFactu con Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "test screen",
+    "server check",
+    "tax papers"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

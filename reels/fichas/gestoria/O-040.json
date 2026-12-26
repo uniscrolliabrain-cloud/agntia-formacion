@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-040",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.l10n_es.verifactu_estado",
+  "capacidad_titulo": "Estado VeriFactu segun perfil",
+  "resumen_capacidad": "Revisa el perfil espanol de la empresa para preparar VeriFactu.",
+  "area": "odoo",
+  "tema": "l10n_es_edi_verifactu",
+  "modulo_odoo": "l10n_es_edi_verifactu",
+  "requiere_odoo": false,
+  "titulo": "Estado VeriFactu según perfil",
+  "gancho": "Tu perfil VeriFactu, revisado.",
+  "ensena": "Revisa el perfil español de la empresa para preparar VeriFactu. No envía nada y no cambia datos.",
+  "demo": "«Revisa el estado VeriFactu según mi perfil».",
+  "texto_pantalla": [
+    "Perfil VeriFactu",
+    "Revisión previa",
+    "Sin cambiar datos"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "profile checklist",
+    "spanish business",
+    "computer desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

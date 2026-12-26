@@ -1,0 +1,335 @@
+[
+  {
+    "capacidad": "odoo.lunch.order.list",
+    "titulo": "Pedidos de comedor (Odoo)",
+    "gancho": "¿Qué pidió el equipo hoy?",
+    "ensena": "Lee los pedidos y usuarios de comedor en Odoo. Consultas el servicio conectado.",
+    "demo": "«Lee los pedidos de comedor».",
+    "texto": ["Pedidos de comedor", "Del equipo", "Desde Odoo"],
+    "stock": ["office lunch", "cafeteria tray", "team break"]
+  },
+  {
+    "capacidad": "odoo.mail.message.list",
+    "titulo": "Mensajes y actividades (Odoo)",
+    "gancho": "Lo que se dijo sobre cada registro.",
+    "ensena": "Lee las comunicaciones y actividades ligadas a registros de Odoo. Sigues el hilo sin abrir cada ficha.",
+    "demo": "«Lee los mensajes y actividades de esta oportunidad».",
+    "texto": ["Mensajes y actividades", "Ligados a registros", "Desde Odoo"],
+    "stock": ["email inbox", "chat messages", "office desk"]
+  },
+  {
+    "capacidad": "odoo.maintenance.request.list",
+    "titulo": "Mantenimiento (Odoo)",
+    "gancho": "¿Qué equipo necesita arreglo?",
+    "ensena": "Lee los equipos y órdenes de mantenimiento de Odoo. Ves las solicitudes abiertas.",
+    "demo": "«Lee las solicitudes de mantenimiento».",
+    "texto": ["Solicitudes de mantenimiento", "Equipos y órdenes", "Desde Odoo"],
+    "stock": ["repair tools", "industrial maintenance", "workshop"]
+  },
+  {
+    "capacidad": "odoo.modules.depends",
+    "titulo": "Dependencias de módulo Odoo",
+    "gancho": "¿De qué depende este módulo?",
+    "ensena": "Calcula el cierre transitivo de dependencias declaradas. Ves todo lo que necesita un módulo antes de instalarlo.",
+    "demo": "«¿De qué depende el módulo l10n_es_edi_verifactu?».",
+    "texto": ["Dependencias", "Cierre completo", "Catálogo Odoo 19"],
+    "stock": ["software modules", "code dependencies", "computer screen"]
+  },
+  {
+    "capacidad": "odoo.modules.info",
+    "titulo": "Ficha de módulo Odoo",
+    "gancho": "Un módulo, con todos sus datos.",
+    "ensena": "Devuelve nombre, resumen, categoría y dependencias de un módulo. Consultas el catálogo incluido de Odoo 19.",
+    "demo": "«Dame la ficha del módulo account_qr_code_sepa».",
+    "texto": ["Ficha de módulo", "Nombre y categoría", "Dependencias"],
+    "stock": ["app store screen", "code documentation", "laptop"]
+  },
+  {
+    "capacidad": "odoo.modules.list",
+    "titulo": "Listar módulos Odoo Community 19",
+    "gancho": "674 módulos, filtrables.",
+    "ensena": "Lista los manifiestos incluidos de Odoo Community 19 con filtros. Buscas la función que necesitas.",
+    "demo": "«Lista los módulos de contabilidad».",
+    "texto": ["Módulos Odoo 19", "Con filtros", "Catálogo local"],
+    "stock": ["software catalogue", "search screen", "computer"]
+  },
+  {
+    "capacidad": "odoo.modules.search",
+    "titulo": "Buscar módulos Odoo",
+    "gancho": "¿Existe un módulo para eso?",
+    "ensena": "Busca módulos por nombre, resumen o categoría en el catálogo incluido. Encuentras la función sin internet.",
+    "demo": "«Busca módulos de VeriFactu».",
+    "texto": ["Buscar módulos", "Por nombre o categoría", "Odoo 19"],
+    "stock": ["search magnifier", "computer app list", "keyboard"]
+  },
+  {
+    "capacidad": "odoo.modules.stats",
+    "titulo": "Estadísticas de módulos Odoo",
+    "gancho": "¿Cuántos módulos hay de cada tipo?",
+    "ensena": "Cuenta módulos y aplicaciones por categoría principal. Entiendes qué cubre Odoo Community 19.",
+    "demo": "«Enseña las estadísticas de módulos».",
+    "texto": ["Estadísticas", "Módulos por categoría", "Odoo Community 19"],
+    "stock": ["statistics chart", "data analysis", "screen numbers"]
+  },
+  {
+    "capacidad": "odoo.mrp.bom.list",
+    "titulo": "Listas de materiales (Odoo)",
+    "gancho": "¿De qué está hecho tu producto?",
+    "ensena": "Lee las listas de materiales de Odoo. Ves componentes y operaciones por producto.",
+    "demo": "«Lee las listas de materiales».",
+    "texto": ["Listas de materiales", "Componentes y operaciones", "Desde Odoo"],
+    "stock": ["factory assembly", "product parts", "warehouse"]
+  },
+  {
+    "capacidad": "odoo.mrp.coste",
+    "titulo": "Coste de fabricación",
+    "gancho": "¿Cuánto cuesta fabricar una unidad?",
+    "ensena": "Calcula el coste por despiece con componentes y operaciones. Inspirado en el módulo mrp de Odoo.",
+    "demo": "«Calcula el coste de fabricación de este producto».",
+    "texto": ["Coste de fabricación", "Componentes y operaciones", "Por unidad"],
+    "stock": ["factory production", "workshop tools", "cost calculator"]
+  },
+  {
+    "capacidad": "odoo.mrp.production.list",
+    "titulo": "Órdenes de fabricación (Odoo)",
+    "gancho": "¿Qué se está fabricando?",
+    "ensena": "Lee las órdenes de producción y su estado en Odoo. Sigues la fábrica conectada.",
+    "demo": "«Lee las órdenes de fabricación».",
+    "texto": ["Órdenes de fabricación", "Estado de producción", "Desde Odoo"],
+    "stock": ["factory line", "production plan", "industrial worker"]
+  },
+  {
+    "capacidad": "odoo.mrp.workorder.list",
+    "titulo": "Órdenes de trabajo (Odoo)",
+    "gancho": "El taller, orden por orden.",
+    "ensena": "Lee las operaciones de taller y sus tiempos en Odoo. Consultas el trabajo pendiente.",
+    "demo": "«Lee las órdenes de trabajo».",
+    "texto": ["Órdenes de trabajo", "Operaciones y tiempos", "Desde Odoo"],
+    "stock": ["workshop bench", "blueprint", "industrial machine"]
+  },
+  {
+    "capacidad": "odoo.pos.cambio",
+    "titulo": "Cambio en punto de venta",
+    "gancho": "¿Bien devuelto el cambio?",
+    "ensena": "Calcula el cambio o el faltante de un cobro en mostrador. Detectas errores de caja al momento.",
+    "demo": "«Calcula el cambio de un cobro de 43,50 euros con 50».",
+    "texto": ["Cambio en mostrador", "Cobro y devolución", "Sin errores de caja"],
+    "stock": ["cash register", "coins hand", "shop counter"]
+  },
+  {
+    "capacidad": "odoo.pos.order.list",
+    "titulo": "Tickets de TPV (Odoo)",
+    "gancho": "Tus ventas de mostrador, listadas.",
+    "ensena": "Lee las ventas del punto de venta en Odoo. Consultas los tickets emitidos.",
+    "demo": "«Lee los tickets de TPV de hoy».",
+    "texto": ["Tickets de TPV", "Ventas de mostrador", "Desde Odoo"],
+    "stock": ["shop receipt", "sales counter", "cash register"]
+  },
+  {
+    "capacidad": "odoo.pos.session.list",
+    "titulo": "Sesiones de TPV (Odoo)",
+    "gancho": "¿Cuadra la caja de ayer?",
+    "ensena": "Lee las aperturas, cierres y arqueos de TPV en Odoo. Ves si hay diferencias de caja.",
+    "demo": "«Lee las sesiones de TPV de la semana».",
+    "texto": ["Sesiones de TPV", "Aperturas y cierres", "Arqueos claros"],
+    "stock": ["cash register close", "shop closing", "money count"]
+  },
+  {
+    "capacidad": "odoo.product.expiry.list",
+    "titulo": "Caducidades de producto (Odoo)",
+    "gancho": "¿Qué producto caduca antes?",
+    "ensena": "Lee lotes y fechas de caducidad de Odoo. Evitas vender o usar producto caducado.",
+    "demo": "«Lee las caducidades próximas».",
+    "texto": ["Caducidades", "Lotes y fechas", "Desde Odoo"],
+    "stock": ["expiry date label", "warehouse boxes", "supermarket shelf"]
+  },
+  {
+    "capacidad": "odoo.product.pricelist.list",
+    "titulo": "Tarifas de producto (Odoo)",
+    "gancho": "¿Qué precio toca a cada cliente?",
+    "ensena": "Lee las listas de precios y reglas de Odoo. Consultas tus tarifas configuradas.",
+    "demo": "«Lee las tarifas de producto».",
+    "texto": ["Tarifas", "Listas y reglas", "Desde Odoo"],
+    "stock": ["price tags", "shop labels", "product shelf"]
+  },
+  {
+    "capacidad": "odoo.project.milestone.list",
+    "titulo": "Hitos de proyecto (Odoo)",
+    "gancho": "¿Qué hitos están facturables?",
+    "ensena": "Lee los hitos facturables y su estado en Odoo. Consultas qué puedes facturar.",
+    "demo": "«Lee los hitos del proyecto».",
+    "texto": ["Hitos", "Facturables y su estado", "Desde Odoo"],
+    "stock": ["project timeline", "team planning", "whiteboard goals"]
+  },
+  {
+    "capacidad": "odoo.project.rentabilidad",
+    "titulo": "Rentabilidad de proyecto",
+    "gancho": "¿Ganas dinero con ese proyecto?",
+    "ensena": "Calcula ingresos menos horas y gastos del proyecto. Inspirado en project y hr_timesheet de Odoo.",
+    "demo": "«Calcula la rentabilidad de este proyecto».",
+    "texto": ["Rentabilidad", "Ingresos menos horas y gastos", "Por proyecto"],
+    "stock": ["project review", "finance chart", "team meeting"]
+  },
+  {
+    "capacidad": "odoo.project.task.list",
+    "titulo": "Tareas de proyecto (Odoo)",
+    "gancho": "Tareas, plazos y responsables.",
+    "ensena": "Lee las tareas, plazos y responsables de Odoo. Consultas el trabajo pendiente del equipo.",
+    "demo": "«Lee las tareas del proyecto».",
+    "texto": ["Tareas", "Plazos y responsables", "Desde Odoo"],
+    "stock": ["task board", "sticky notes", "office team"]
+  },
+  {
+    "capacidad": "odoo.project.timesheet.list",
+    "titulo": "Partes de horas (Odoo)",
+    "gancho": "¿Cuántas horas se imputaron?",
+    "ensena": "Lee las horas imputadas a tareas y proyectos en Odoo. Consultas los partes sin abrir el sistema.",
+    "demo": "«Lee los partes de horas de la semana».",
+    "texto": ["Partes de horas", "Horas por tarea", "Desde Odoo"],
+    "stock": ["timesheet clock", "office laptop", "work log"]
+  },
+  {
+    "capacidad": "odoo.purchase.order.list",
+    "titulo": "Órdenes de compra (Odoo)",
+    "gancho": "¿Qué pediste a proveedores?",
+    "ensena": "Lee los pedidos a proveedores y su estado en Odoo. Sigues las compras conectadas.",
+    "demo": "«Lee las órdenes de compra abiertas».",
+    "texto": ["Órdenes de compra", "Proveedores y estado", "Desde Odoo"],
+    "stock": ["purchase order", "warehouse delivery", "business supplier"]
+  },
+  {
+    "capacidad": "odoo.purchase.requisition.list",
+    "titulo": "Solicitudes de compra (Odoo)",
+    "gancho": "¿Qué falta por contratar?",
+    "ensena": "Lee las contrataciones y acuerdos marco de Odoo. Consultas las solicitudes abiertas.",
+    "demo": "«Lee las solicitudes de compra».",
+    "texto": ["Solicitudes de compra", "Acuerdos marco", "Desde Odoo"],
+    "stock": ["procurement desk", "contract signing", "office planning"]
+  },
+  {
+    "capacidad": "odoo.repair.order.list",
+    "titulo": "Órdenes de reparación (Odoo)",
+    "gancho": "¿Qué está en reparación?",
+    "ensena": "Lee las reparaciones y su estado en Odoo. Sigues los trabajos del taller conectado.",
+    "demo": "«Lee las órdenes de reparación».",
+    "texto": ["Reparaciones", "Estado del trabajo", "Desde Odoo"],
+    "stock": ["repair workshop", "screwdriver hands", "broken device"]
+  },
+  {
+    "capacidad": "odoo.sale.expense.list",
+    "titulo": "Gastos imputados a ventas (Odoo)",
+    "gancho": "¿Qué gasto va con cada venta?",
+    "ensena": "Lee los gastos reembolsables ligados a pedidos en Odoo. Ves los gastos de una venta concreta.",
+    "demo": "«Lee los gastos de este pedido».",
+    "texto": ["Gastos de venta", "Reembolsables por pedido", "Desde Odoo"],
+    "stock": ["receipts order", "business expense", "accounting desk"]
+  },
+  {
+    "capacidad": "odoo.sale.loyalty.list",
+    "titulo": "Programas y cupones (Odoo)",
+    "gancho": "¿Qué promoción tienes activa?",
+    "ensena": "Lee las reglas de fidelización y promociones de Odoo. Consultas cupones y condiciones.",
+    "demo": "«Lee los programas y cupones activos».",
+    "texto": ["Fidelización y cupones", "Reglas y promociones", "Desde Odoo"],
+    "stock": ["coupon discount", "loyalty card", "shop offer"]
+  },
+  {
+    "capacidad": "odoo.sale.management.report",
+    "titulo": "Resumen de ventas (Odoo)",
+    "gancho": "¿Cómo van las ventas?",
+    "ensena": "Lee los agregados de ventas y márgenes de Odoo. Tienes el resumen sin exportar a hojas de cálculo.",
+    "demo": "«Lee el resumen de ventas del mes».",
+    "texto": ["Resumen de ventas", "Agregados y márgenes", "Desde Odoo"],
+    "stock": ["sales report", "growth chart", "office meeting"]
+  },
+  {
+    "capacidad": "odoo.sale.margin",
+    "titulo": "Margen de ventas",
+    "gancho": "¿Cuánto ganas en cada pedido?",
+    "ensena": "Calcula el margen por líneas con el coste. Inspirado en sale_margin de Odoo.",
+    "demo": "«Calcula el margen de estas líneas de venta».",
+    "texto": ["Margen de ventas", "Precio menos coste", "Por línea"],
+    "stock": ["profit margin", "calculator invoice", "business chart"]
+  },
+  {
+    "capacidad": "odoo.sale.order.list",
+    "titulo": "Pedidos de venta (Odoo)",
+    "gancho": "Tus pedidos, con entrega y factura.",
+    "ensena": "Lee los pedidos de venta, su estado de entrega y facturación en Odoo. Sigues las ventas conectadas.",
+    "demo": "«Lee los pedidos de venta abiertos».",
+    "texto": ["Pedidos de venta", "Entrega y facturación", "Desde Odoo"],
+    "stock": ["sales order", "warehouse delivery", "business desk"]
+  },
+  {
+    "capacidad": "odoo.sale.quotation.list",
+    "titulo": "Presupuestos (Odoo)",
+    "gancho": "¿Qué presupuesto sigue vivo?",
+    "ensena": "Lee los presupuestos enviados y aceptados en Odoo. Ves qué ofertas siguen abiertas.",
+    "demo": "«Lee los presupuestos enviados».",
+    "texto": ["Presupuestos", "Enviados y aceptados", "Desde Odoo"],
+    "stock": ["business proposal", "contract offer", "office handshake"]
+  },
+  {
+    "capacidad": "odoo.sale.timesheet.list",
+    "titulo": "Horas facturables por pedido (Odoo)",
+    "gancho": "¿Qué horas puedes facturar?",
+    "ensena": "Lee los partes de horas relacionados con ventas en Odoo. Ves las horas facturables por pedido.",
+    "demo": "«Lee las horas facturables de este pedido».",
+    "texto": ["Horas facturables", "Ligadas a pedidos", "Desde Odoo"],
+    "stock": ["timesheet billing", "consultant working", "laptop office"]
+  },
+  {
+    "capacidad": "odoo.stock.picking.list",
+    "titulo": "Albaranes (Odoo)",
+    "gancho": "Recepciones y entregas, al día.",
+    "ensena": "Lee las recepciones, entregas y transferencias de Odoo. Consultas el almacén conectado.",
+    "demo": "«Lee los albaranes pendientes».",
+    "texto": ["Albaranes", "Recepciones y entregas", "Desde Odoo"],
+    "stock": ["warehouse workers", "delivery boxes", "loading dock"]
+  },
+  {
+    "capacidad": "odoo.stock.quant.list",
+    "titulo": "Existencias (Odoo)",
+    "gancho": "¿Cuánto stock tienes de verdad?",
+    "ensena": "Lee las existencias por producto y ubicación en Odoo. Ves el inventario real sin contar a mano.",
+    "demo": "«Lee las existencias de este producto».",
+    "texto": ["Existencias", "Por producto y ubicación", "Desde Odoo"],
+    "stock": ["warehouse shelves", "inventory boxes", "barcode stock"]
+  },
+  {
+    "capacidad": "odoo.stock.reorder",
+    "titulo": "Punto de pedido",
+    "gancho": "¿Cuánto hay que pedir?",
+    "ensena": "Calcula la cantidad a pedir con mínimo, máximo y múltiplo de compra. Evitas quedarte sin producto.",
+    "demo": "«Calcula cuánto pedir con este mínimo y máximo».",
+    "texto": ["Punto de pedido", "Mínimo, máximo y múltiplo", "Cantidad a pedir"],
+    "stock": ["warehouse stock", "order boxes", "supply planning"]
+  },
+  {
+    "capacidad": "odoo.stock.valuation",
+    "titulo": "Valoración de inventario (Odoo)",
+    "gancho": "¿Cuánto vale tu almacén?",
+    "ensena": "Lee la valoración de inventario de Odoo: coste y valor contable del stock. Inspirado en stock_account.",
+    "demo": "«Lee la valoración del inventario».",
+    "texto": ["Valoración de stock", "Coste y valor contable", "Desde Odoo"],
+    "stock": ["warehouse finance", "stock shelves", "accounting calculator"]
+  },
+  {
+    "capacidad": "odoo.survey.response.list",
+    "titulo": "Encuestas (Odoo)",
+    "gancho": "¿Qué respondieron tus clientes?",
+    "ensena": "Lee las respuestas y la participación de encuestas en Odoo. Consultas los resultados sin abrir el módulo.",
+    "demo": "«Lee las respuestas de la encuesta».",
+    "texto": ["Encuestas", "Respuestas y participación", "Desde Odoo"],
+    "stock": ["survey form", "feedback satisfaction", "checklist clipboard"]
+  },
+  {
+    "capacidad": "odoo.website.sale.order.list",
+    "titulo": "Pedidos de tienda online (Odoo)",
+    "gancho": "¿Qué pasa en tu tienda online?",
+    "ensena": "Lee los pedidos y carritos abandonados de la tienda online en Odoo. Dejas de adivinar qué se vende.",
+    "demo": "«Lee los pedidos de la tienda online».",
+    "texto": ["Tienda online", "Pedidos y carritos", "Desde Odoo"],
+    "stock": ["online shopping", "ecommerce laptop", "shopping cart"]
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-043",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.iva_prorrata",
+  "capacidad_titulo": "Prorrata general de IVA",
+  "resumen_capacidad": "Calcula el porcentaje de prorrata general y las cuotas deducibles.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Prorrata general de IVA",
+  "gancho": "Actividad con IVA y sin IVA. ¿Cuánto deduces?",
+  "ensena": "Calcula el porcentaje de prorrata general y las cuotas deducibles. Tienes el número sin hojas de cálculo.",
+  "demo": "«Calcula la prorrata general con estos importes».",
+  "texto_pantalla": [
+    "Prorrata general",
+    "Porcentaje y cuota",
+    "Para empresas mixtas"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "percentage calculator",
+    "invoice accounting",
+    "business documents"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

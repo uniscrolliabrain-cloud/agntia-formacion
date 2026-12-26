@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-056",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.product.expiry.list",
+  "capacidad_titulo": "Leer caducidades",
+  "resumen_capacidad": "Lotes y fechas de caducidad (modulo Odoo Community 19 'product_expiry'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "product_expiry",
+  "modulo_odoo": "product_expiry",
+  "requiere_odoo": true,
+  "titulo": "Caducidades de producto (Odoo)",
+  "gancho": "¿Qué producto caduca antes?",
+  "ensena": "Lee lotes y fechas de caducidad de Odoo. Evitas vender o usar producto caducado.",
+  "demo": "«Lee las caducidades próximas».",
+  "texto_pantalla": [
+    "Caducidades",
+    "Lotes y fechas",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "expiry date label",
+    "warehouse boxes",
+    "supermarket shelf"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

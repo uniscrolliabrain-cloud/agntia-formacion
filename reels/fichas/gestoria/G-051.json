@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-051",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.modelo_200",
+  "capacidad_titulo": "Preparacion del modelo 200",
+  "resumen_capacidad": "Resumen y bloqueos del Impuesto sobre Sociedades.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Preparación del modelo 200",
+  "gancho": "Sociedades: el resumen, sin bloqueos.",
+  "ensena": "Resume y marca los bloqueos del Impuesto sobre Sociedades. Ves qué documentación falta.",
+  "demo": "«Prepara el modelo 200 de este ejercicio».",
+  "texto_pantalla": [
+    "Modelo 200",
+    "Impuesto sobre Sociedades",
+    "Resumen y bloqueos"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "company taxes",
+    "annual accounts",
+    "board meeting"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-057",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.product.pricelist.list",
+  "capacidad_titulo": "Leer tarifas",
+  "resumen_capacidad": "Listas de precios y reglas (modulo Odoo Community 19 'product'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "product",
+  "modulo_odoo": "product",
+  "requiere_odoo": true,
+  "titulo": "Tarifas de producto (Odoo)",
+  "gancho": "¿Qué precio toca a cada cliente?",
+  "ensena": "Lee las listas de precios y reglas de Odoo. Consultas tus tarifas configuradas.",
+  "demo": "«Lee las tarifas de producto».",
+  "texto_pantalla": [
+    "Tarifas",
+    "Listas y reglas",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "price tags",
+    "shop labels",
+    "product shelf"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

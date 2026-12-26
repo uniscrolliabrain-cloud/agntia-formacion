@@ -1,0 +1,191 @@
+[
+  {
+    "capacidad": "gestoria.fiscal.calendario",
+    "titulo": "Calendario de obligaciones",
+    "gancho": "Tus impuestos, con fecha.",
+    "ensena": "Propone las obligaciones fiscales, laborales y societarias según el perfil de tu empresa. Sabes qué toca y cuándo.",
+    "demo": "«Prepara el calendario de obligaciones de mi empresa».",
+    "texto": ["Calendario de obligaciones", "Fiscal, laboral y societario", "Según tu empresa"],
+    "stock": ["calendar deadline", "tax calendar", "desk planner"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.interes_demora",
+    "titulo": "Interés de demora",
+    "gancho": "Pagar tarde tiene precio.",
+    "ensena": "Calcula el interés simple por días sobre una base. Tienes la cifra antes de que llegue la liquidación.",
+    "demo": "«Calcula el interés de demora de 5.000 euros a 45 días».",
+    "texto": ["Interés de demora", "Días sobre base", "Cifra clara"],
+    "stock": ["tax papers", "calculator money", "government form"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.irpf_retencion",
+    "titulo": "Retención de IRPF",
+    "gancho": "El IRPF, calculado en un paso.",
+    "ensena": "Calcula la retención sobre una base con el tipo que indiques. Ves el importe exacto.",
+    "demo": "«Calcula una retención de IRPF del 15 % sobre 2.000 euros».",
+    "texto": ["Retención de IRPF", "Base y tipo", "Sin calculadora"],
+    "stock": ["spanish tax forms", "payroll desk", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.iva_deducible_limite",
+    "titulo": "Límite de IVA deducible",
+    "gancho": "¿Puedes deducir todo ese IVA?",
+    "ensena": "Compara la cuota soportada con la deducible e informa del exceso. Sabes qué parte no puedes deducir.",
+    "demo": "«¿Cuánto IVA puedo deducir de esta cuota?».",
+    "texto": ["IVA deducible", "Soportado frente a deducible", "Exceso claro"],
+    "stock": ["receipts tax", "calculator invoice", "tax review"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.iva_prorrata",
+    "titulo": "Prorrata general de IVA",
+    "gancho": "Actividad con IVA y sin IVA. ¿Cuánto deduces?",
+    "ensena": "Calcula el porcentaje de prorrata general y las cuotas deducibles. Tienes el número sin hojas de cálculo.",
+    "demo": "«Calcula la prorrata general con estos importes».",
+    "texto": ["Prorrata general", "Porcentaje y cuota", "Para empresas mixtas"],
+    "stock": ["percentage calculator", "invoice accounting", "business documents"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.iva_resumen",
+    "titulo": "Resumen de IVA por periodo",
+    "gancho": "El IVA del trimestre, ordenado.",
+    "ensena": "Agrupa registros de IVA por tipo, base, cuota y retención de un periodo. Llegas a la liquidación con los datos claros.",
+    "demo": "«Resume el IVA del primer trimestre».",
+    "texto": ["IVA por periodo", "Tipo, base y cuota", "Resumen ordenado"],
+    "stock": ["quarter report", "spanish taxes", "spreadsheet"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.modelo_100",
+    "titulo": "Preparación del modelo 100",
+    "gancho": "La renta, preparada sin prisas.",
+    "ensena": "Resume el ejercicio y marca los bloqueos del expediente de renta. No calcula la cuota: prepara lo que falta.",
+    "demo": "«Prepara el modelo 100 de este ejercicio».",
+    "texto": ["Modelo 100", "Resumen y bloqueos", "No calcula la cuota"],
+    "stock": ["tax return", "spanish forms", "paperwork desk"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.modelo_111",
+    "titulo": "Preparación del modelo 111",
+    "gancho": "Retenciones de empleados y profesionales.",
+    "ensena": "Agrupa las retenciones de trabajo y profesionales por contraparte. Tienes el borrador listo para revisar.",
+    "demo": "«Prepara el modelo 111 con estas retenciones».",
+    "texto": ["Modelo 111", "Retenciones por contraparte", "Borrador listo"],
+    "stock": ["payroll taxes", "accounting folder", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.modelo_115",
+    "titulo": "Preparación del modelo 115",
+    "gancho": "Alquileres: sus retenciones, en orden.",
+    "ensena": "Agrupa las retenciones de arrendamientos por contraparte. Prepara el borrador sin repasar facturas una a una.",
+    "demo": "«Prepara el modelo 115 con estos alquileres».",
+    "texto": ["Modelo 115", "Retenciones de alquiler", "Por contraparte"],
+    "stock": ["rental contract", "apartment keys", "tax paperwork"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.modelo_131",
+    "titulo": "Preparación del modelo 131",
+    "gancho": "Pago fraccionado en estimación objetiva.",
+    "ensena": "Resume y marca los bloqueos del pago fraccionado en estimación objetiva. Ves qué falta antes de presentar.",
+    "demo": "«Prepara el modelo 131 de este trimestre».",
+    "texto": ["Modelo 131", "Estimación objetiva", "Resumen y bloqueos"],
+    "stock": ["quarterly taxes", "bar business", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.modelo_180",
+    "titulo": "Preparación del modelo 180",
+    "gancho": "El resumen anual de alquileres.",
+    "ensena": "Resume las retenciones de arrendamientos del año. Tienes el borrador anual preparado.",
+    "demo": "«Prepara el modelo 180 del año».",
+    "texto": ["Modelo 180", "Resumen anual", "Alquileres"],
+    "stock": ["annual report", "calendar year", "rental paperwork"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.modelo_190",
+    "titulo": "Preparación del modelo 190",
+    "gancho": "El resumen anual de retenciones.",
+    "ensena": "Resume las retenciones de trabajo y profesionales del año. Llegas al modelo con los datos agrupados.",
+    "demo": "«Prepara el modelo 190 del año».",
+    "texto": ["Modelo 190", "Retenciones anuales", "Trabajo y profesionales"],
+    "stock": ["annual tax summary", "office file", "calendar"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.modelo_200",
+    "titulo": "Preparación del modelo 200",
+    "gancho": "Sociedades: el resumen, sin bloqueos.",
+    "ensena": "Resume y marca los bloqueos del Impuesto sobre Sociedades. Ves qué documentación falta.",
+    "demo": "«Prepara el modelo 200 de este ejercicio».",
+    "texto": ["Modelo 200", "Impuesto sobre Sociedades", "Resumen y bloqueos"],
+    "stock": ["company taxes", "annual accounts", "board meeting"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.modelo_202",
+    "titulo": "Preparación del modelo 202",
+    "gancho": "Pagos fraccionados del Impuesto sobre Sociedades.",
+    "ensena": "Resume y marca los bloqueos de los pagos fraccionados del IS. Llegas al plazo con todo revisado.",
+    "demo": "«Prepara el modelo 202 del trimestre».",
+    "texto": ["Modelo 202", "Pagos fraccionados", "Sociedades"],
+    "stock": ["quarterly report", "company finance", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.modelo_347",
+    "titulo": "Preparación del modelo 347",
+    "gancho": "¿Quién superó los 3.005,06 euros?",
+    "ensena": "Agrupa operaciones por contraparte y marca el umbral de 3.005,06 euros. Ves quién entra en el 347.",
+    "demo": "«Prepara el modelo 347 con estas operaciones».",
+    "texto": ["Modelo 347", "Umbral 3.005,06 €", "Operaciones por contraparte"],
+    "stock": ["invoice amounts", "accounting summary", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.modelo_349",
+    "titulo": "Preparación del modelo 349",
+    "gancho": "Operaciones con Europa, declaradas.",
+    "ensena": "Agrupa las operaciones intracomunitarias declaradas. Ordena los datos antes de preparar el 349.",
+    "demo": "«Prepara el modelo 349 con estas operaciones».",
+    "texto": ["Modelo 349", "Operaciones intracomunitarias", "Datos agrupados"],
+    "stock": ["europe map", "shipping invoices", "international trade"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.modelo_390",
+    "titulo": "Preparación del modelo 390",
+    "gancho": "El resumen anual del IVA.",
+    "ensena": "Resume el IVA anual por tipo y marca los bloqueos documentales. Compruebas qué falta antes de presentar.",
+    "demo": "«Prepara el modelo 390 del año».",
+    "texto": ["Modelo 390", "Resumen anual de IVA", "Bloqueos documentales"],
+    "stock": ["annual report", "tax summary", "office desk"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.motor_130",
+    "titulo": "Motor del modelo 130",
+    "gancho": "El 130, calculado con el motor AEAT.",
+    "ensena": "Calcula el modelo 130 para autónomo en estimación directa normal con datos oficiales 2026. Solo calcula: no guarda nada.",
+    "demo": "«Calcula el modelo 130 de este trimestre».",
+    "texto": ["Modelo 130", "Motor AEAT 2026", "No guarda nada"],
+    "stock": ["freelancer tax", "calculator office", "spanish forms"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.motor_303",
+    "titulo": "Motor del modelo 303",
+    "gancho": "El 303, con las reglas de la AEAT.",
+    "ensena": "Calcula el modelo 303 de IVA interior en territorio común con datos oficiales 2026. Ves el resultado sin tocar la base.",
+    "demo": "«Calcula el modelo 303 del trimestre».",
+    "texto": ["Modelo 303", "IVA interior", "Motor AEAT 2026"],
+    "stock": ["tax form", "quarterly tax", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.obligaciones_propuesta",
+    "titulo": "Simulación de expedientes",
+    "gancho": "¿Qué expedientes se abrirían?",
+    "ensena": "Simula qué expedientes se crearían desde las obligaciones de la empresa. No escribe nada: solo te enseña el resultado.",
+    "demo": "«Simula los expedientes que saldrían de estas obligaciones».",
+    "texto": ["Simulación", "Expedientes y obligaciones", "No escribe nada"],
+    "stock": ["planning board", "task list", "office desk"]
+  },
+  {
+    "capacidad": "gestoria.fiscal.recargo_equivalencia",
+    "titulo": "Recargo de equivalencia",
+    "gancho": "Comercio minorista: IVA más recargo.",
+    "ensena": "Calcula cuota de IVA, recargo y total con los tipos indicados. Tienes el importe exacto de la factura.",
+    "demo": "«Calcula IVA y recargo de equivalencia de 500 euros».",
+    "texto": ["Recargo de equivalencia", "IVA más recargo", "Total claro"],
+    "stock": ["retail shop", "receipt", "calculator"]
+  }
+]

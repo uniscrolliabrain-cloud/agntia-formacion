@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-053",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.modelo_347",
+  "capacidad_titulo": "Preparacion del modelo 347",
+  "resumen_capacidad": "Agrupa operaciones por contraparte y marca el umbral de 3.005,06 EUR.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Preparación del modelo 347",
+  "gancho": "¿Quién superó los 3.005,06 euros?",
+  "ensena": "Agrupa operaciones por contraparte y marca el umbral de 3.005,06 euros. Ves quién entra en el 347.",
+  "demo": "«Prepara el modelo 347 con estas operaciones».",
+  "texto_pantalla": [
+    "Modelo 347",
+    "Umbral 3.005,06 €",
+    "Operaciones por contraparte"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "invoice amounts",
+    "accounting summary",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

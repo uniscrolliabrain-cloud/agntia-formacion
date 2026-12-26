@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-071",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.sale.timesheet.list",
+  "capacidad_titulo": "Horas facturables por pedido",
+  "resumen_capacidad": "Partes de horas relacionadas con ventas (modulo Odoo Community 19 'sale_timesheet'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "sale_timesheet",
+  "modulo_odoo": "sale_timesheet",
+  "requiere_odoo": true,
+  "titulo": "Horas facturables por pedido (Odoo)",
+  "gancho": "¿Qué horas puedes facturar?",
+  "ensena": "Lee los partes de horas relacionados con ventas en Odoo. Ves las horas facturables por pedido.",
+  "demo": "«Lee las horas facturables de este pedido».",
+  "texto_pantalla": [
+    "Horas facturables",
+    "Ligadas a pedidos",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "timesheet billing",
+    "consultant working",
+    "laptop office"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

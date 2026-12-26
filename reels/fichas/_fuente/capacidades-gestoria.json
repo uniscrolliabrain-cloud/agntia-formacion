@@ -1,0 +1,1515 @@
+{
+  "origen": {
+    "repo": "agntia-gestoria",
+    "paquete": "agntia-gestoria",
+    "version": "1.0.0",
+    "digest": "9aacbf70475e7f8a294f90c0c2d85fb2426612a3bdf810fdc9a6b724d05f2adb",
+    "exportado": "2026-12-26"
+  },
+  "total": 167,
+  "capacidades": [
+    {
+      "id": "gestoria.cliente.ficha",
+      "area": "facturacion",
+      "title": "Ficha resumida de cliente",
+      "summary": "Resume borradores y operaciones de un cliente a partir de datos locales.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.cobro.antiguedad",
+      "area": "facturacion",
+      "title": "Antiguedad de saldos",
+      "summary": "Clasifica importes pendientes en tramos de vencimiento.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.cobro.recordatorios",
+      "area": "facturacion",
+      "title": "Plan de recordatorios",
+      "summary": "Propone acciones de recordatorio por tramos sin enviar nada.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.activo_valor_neto",
+      "area": "contabilidad",
+      "title": "Valor neto contable de activo",
+      "summary": "Calcula adquisicion menos amortizacion acumulada y deterioro.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.amortizacion_cuadro",
+      "area": "contabilidad",
+      "title": "Cuadro de amortizacion lineal",
+      "summary": "Genera el cuadro anual con cuota, acumulada y valor neto.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.amortizacion_lineal",
+      "area": "contabilidad",
+      "title": "Amortizacion lineal",
+      "summary": "Calcula cuota anual y porcentaje de amortizacion lineal.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.asiento_validar",
+      "area": "contabilidad",
+      "title": "Validar asiento borrador",
+      "summary": "Comprueba lineas, debe, haber y equilibrio de un asiento.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.balance_sumas",
+      "area": "contabilidad",
+      "title": "Balance de sumas y saldos",
+      "summary": "Agrega debe y haber por cuenta sobre borradores de asiento.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.banco_conciliar",
+      "area": "contabilidad",
+      "title": "Propuesta de conciliacion bancaria",
+      "summary": "Empareja movimientos de banco y registros por importe y fecha.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.caja_prevision",
+      "area": "contabilidad",
+      "title": "Prevision de caja",
+      "summary": "Calcula saldo final previsto con entradas y salidas indicadas.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.gasto_clasificar",
+      "area": "contabilidad",
+      "title": "Sugerencia de clasificacion de gasto",
+      "summary": "Propone cuentas PGC por palabras clave para revision humana.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.libro_mayor",
+      "area": "contabilidad",
+      "title": "Libro mayor por cuenta",
+      "summary": "Lista movimientos y saldo corriente de una cuenta.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.margen_explotacion",
+      "area": "contabilidad",
+      "title": "Margen de explotacion",
+      "summary": "Calcula margen y porcentaje con ingresos y costes indicados.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.pgc_cuenta",
+      "area": "contabilidad",
+      "title": "Validar codigo de cuenta PGC",
+      "summary": "Comprueba estructura y grupo de un codigo de cuenta espanol.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.presupuesto_desviacion",
+      "area": "contabilidad",
+      "title": "Desviacion presupuestaria",
+      "summary": "Compara presupuestado y real por partidas.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.ratio_endeudamiento",
+      "area": "contabilidad",
+      "title": "Ratio de endeudamiento",
+      "summary": "Calcula deuda total sobre patrimonio neto en porcentaje.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.contabilidad.ratio_liquidez",
+      "area": "contabilidad",
+      "title": "Ratio de liquidez",
+      "summary": "Calcula activo corriente entre pasivo corriente.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.empresa.auditoria_listar",
+      "area": "empresa",
+      "title": "Listar eventos de auditoria",
+      "summary": "Devuelve los ultimos eventos de la auditoria interna.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.empresa.auditoria_resumen",
+      "area": "empresa",
+      "title": "Resumen de auditoria",
+      "summary": "Cuenta eventos y verifica la cadena de hashes de auditoria.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.empresa.calendario_ics",
+      "area": "empresa",
+      "title": "Agenda interna ICS",
+      "summary": "Exporta los vencimientos nominales de expedientes en formato ICS.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.empresa.dashboard",
+      "area": "empresa",
+      "title": "Panel de negocio",
+      "summary": "Metricas explicables y calidad de datos a partir de registros locales.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.empresa.documentos_listar",
+      "area": "empresa",
+      "title": "Listar documentos",
+      "summary": "Lista documentos almacenados con su hash y estado.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.empresa.expediente_resumen",
+      "area": "empresa",
+      "title": "Resumen de expediente",
+      "summary": "Devuelve un expediente y su trazabilidad de auditoria.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.empresa.expedientes_listar",
+      "area": "empresa",
+      "title": "Listar expedientes",
+      "summary": "Lista expedientes internos de la empresa.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.empresa.exportar_resumen",
+      "area": "empresa",
+      "title": "Resumen de exportacion",
+      "summary": "Cuenta objetos del expediente sin volcar todo el contenido.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.empresa.informes_listar",
+      "area": "empresa",
+      "title": "Listar informes",
+      "summary": "Lista los informes guardados de la empresa.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.factura.borrador_chequeo",
+      "area": "facturacion",
+      "title": "Chequeo de datos de borrador",
+      "summary": "Lista campos que faltan en un borrador de factura.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.factura.borradores_listar",
+      "area": "facturacion",
+      "title": "Listar borradores de factura",
+      "summary": "Lista los borradores economicos guardados de la empresa.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.factura.cambio_divisa",
+      "area": "facturacion",
+      "title": "Conversion de divisa",
+      "summary": "Convierte un importe por el tipo de cambio indicado.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.factura.descuento",
+      "area": "facturacion",
+      "title": "Descuento sobre base",
+      "summary": "Calcula descuento y neto con un porcentaje.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.factura.desglose_impuestos",
+      "area": "facturacion",
+      "title": "Desglose por tipos de impuesto",
+      "summary": "Agrupa bases y cuotas por tipo impositivo.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.factura.interes_demora",
+      "area": "facturacion",
+      "title": "Interes por pago vencido",
+      "summary": "Calcula interes simple por dias sobre el principal.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.factura.linea",
+      "area": "facturacion",
+      "title": "Calculo de linea de factura",
+      "summary": "Calcula base, cuota y total de una linea.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.factura.numero_preview",
+      "area": "facturacion",
+      "title": "Vista previa de numeracion",
+      "summary": "Propone el siguiente numero de serie sin reservarlo ni asignarlo.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.factura.rectificativa_calcular",
+      "area": "facturacion",
+      "title": "Diferencia de rectificativa",
+      "summary": "Compara importes originales y nuevos de una rectificativa.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.factura.retencion",
+      "area": "facturacion",
+      "title": "Retencion sobre factura",
+      "summary": "Calcula retencion y neto sobre una base.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.factura.totales_borrador",
+      "area": "facturacion",
+      "title": "Totales de borrador de factura",
+      "summary": "Calcula base, impuesto, retencion y total por lineas con redondeo HALF_UP.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.factura.vencimiento",
+      "area": "facturacion",
+      "title": "Fecha de vencimiento",
+      "summary": "Suma dias a la fecha de emision para obtener el vencimiento.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.calendario",
+      "area": "fiscal",
+      "title": "Calendario de obligaciones",
+      "summary": "Propone obligaciones fiscales, laborales y societarias desde el perfil de empresa.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.interes_demora",
+      "area": "fiscal",
+      "title": "Interes de demora",
+      "summary": "Calcula interes simple por dias sobre una base.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.irpf_retencion",
+      "area": "fiscal",
+      "title": "Retencion de IRPF",
+      "summary": "Calcula la retencion sobre una base y un tipo indicados.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.iva_deducible_limite",
+      "area": "fiscal",
+      "title": "Limite de IVA deducible",
+      "summary": "Compara cuota soportada y deducible e informa del exceso.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.iva_prorrata",
+      "area": "fiscal",
+      "title": "Prorrata general de IVA",
+      "summary": "Calcula el porcentaje de prorrata general y las cuotas deducibles.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.iva_resumen",
+      "area": "fiscal",
+      "title": "Resumen de IVA por periodo",
+      "summary": "Agrega registros de IVA por tipo, base, cuota y retencion de un periodo.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.modelo_100",
+      "area": "fiscal",
+      "title": "Preparacion del modelo 100",
+      "summary": "Resumen anual y bloqueos del expediente de renta; no calcula cuota.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.modelo_111",
+      "area": "fiscal",
+      "title": "Preparacion del modelo 111",
+      "summary": "Agrupa retenciones de trabajo y profesionales por contraparte.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.modelo_115",
+      "area": "fiscal",
+      "title": "Preparacion del modelo 115",
+      "summary": "Agrupa retenciones de arrendamientos por contraparte.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.modelo_131",
+      "area": "fiscal",
+      "title": "Preparacion del modelo 131",
+      "summary": "Resumen y bloqueos del pago fraccionado en estimacion objetiva.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.modelo_180",
+      "area": "fiscal",
+      "title": "Preparacion del modelo 180",
+      "summary": "Resumen anual de retenciones de arrendamientos.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.modelo_190",
+      "area": "fiscal",
+      "title": "Preparacion del modelo 190",
+      "summary": "Resumen anual de retenciones de trabajo y profesionales.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.modelo_200",
+      "area": "fiscal",
+      "title": "Preparacion del modelo 200",
+      "summary": "Resumen y bloqueos del Impuesto sobre Sociedades.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.modelo_202",
+      "area": "fiscal",
+      "title": "Preparacion del modelo 202",
+      "summary": "Resumen y bloqueos de pagos fraccionados del IS.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.modelo_347",
+      "area": "fiscal",
+      "title": "Preparacion del modelo 347",
+      "summary": "Agrupa operaciones por contraparte y marca el umbral de 3.005,06 EUR.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.modelo_349",
+      "area": "fiscal",
+      "title": "Preparacion del modelo 349",
+      "summary": "Agrupa operaciones intracomunitarias declaradas.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.modelo_390",
+      "area": "fiscal",
+      "title": "Preparacion del modelo 390",
+      "summary": "Resumen anual de IVA por tipo y bloqueos documentales.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.motor_130",
+      "area": "fiscal",
+      "title": "Motor acotado del modelo 130",
+      "summary": "Ejecuta el motor AEAT 2026 del 130 (autonomo, estimacion directa normal) sin persistir.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.motor_303",
+      "area": "fiscal",
+      "title": "Motor acotado del modelo 303",
+      "summary": "Ejecuta el motor AEAT 2026 del 303 (territorio comun, IVA interior) sin persistir.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.obligaciones_propuesta",
+      "area": "fiscal",
+      "title": "Simulacion de expedientes",
+      "summary": "Simula que expedientes se crearian desde las obligaciones; no escribe nada.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.fiscal.recargo_equivalencia",
+      "area": "fiscal",
+      "title": "Recargo de equivalencia",
+      "summary": "Calcula cuota de IVA, recargo y total con los tipos indicados.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.laboral.ausencia_saldo",
+      "area": "laboral",
+      "title": "Saldo de vacaciones",
+      "summary": "Calcula dias permitidos, disfrutados y restantes segun la politica.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.laboral.ausencia_solape",
+      "area": "laboral",
+      "title": "Solape de ausencias",
+      "summary": "Detecta solapes de una ausencia candidata con otras vigentes.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.laboral.cierre_jornada",
+      "area": "laboral",
+      "title": "Cierre de jornada",
+      "summary": "Ejecuta el motor RRHH de cierre sobre un snapshot sin persistir.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.laboral.contrato_checklist",
+      "area": "laboral",
+      "title": "Checklist de contrato laboral",
+      "summary": "Lista comprobaciones genericas segun la modalidad contractual.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.laboral.cotizacion",
+      "area": "laboral",
+      "title": "Cuotas de cotizacion",
+      "summary": "Calcula cuota de empresa y trabajador con tipos indicados.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.laboral.fichaje_emparejar",
+      "area": "laboral",
+      "title": "Emparejar fichajes",
+      "summary": "Empareja entradas y salidas y calcula minutos netos e incidencias.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.laboral.fichaje_minutos",
+      "area": "laboral",
+      "title": "Minutos netos de fichaje",
+      "summary": "Calcula minutos brutos, pausa y netos de un intervalo.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.laboral.finiquito",
+      "area": "laboral",
+      "title": "Liquidacion de finiquito",
+      "summary": "Calcula salario de dias trabajados y vacaciones pendientes.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.laboral.turno_cobertura",
+      "area": "laboral",
+      "title": "Cobertura de turnos",
+      "summary": "Calcula personas asignadas y huecos por dia.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.laboral.turno_validar",
+      "area": "laboral",
+      "title": "Validar cuadrante de turnos",
+      "summary": "Detecta solapes y descanso inferior al minimo indicado.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.legal.contrato_checklist",
+      "area": "legal",
+      "title": "Checklist de contrato mercantil",
+      "summary": "Revisa clausulas basicas de un contrato propuesto.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.legal.retencion_plan",
+      "area": "legal",
+      "title": "Plan de conservacion documental",
+      "summary": "Calcula plazos generales fiscales, mercantiles y laborales.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.legal.rgpd_registro",
+      "area": "legal",
+      "title": "Borrador de registro RGPD",
+      "summary": "Revisa actividades de tratamiento y campos que faltan.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.anulacion_preparar",
+      "area": "verifactu",
+      "title": "Preparar anulacion con motivo",
+      "summary": "Prepara el registro de anulacion y su motivo sin enviarlo a la AEAT.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.cadena_validar",
+      "area": "verifactu",
+      "title": "Validar cadena de huellas",
+      "summary": "Recalcula huellas y comprueba encadenamiento, duplicados y eslabones rotos.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.checklist",
+      "area": "verifactu",
+      "title": "Checklist de preparacion VeriFactu",
+      "summary": "Lista de comprobacion tecnica y documental de adaptacion.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.ejemplos_oficiales",
+      "area": "verifactu",
+      "title": "Ejemplos oficiales AEAT",
+      "summary": "Tres registros publicados por la AEAT con su huella esperada.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.estado",
+      "area": "verifactu",
+      "title": "Estado VeriFactu de la empresa",
+      "summary": "Evalua datos del emisor y bloqueos para preparar registros VeriFactu.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.huella_alta",
+      "area": "verifactu",
+      "title": "Huella de alta VeriFactu",
+      "summary": "Calcula la huella SHA-256 de un RegistroAlta con la cadena oficial AEAT.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.huella_anulacion",
+      "area": "verifactu",
+      "title": "Huella de anulacion VeriFactu",
+      "summary": "Calcula la huella SHA-256 de un RegistroAnulacion con la cadena oficial AEAT.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.lote_construir",
+      "area": "verifactu",
+      "title": "Construir lote VeriFactu",
+      "summary": "Encadena registros en un lote local sin firma ni remision.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.lote_resumen",
+      "area": "verifactu",
+      "title": "Resumen de lote VeriFactu",
+      "summary": "Resume altas, anulaciones, importes y huellas de un lote.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.numeracion_validar",
+      "area": "verifactu",
+      "title": "Validar numeracion de serie",
+      "summary": "Detecta duplicados y huecos basicos en una serie de numeros.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.qr_contenido",
+      "area": "verifactu",
+      "title": "Contenido y etiquetas del QR",
+      "summary": "Devuelve etiqueta 'QR tributario:', leyenda VERI*FACTU y contenido del QR.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.qr_url",
+      "area": "verifactu",
+      "title": "URL del QR tributario",
+      "summary": "Genera la URL de cotejo del QR tributario (pruebas o produccion).",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.rectificativa_preparar",
+      "area": "verifactu",
+      "title": "Preparar rectificativa R1-R5",
+      "summary": "Prepara tipo, factura rectificada y motivo de una rectificativa.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.registro_alta",
+      "area": "verifactu",
+      "title": "Registro de alta VeriFactu",
+      "summary": "Construye un RegistroAlta completo con huella y encadenamiento.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.registro_anulacion",
+      "area": "verifactu",
+      "title": "Registro de anulacion VeriFactu",
+      "summary": "Construye un RegistroAnulacion completo con huella y encadenamiento.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.simulacion_remision",
+      "area": "verifactu",
+      "title": "Simular remision AEAT",
+      "summary": "Simulacion local de aceptados/rechazados; no envia a la AEAT.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.xml_alta",
+      "area": "verifactu",
+      "title": "XML borrador de RegistroAlta",
+      "summary": "Genera XML borrador sin firma XAdES con los campos del RegistroAlta.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "gestoria.verifactu.xml_anulacion",
+      "area": "verifactu",
+      "title": "XML borrador de RegistroAnulacion",
+      "summary": "Genera XML borrador sin firma XAdES con los campos del RegistroAnulacion.",
+      "kind": "preparation",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "odoo.account.account.list",
+      "area": "odoo",
+      "title": "Leer cuentas contables Odoo",
+      "summary": "Lee account.account de una conexion Odoo validada.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "account"
+    },
+    {
+      "id": "odoo.account.check.printing.preview",
+      "area": "odoo",
+      "title": "Cheques",
+      "summary": "Preparar impresion de cheques (modulo Odoo Community 19 'account_check_printing'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "account_check_printing"
+    },
+    {
+      "id": "odoo.account.debit.note.preview",
+      "area": "odoo",
+      "title": "Notas de debito",
+      "summary": "Preparar nota de debito (modulo Odoo Community 19 'account_debit_note'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "account_debit_note"
+    },
+    {
+      "id": "odoo.account.edi.ubl.list",
+      "area": "odoo",
+      "title": "Facturas UBL/CII",
+      "summary": "Documentos electronicos UBL y CII (modulo Odoo Community 19 'account_edi_ubl_cii'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "account_edi_ubl_cii"
+    },
+    {
+      "id": "odoo.account.invoice.list",
+      "area": "odoo",
+      "title": "Leer facturas Odoo",
+      "summary": "Lee account.move de una conexion Odoo validada.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "account"
+    },
+    {
+      "id": "odoo.account.journal.list",
+      "area": "odoo",
+      "title": "Leer diarios contables Odoo",
+      "summary": "Lee account.journal de una conexion Odoo validada.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "account"
+    },
+    {
+      "id": "odoo.account.move.line.list",
+      "area": "odoo",
+      "title": "Leer apuntes contables Odoo",
+      "summary": "Lee account.move.line de una conexion Odoo validada.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "account"
+    },
+    {
+      "id": "odoo.account.payment.list",
+      "area": "odoo",
+      "title": "Pagos recibidos y emitidos",
+      "summary": "Pagos conciliados con facturas (modulo Odoo Community 19 'account_payment'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "account_payment"
+    },
+    {
+      "id": "odoo.account.qr.sepa.preview",
+      "area": "odoo",
+      "title": "QR SEPA de pago",
+      "summary": "Preparar contenido QR SEPA (modulo Odoo Community 19 'account_qr_code_sepa'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "account_qr_code_sepa"
+    },
+    {
+      "id": "odoo.account.tax.list",
+      "area": "odoo",
+      "title": "Leer impuestos Odoo",
+      "summary": "Lee account.tax de una conexion Odoo validada.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "account"
+    },
+    {
+      "id": "odoo.calendar.event.list",
+      "area": "odoo",
+      "title": "Leer eventos de calendario",
+      "summary": "Citas y reuniones (modulo Odoo Community 19 'calendar'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "calendar"
+    },
+    {
+      "id": "odoo.contacts.partner.list",
+      "area": "odoo",
+      "title": "Leer contactos Odoo",
+      "summary": "Lee res.partner de una conexion Odoo validada.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "contacts"
+    },
+    {
+      "id": "odoo.crm.lead.list",
+      "area": "odoo",
+      "title": "Leer oportunidades",
+      "summary": "Oportunidades y embudo comercial (modulo Odoo Community 19 'crm'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "crm"
+    },
+    {
+      "id": "odoo.crm.pipeline",
+      "area": "odoo",
+      "title": "Pipeline comercial ponderado",
+      "summary": "Agrega oportunidades por etapa y probabilidad.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": "crm"
+    },
+    {
+      "id": "odoo.crm.team.list",
+      "area": "odoo",
+      "title": "Leer equipos comerciales",
+      "summary": "Equipos y comerciales (modulo Odoo Community 19 'sales_team'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "sales_team"
+    },
+    {
+      "id": "odoo.currency.list",
+      "area": "odoo",
+      "title": "Leer monedas Odoo",
+      "summary": "Lee res.currency de una conexion Odoo validada.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "account"
+    },
+    {
+      "id": "odoo.delivery.carrier.list",
+      "area": "odoo",
+      "title": "Leer transportistas",
+      "summary": "Metodos de envio y tarifas (modulo Odoo Community 19 'delivery'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "delivery"
+    },
+    {
+      "id": "odoo.event.registration.list",
+      "area": "odoo",
+      "title": "Leer inscripciones a eventos",
+      "summary": "Asistentes y entradas (modulo Odoo Community 19 'event_sale'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "event_sale"
+    },
+    {
+      "id": "odoo.fleet.coste_km",
+      "area": "odoo",
+      "title": "Coste por kilometro de flota",
+      "summary": "Calcula coste por kilometro con costes y km indicados.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": "fleet"
+    },
+    {
+      "id": "odoo.fleet.service.list",
+      "area": "odoo",
+      "title": "Leer servicios de flota",
+      "summary": "Mantenimientos y costes de vehiculos (modulo Odoo Community 19 'fleet'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "fleet"
+    },
+    {
+      "id": "odoo.fleet.vehicle.list",
+      "area": "odoo",
+      "title": "Leer flota",
+      "summary": "Vehiculos, contratos y odometro (modulo Odoo Community 19 'fleet'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "fleet"
+    },
+    {
+      "id": "odoo.hr.attendance.list",
+      "area": "odoo",
+      "title": "Leer fichajes Odoo",
+      "summary": "Presencias y salidas (modulo Odoo Community 19 'hr_attendance'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "hr_attendance"
+    },
+    {
+      "id": "odoo.hr.employee.list",
+      "area": "odoo",
+      "title": "Leer empleados",
+      "summary": "Plantilla y datos laborales basicos (modulo Odoo Community 19 'hr'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "hr"
+    },
+    {
+      "id": "odoo.hr.expense.list",
+      "area": "odoo",
+      "title": "Leer gastos de empleados",
+      "summary": "Gastos y notas de gasto (modulo Odoo Community 19 'hr_expense'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "hr_expense"
+    },
+    {
+      "id": "odoo.hr.horas_extra",
+      "area": "odoo",
+      "title": "Horas por encima del umbral",
+      "summary": "Suma horas diarias y calcula exceso sobre el umbral indicado.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": "hr_attendance"
+    },
+    {
+      "id": "odoo.hr.leave.list",
+      "area": "odoo",
+      "title": "Leer ausencias y vacaciones",
+      "summary": "Solicitudes y saldos (modulo Odoo Community 19 'hr_holidays'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "hr_holidays"
+    },
+    {
+      "id": "odoo.hr.recruitment.list",
+      "area": "odoo",
+      "title": "Leer candidaturas",
+      "summary": "Vacantes y procesos de seleccion (modulo Odoo Community 19 'hr_recruitment'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "hr_recruitment"
+    },
+    {
+      "id": "odoo.hr.work.entry.list",
+      "area": "odoo",
+      "title": "Leer registros de trabajo",
+      "summary": "Entradas de jornada y ausencias (modulo Odoo Community 19 'hr_work_entry'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "hr_work_entry"
+    },
+    {
+      "id": "odoo.installed.modules.list",
+      "area": "odoo",
+      "title": "Leer modulos instalados en Odoo",
+      "summary": "Inventario de modulos y version de la instancia conectada.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "base"
+    },
+    {
+      "id": "odoo.l10n_es.chart.list",
+      "area": "odoo",
+      "title": "Plan contable espanol",
+      "summary": "Cuentas e impuestos del plan espanol (modulo Odoo Community 19 'l10n_es'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "l10n_es"
+    },
+    {
+      "id": "odoo.l10n_es.facturae.preview",
+      "area": "odoo",
+      "title": "Previsualizar Facturae",
+      "summary": "Generar borrador Facturae (modulo Odoo Community 19 'l10n_es_edi_facturae'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "l10n_es_edi_facturae"
+    },
+    {
+      "id": "odoo.l10n_es.pos.list",
+      "area": "odoo",
+      "title": "IVA en TPV espanol",
+      "summary": "Mapa de impuestos para punto de venta (modulo Odoo Community 19 'l10n_es_pos'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "l10n_es_pos"
+    },
+    {
+      "id": "odoo.l10n_es.sii.status",
+      "area": "odoo",
+      "title": "Estado SII",
+      "summary": "Presentaciones y libros del SII (modulo Odoo Community 19 'l10n_es_edi_sii'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "l10n_es_edi_sii"
+    },
+    {
+      "id": "odoo.l10n_es.tbai.status",
+      "area": "odoo",
+      "title": "Estado TicketBAI",
+      "summary": "Documentos y estado TicketBAI (modulo Odoo Community 19 'l10n_es_edi_tbai'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "l10n_es_edi_tbai"
+    },
+    {
+      "id": "odoo.l10n_es.verifactu.cancel.preview",
+      "area": "odoo",
+      "title": "Previsualizar anulacion VeriFactu",
+      "summary": "Preparar anulacion sin enviarla (modulo Odoo Community 19 'l10n_es_edi_verifactu'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "l10n_es_edi_verifactu"
+    },
+    {
+      "id": "odoo.l10n_es.verifactu.document.list",
+      "area": "odoo",
+      "title": "Documentos VeriFactu Odoo",
+      "summary": "Registros y estado de remision (modulo Odoo Community 19 'l10n_es_edi_verifactu'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "l10n_es_edi_verifactu"
+    },
+    {
+      "id": "odoo.l10n_es.verifactu.pos.list",
+      "area": "odoo",
+      "title": "VeriFactu en TPV",
+      "summary": "Documentos VeriFactu de punto de venta (modulo Odoo Community 19 'l10n_es_edi_verifactu_pos'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "l10n_es_edi_verifactu_pos"
+    },
+    {
+      "id": "odoo.l10n_es.verifactu.qr.preview",
+      "area": "odoo",
+      "title": "QR VeriFactu de factura Odoo",
+      "summary": "QR tributario de una factura concreta (modulo Odoo Community 19 'l10n_es_edi_verifactu'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "l10n_es_edi_verifactu"
+    },
+    {
+      "id": "odoo.l10n_es.verifactu.status",
+      "area": "odoo",
+      "title": "Estado VeriFactu Odoo",
+      "summary": "Empresa, certificado y cadena (modulo Odoo Community 19 'l10n_es_edi_verifactu'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "l10n_es_edi_verifactu"
+    },
+    {
+      "id": "odoo.l10n_es.verifactu_estado",
+      "area": "odoo",
+      "title": "Estado VeriFactu segun perfil",
+      "summary": "Revisa el perfil espanol de la empresa para preparar VeriFactu.",
+      "kind": "check",
+      "requiresOdoo": false,
+      "odooModule": "l10n_es_edi_verifactu"
+    },
+    {
+      "id": "odoo.lunch.order.list",
+      "area": "odoo",
+      "title": "Leer pedidos de comedor",
+      "summary": "Pedidos y usuarios de comedor (modulo Odoo Community 19 'lunch'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "lunch"
+    },
+    {
+      "id": "odoo.mail.message.list",
+      "area": "odoo",
+      "title": "Leer mensajes y actividades",
+      "summary": "Comunicaciones y actividades ligadas a registros (modulo Odoo Community 19 'mail'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "mail"
+    },
+    {
+      "id": "odoo.maintenance.request.list",
+      "area": "odoo",
+      "title": "Leer solicitudes de mantenimiento",
+      "summary": "Equipos y ordenes de mantenimiento (modulo Odoo Community 19 'maintenance'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "maintenance"
+    },
+    {
+      "id": "odoo.modules.depends",
+      "area": "odoo",
+      "title": "Dependencias de modulo Odoo",
+      "summary": "Calcula el cierre transitivo de dependencias declaradas.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "odoo.modules.info",
+      "area": "odoo",
+      "title": "Ficha de modulo Odoo",
+      "summary": "Devuelve nombre, resumen, categoria y dependencias de un modulo.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "odoo.modules.list",
+      "area": "odoo",
+      "title": "Listar modulos Odoo Community 19",
+      "summary": "Lista manifiestos incluidos de Odoo Community 19.0 con filtros.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "odoo.modules.search",
+      "area": "odoo",
+      "title": "Buscar modulos Odoo",
+      "summary": "Busca modulos por nombre, resumen o categoria en el catalogo incluido.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "odoo.modules.stats",
+      "area": "odoo",
+      "title": "Estadisticas de modulos Odoo",
+      "summary": "Cuenta modulos y aplicaciones por categoria principal.",
+      "kind": "read",
+      "requiresOdoo": false,
+      "odooModule": null
+    },
+    {
+      "id": "odoo.mrp.bom.list",
+      "area": "odoo",
+      "title": "Leer listas de materiales",
+      "summary": "Componentes y operaciones por producto (modulo Odoo Community 19 'mrp'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "mrp"
+    },
+    {
+      "id": "odoo.mrp.coste",
+      "area": "odoo",
+      "title": "Coste de fabricacion",
+      "summary": "Coste por despiece con componentes y operaciones, inspirado en mrp.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": "mrp"
+    },
+    {
+      "id": "odoo.mrp.production.list",
+      "area": "odoo",
+      "title": "Leer ordenes de fabricacion",
+      "summary": "Ordenes de produccion y su estado (modulo Odoo Community 19 'mrp'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "mrp"
+    },
+    {
+      "id": "odoo.mrp.workorder.list",
+      "area": "odoo",
+      "title": "Leer ordenes de trabajo",
+      "summary": "Operaciones de taller y tiempos (modulo Odoo Community 19 'mrp'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "mrp"
+    },
+    {
+      "id": "odoo.pos.cambio",
+      "area": "odoo",
+      "title": "Cambio en punto de venta",
+      "summary": "Calcula cambio o faltante de un cobro en mostrador.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": "point_of_sale"
+    },
+    {
+      "id": "odoo.pos.order.list",
+      "area": "odoo",
+      "title": "Leer tickets de TPV",
+      "summary": "Ventas de punto de venta (modulo Odoo Community 19 'point_of_sale'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "point_of_sale"
+    },
+    {
+      "id": "odoo.pos.session.list",
+      "area": "odoo",
+      "title": "Leer sesiones de TPV",
+      "summary": "Aperturas, cierres y arqueos (modulo Odoo Community 19 'point_of_sale'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "point_of_sale"
+    },
+    {
+      "id": "odoo.product.expiry.list",
+      "area": "odoo",
+      "title": "Leer caducidades",
+      "summary": "Lotes y fechas de caducidad (modulo Odoo Community 19 'product_expiry'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "product_expiry"
+    },
+    {
+      "id": "odoo.product.pricelist.list",
+      "area": "odoo",
+      "title": "Leer tarifas",
+      "summary": "Listas de precios y reglas (modulo Odoo Community 19 'product'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "product"
+    },
+    {
+      "id": "odoo.project.milestone.list",
+      "area": "odoo",
+      "title": "Leer hitos",
+      "summary": "Hitos facturables y su estado (modulo Odoo Community 19 'project'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "project"
+    },
+    {
+      "id": "odoo.project.rentabilidad",
+      "area": "odoo",
+      "title": "Rentabilidad de proyecto",
+      "summary": "Ingresos menos horas y gastos, inspirado en project y hr_timesheet.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": "project"
+    },
+    {
+      "id": "odoo.project.task.list",
+      "area": "odoo",
+      "title": "Leer tareas de proyecto",
+      "summary": "Tareas, plazos y responsables (modulo Odoo Community 19 'project'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "project"
+    },
+    {
+      "id": "odoo.project.timesheet.list",
+      "area": "odoo",
+      "title": "Leer partes de horas",
+      "summary": "Horas imputadas a tareas y proyectos (modulo Odoo Community 19 'hr_timesheet'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "hr_timesheet"
+    },
+    {
+      "id": "odoo.purchase.order.list",
+      "area": "odoo",
+      "title": "Leer ordenes de compra",
+      "summary": "Pedidos a proveedores y estado (modulo Odoo Community 19 'purchase'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "purchase"
+    },
+    {
+      "id": "odoo.purchase.requisition.list",
+      "area": "odoo",
+      "title": "Leer solicitudes de compra",
+      "summary": "Contrataciones y acuerdos marco (modulo Odoo Community 19 'purchase_requisition'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "purchase_requisition"
+    },
+    {
+      "id": "odoo.repair.order.list",
+      "area": "odoo",
+      "title": "Leer ordenes de reparacion",
+      "summary": "Reparaciones y su estado (modulo Odoo Community 19 'repair'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "repair"
+    },
+    {
+      "id": "odoo.sale.expense.list",
+      "area": "odoo",
+      "title": "Gastos imputados a ventas",
+      "summary": "Gastos reembolsables ligados a pedidos (modulo Odoo Community 19 'sale_expense'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "sale_expense"
+    },
+    {
+      "id": "odoo.sale.loyalty.list",
+      "area": "odoo",
+      "title": "Programas y cupones",
+      "summary": "Reglas de fidelizacion y promociones (modulo Odoo Community 19 'sale_loyalty'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "sale_loyalty"
+    },
+    {
+      "id": "odoo.sale.management.report",
+      "area": "odoo",
+      "title": "Resumen de ventas",
+      "summary": "Agregados de ventas y margenes (modulo Odoo Community 19 'sale_management'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "sale_management"
+    },
+    {
+      "id": "odoo.sale.margin",
+      "area": "odoo",
+      "title": "Margen de ventas",
+      "summary": "Calcula margen por lineas con coste, inspirado en sale_margin.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": "sale_margin"
+    },
+    {
+      "id": "odoo.sale.order.list",
+      "area": "odoo",
+      "title": "Leer pedidos de venta",
+      "summary": "Pedidos, estado de entrega y facturacion (modulo Odoo Community 19 'sale'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "sale"
+    },
+    {
+      "id": "odoo.sale.quotation.list",
+      "area": "odoo",
+      "title": "Leer presupuestos",
+      "summary": "Presupuestos enviados y aceptados (modulo Odoo Community 19 'sale'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "sale"
+    },
+    {
+      "id": "odoo.sale.timesheet.list",
+      "area": "odoo",
+      "title": "Horas facturables por pedido",
+      "summary": "Partes de horas relacionadas con ventas (modulo Odoo Community 19 'sale_timesheet'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "sale_timesheet"
+    },
+    {
+      "id": "odoo.stock.picking.list",
+      "area": "odoo",
+      "title": "Leer albaranes",
+      "summary": "Recepciones, entregas y transferencias (modulo Odoo Community 19 'stock'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "stock"
+    },
+    {
+      "id": "odoo.stock.quant.list",
+      "area": "odoo",
+      "title": "Leer existencias",
+      "summary": "Cuantos por producto y ubicacion (modulo Odoo Community 19 'stock'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "stock"
+    },
+    {
+      "id": "odoo.stock.reorder",
+      "area": "odoo",
+      "title": "Punto de pedido",
+      "summary": "Calcula cantidad a pedir con minimo, maximo y multiplo de compra.",
+      "kind": "calculation",
+      "requiresOdoo": false,
+      "odooModule": "stock"
+    },
+    {
+      "id": "odoo.stock.valuation",
+      "area": "odoo",
+      "title": "Valoracion de inventario",
+      "summary": "Coste y valor contable del stock (modulo Odoo Community 19 'stock_account'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "stock_account"
+    },
+    {
+      "id": "odoo.survey.response.list",
+      "area": "odoo",
+      "title": "Leer encuestas",
+      "summary": "Respuestas y participacion (modulo Odoo Community 19 'survey'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "survey"
+    },
+    {
+      "id": "odoo.website.sale.order.list",
+      "area": "odoo",
+      "title": "Pedidos de tienda online",
+      "summary": "Pedidos y carritos (modulo Odoo Community 19 'website_sale'). Requiere conexion validada y ampliacion del adaptador.",
+      "kind": "read",
+      "requiresOdoo": true,
+      "odooModule": "website_sale"
+    }
+  ]
+}

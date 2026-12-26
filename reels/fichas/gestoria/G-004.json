@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-004",
+  "serie": "gestoria",
+  "bloque": "Contabilidad",
+  "capacidad": "gestoria.contabilidad.activo_valor_neto",
+  "capacidad_titulo": "Valor neto contable de activo",
+  "resumen_capacidad": "Calcula adquisicion menos amortizacion acumulada y deterioro.",
+  "area": "contabilidad",
+  "tema": "contabilidad",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Valor neto contable de un activo",
+  "gancho": "¿Cuánto vale hoy tu máquina?",
+  "ensena": "Calcula el valor neto de un activo: adquisición menos amortización y deterioro. Ves lo que vale hoy en tus libros.",
+  "demo": "«Calcula el valor neto de un activo de 12.000 euros con su amortización».",
+  "texto_pantalla": [
+    "Valor neto contable",
+    "Adquisición menos amortización",
+    "Lo que vale hoy"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "machinery factory",
+    "accounting ledger",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

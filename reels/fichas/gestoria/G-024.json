@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-024",
+  "serie": "gestoria",
+  "bloque": "Empresa",
+  "capacidad": "gestoria.empresa.expedientes_listar",
+  "capacidad_titulo": "Listar expedientes",
+  "resumen_capacidad": "Lista expedientes internos de la empresa.",
+  "area": "empresa",
+  "tema": "empresa",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Listar expedientes",
+  "gancho": "¿Qué tienes abierto?",
+  "ensena": "Lista los expedientes internos de la empresa. Tienes la vista general en segundos.",
+  "demo": "«Lista los expedientes internos».",
+  "texto_pantalla": [
+    "Expedientes abiertos",
+    "Listado interno",
+    "Vista general"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Míralo en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "corporativa suave",
+  "stock": [
+    "office folders",
+    "task board",
+    "case files"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

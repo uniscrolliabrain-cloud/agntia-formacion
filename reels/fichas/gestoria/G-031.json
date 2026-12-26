@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-031",
+  "serie": "gestoria",
+  "bloque": "Facturación y cobros",
+  "capacidad": "gestoria.factura.desglose_impuestos",
+  "capacidad_titulo": "Desglose por tipos de impuesto",
+  "resumen_capacidad": "Agrupa bases y cuotas por tipo impositivo.",
+  "area": "facturacion",
+  "tema": "factura",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Desglose por tipo de impuesto",
+  "gancho": "Tus impuestos, tipo por tipo.",
+  "ensena": "Agrupa bases y cuotas por tipo de impuesto. Ves cuánto es 21 %, cuánto es 10 % y cuánto es 4 %.",
+  "demo": "«Desglosa los impuestos por tipo».",
+  "texto_pantalla": [
+    "21 %, 10 %, 4 %",
+    "Base y cuota",
+    "Desglose ordenado"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide esta revisión en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "receipt calculator",
+    "tax paperwork",
+    "spreadsheet"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

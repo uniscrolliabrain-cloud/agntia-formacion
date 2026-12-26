@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-009",
+  "serie": "gestoria",
+  "bloque": "Contabilidad",
+  "capacidad": "gestoria.contabilidad.banco_conciliar",
+  "capacidad_titulo": "Propuesta de conciliacion bancaria",
+  "resumen_capacidad": "Empareja movimientos de banco y registros por importe y fecha.",
+  "area": "contabilidad",
+  "tema": "contabilidad",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Propuesta de conciliación bancaria",
+  "gancho": "¿Qué movimiento es cada cobro?",
+  "ensena": "Empareja movimientos del banco con tus registros por importe y fecha. Revisas las propuestas y decides.",
+  "demo": "«Propón la conciliación entre estos movimientos y estos registros».",
+  "texto_pantalla": [
+    "Banco y registros",
+    "Mismo importe y fecha",
+    "Tú revisas"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo revisa y avisa: no modifica nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "bank statement",
+    "online banking",
+    "reconciliation work"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

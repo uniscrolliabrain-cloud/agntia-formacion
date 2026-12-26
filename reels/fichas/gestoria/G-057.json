@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-057",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.motor_303",
+  "capacidad_titulo": "Motor acotado del modelo 303",
+  "resumen_capacidad": "Ejecuta el motor AEAT 2026 del 303 (territorio comun, IVA interior) sin persistir.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Motor del modelo 303",
+  "gancho": "El 303, con las reglas de la AEAT.",
+  "ensena": "Calcula el modelo 303 de IVA interior en territorio común con datos oficiales 2026. Ves el resultado sin tocar la base.",
+  "demo": "«Calcula el modelo 303 del trimestre».",
+  "texto_pantalla": [
+    "Modelo 303",
+    "IVA interior",
+    "Motor AEAT 2026"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "tax form",
+    "quarterly tax",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-038",
+  "serie": "gestoria",
+  "bloque": "Facturación y cobros",
+  "capacidad": "gestoria.factura.vencimiento",
+  "capacidad_titulo": "Fecha de vencimiento",
+  "resumen_capacidad": "Suma dias a la fecha de emision para obtener el vencimiento.",
+  "area": "facturacion",
+  "tema": "factura",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Fecha de vencimiento",
+  "gancho": "¿Qué día vence esta factura?",
+  "ensena": "Suma los días de pago a la fecha de emisión. Fijas el vencimiento sin mirar el calendario.",
+  "demo": "«¿Qué día vence una factura emitida hoy a 30 días?».",
+  "texto_pantalla": [
+    "Fecha de vencimiento",
+    "Días de pago",
+    "Sin mirar calendario"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide esta revisión en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "calendar desk",
+    "date reminder",
+    "office planning"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-065",
+  "serie": "gestoria",
+  "bloque": "Laboral",
+  "capacidad": "gestoria.laboral.fichaje_emparejar",
+  "capacidad_titulo": "Emparejar fichajes",
+  "resumen_capacidad": "Empareja entradas y salidas y calcula minutos netos e incidencias.",
+  "area": "laboral",
+  "tema": "laboral",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Emparejar fichajes",
+  "gancho": "Entradas, salidas y minutos netos.",
+  "ensena": "Empareja fichajes y calcula minutos netos e incidencias. Detecta quién olvidó fichar la salida.",
+  "demo": "«Empareja estos fichajes y calcula los minutos netos».",
+  "texto_pantalla": [
+    "Entradas y salidas",
+    "Minutos netos",
+    "Incidencias claras"
+  ],
+  "publico": "pymes con empleados",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "time clock machine",
+    "office employees",
+    "work schedule"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

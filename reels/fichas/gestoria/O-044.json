@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-044",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.modules.depends",
+  "capacidad_titulo": "Dependencias de modulo Odoo",
+  "resumen_capacidad": "Calcula el cierre transitivo de dependencias declaradas.",
+  "area": "odoo",
+  "tema": "general",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Dependencias de módulo Odoo",
+  "gancho": "¿De qué depende este módulo?",
+  "ensena": "Calcula el cierre transitivo de dependencias declaradas. Ves todo lo que necesita un módulo antes de instalarlo.",
+  "demo": "«¿De qué depende el módulo l10n_es_edi_verifactu?».",
+  "texto_pantalla": [
+    "Dependencias",
+    "Cierre completo",
+    "Catálogo Odoo 19"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "software modules",
+    "code dependencies",
+    "computer screen"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

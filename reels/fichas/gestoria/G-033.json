@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-033",
+  "serie": "gestoria",
+  "bloque": "Facturación y cobros",
+  "capacidad": "gestoria.factura.linea",
+  "capacidad_titulo": "Calculo de linea de factura",
+  "resumen_capacidad": "Calcula base, cuota y total de una linea.",
+  "area": "facturacion",
+  "tema": "factura",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Línea de factura",
+  "gancho": "Una línea bien calculada.",
+  "ensena": "Calcula base, cuota y total de una línea de factura. Sin errores de redondeo a mano.",
+  "demo": "«Calcula la línea: 3 unidades a 150 euros con IVA».",
+  "texto_pantalla": [
+    "Base, cuota y total",
+    "Una línea",
+    "Sin errores"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide esta revisión en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "invoice writing",
+    "calculator",
+    "accountant desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

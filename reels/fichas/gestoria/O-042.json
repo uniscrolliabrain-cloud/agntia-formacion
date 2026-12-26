@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-042",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.mail.message.list",
+  "capacidad_titulo": "Leer mensajes y actividades",
+  "resumen_capacidad": "Comunicaciones y actividades ligadas a registros (modulo Odoo Community 19 'mail'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "mail",
+  "modulo_odoo": "mail",
+  "requiere_odoo": true,
+  "titulo": "Mensajes y actividades (Odoo)",
+  "gancho": "Lo que se dijo sobre cada registro.",
+  "ensena": "Lee las comunicaciones y actividades ligadas a registros de Odoo. Sigues el hilo sin abrir cada ficha.",
+  "demo": "«Lee los mensajes y actividades de esta oportunidad».",
+  "texto_pantalla": [
+    "Mensajes y actividades",
+    "Ligados a registros",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "email inbox",
+    "chat messages",
+    "office desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

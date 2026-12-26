@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-040",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.interes_demora",
+  "capacidad_titulo": "Interes de demora",
+  "resumen_capacidad": "Calcula interes simple por dias sobre una base.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Interés de demora",
+  "gancho": "Pagar tarde tiene precio.",
+  "ensena": "Calcula el interés simple por días sobre una base. Tienes la cifra antes de que llegue la liquidación.",
+  "demo": "«Calcula el interés de demora de 5.000 euros a 45 días».",
+  "texto_pantalla": [
+    "Interés de demora",
+    "Días sobre base",
+    "Cifra clara"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "tax papers",
+    "calculator money",
+    "government form"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

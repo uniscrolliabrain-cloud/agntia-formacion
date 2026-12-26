@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-051",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.mrp.production.list",
+  "capacidad_titulo": "Leer ordenes de fabricacion",
+  "resumen_capacidad": "Ordenes de produccion y su estado (modulo Odoo Community 19 'mrp'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "mrp",
+  "modulo_odoo": "mrp",
+  "requiere_odoo": true,
+  "titulo": "Órdenes de fabricación (Odoo)",
+  "gancho": "¿Qué se está fabricando?",
+  "ensena": "Lee las órdenes de producción y su estado en Odoo. Sigues la fábrica conectada.",
+  "demo": "«Lee las órdenes de fabricación».",
+  "texto_pantalla": [
+    "Órdenes de fabricación",
+    "Estado de producción",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "factory line",
+    "production plan",
+    "industrial worker"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

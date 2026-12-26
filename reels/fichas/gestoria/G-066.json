@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-066",
+  "serie": "gestoria",
+  "bloque": "Laboral",
+  "capacidad": "gestoria.laboral.fichaje_minutos",
+  "capacidad_titulo": "Minutos netos de fichaje",
+  "resumen_capacidad": "Calcula minutos brutos, pausa y netos de un intervalo.",
+  "area": "laboral",
+  "tema": "laboral",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Minutos netos de fichaje",
+  "gancho": "¿Cuánto duró la jornada de verdad?",
+  "ensena": "Calcula minutos brutos, pausa y netos de un intervalo. Sin restar de cabeza.",
+  "demo": "«Calcula los minutos netos de 08:00 a 15:30 con 30 minutos de pausa».",
+  "texto_pantalla": [
+    "Minutos netos",
+    "Brutos menos pausa",
+    "Sin calcular a mano"
+  ],
+  "publico": "pymes con empleados",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "wristwatch clock",
+    "office clock",
+    "timesheet"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

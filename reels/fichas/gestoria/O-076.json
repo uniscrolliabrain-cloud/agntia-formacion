@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-076",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.survey.response.list",
+  "capacidad_titulo": "Leer encuestas",
+  "resumen_capacidad": "Respuestas y participacion (modulo Odoo Community 19 'survey'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "survey",
+  "modulo_odoo": "survey",
+  "requiere_odoo": true,
+  "titulo": "Encuestas (Odoo)",
+  "gancho": "¿Qué respondieron tus clientes?",
+  "ensena": "Lee las respuestas y la participación de encuestas en Odoo. Consultas los resultados sin abrir el módulo.",
+  "demo": "«Lee las respuestas de la encuesta».",
+  "texto_pantalla": [
+    "Encuestas",
+    "Respuestas y participación",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "survey form",
+    "feedback satisfaction",
+    "checklist clipboard"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

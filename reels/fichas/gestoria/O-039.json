@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-039",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.l10n_es.verifactu.status",
+  "capacidad_titulo": "Estado VeriFactu Odoo",
+  "resumen_capacidad": "Empresa, certificado y cadena (modulo Odoo Community 19 'l10n_es_edi_verifactu'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "l10n_es_edi_verifactu",
+  "modulo_odoo": "l10n_es_edi_verifactu",
+  "requiere_odoo": true,
+  "titulo": "Estado VeriFactu en Odoo",
+  "gancho": "¿Tu Odoo está listo para VeriFactu?",
+  "ensena": "Lee la empresa, el certificado y la cadena VeriFactu en Odoo. Ves qué falta para emitir.",
+  "demo": "«Lee el estado VeriFactu en Odoo».",
+  "texto_pantalla": [
+    "Estado VeriFactu",
+    "Empresa, certificado y cadena",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "certificate document",
+    "laptop security",
+    "accounting office"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

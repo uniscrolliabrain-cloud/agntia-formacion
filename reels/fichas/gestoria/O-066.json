@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-066",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.sale.loyalty.list",
+  "capacidad_titulo": "Programas y cupones",
+  "resumen_capacidad": "Reglas de fidelizacion y promociones (modulo Odoo Community 19 'sale_loyalty'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "sale_loyalty",
+  "modulo_odoo": "sale_loyalty",
+  "requiere_odoo": true,
+  "titulo": "Programas y cupones (Odoo)",
+  "gancho": "¿Qué promoción tienes activa?",
+  "ensena": "Lee las reglas de fidelización y promociones de Odoo. Consultas cupones y condiciones.",
+  "demo": "«Lee los programas y cupones activos».",
+  "texto_pantalla": [
+    "Fidelización y cupones",
+    "Reglas y promociones",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "coupon discount",
+    "loyalty card",
+    "shop offer"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

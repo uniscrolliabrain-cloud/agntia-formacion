@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-063",
+  "serie": "gestoria",
+  "bloque": "Laboral",
+  "capacidad": "gestoria.laboral.contrato_checklist",
+  "capacidad_titulo": "Checklist de contrato laboral",
+  "resumen_capacidad": "Lista comprobaciones genericas segun la modalidad contractual.",
+  "area": "laboral",
+  "tema": "laboral",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Checklist de contrato laboral",
+  "gancho": "Antes de firmar, repasa el contrato.",
+  "ensena": "Lista las comprobaciones básicas según la modalidad de contrato. Te avisa de lo que falta.",
+  "demo": "«Revisa el checklist de este contrato laboral».",
+  "texto_pantalla": [
+    "Checklist laboral",
+    "Según la modalidad",
+    "Antes de firmar"
+  ],
+  "publico": "pymes con empleados",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo revisa y avisa: no modifica nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "signing contract",
+    "employment papers",
+    "office meeting"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

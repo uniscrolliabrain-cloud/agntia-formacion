@@ -1,0 +1,25 @@
+{
+  "_nota": "Ajustes de partida para un reel vertical en agntia-video / Agntia Code. Copia el bloque «settings» al actualizar el proyecto; el «plan» se construye con los archivos subidos y los overlays que salen de reels/video/guion-a-editor.mjs. Los nombres de campo son los del contrato de agntia-video 0.4.0.",
+  "settings": {
+    "source_language": "es",
+    "subtitles": "original",
+    "fit": "crop",
+    "format": "vertical",
+    "voice_enhancement": "ai",
+    "voice_strength": 0.8,
+    "music": {
+      "asset_id": null,
+      "volume": 0.15,
+      "start": 0,
+      "loop": true,
+      "ducking": true,
+      "fade_seconds": 0.5
+    }
+  },
+  "plan": {
+    "segments": [],
+    "clips": [],
+    "captions": null,
+    "overlays": []
+  }
+}

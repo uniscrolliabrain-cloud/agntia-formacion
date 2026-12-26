@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-025",
+  "serie": "gestoria",
+  "bloque": "Empresa",
+  "capacidad": "gestoria.empresa.exportar_resumen",
+  "capacidad_titulo": "Resumen de exportacion",
+  "resumen_capacidad": "Cuenta objetos del expediente sin volcar todo el contenido.",
+  "area": "empresa",
+  "tema": "empresa",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Resumen de exportación",
+  "gancho": "Exporta sin volcar todo.",
+  "ensena": "Cuenta los objetos del expediente sin copiar todo el contenido. Revisas qué incluye antes de exportar.",
+  "demo": "«Dame el resumen de exportación del expediente».",
+  "texto_pantalla": [
+    "Resumen de exportación",
+    "Qué entra",
+    "Sin volcar todo"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Míralo en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "corporativa suave",
+  "stock": [
+    "export files",
+    "archive download",
+    "folder documents"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

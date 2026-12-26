@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-060",
+  "serie": "gestoria",
+  "bloque": "Laboral",
+  "capacidad": "gestoria.laboral.ausencia_saldo",
+  "capacidad_titulo": "Saldo de vacaciones",
+  "resumen_capacidad": "Calcula dias permitidos, disfrutados y restantes segun la politica.",
+  "area": "laboral",
+  "tema": "laboral",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Saldo de vacaciones",
+  "gancho": "¿Cuántos días le quedan?",
+  "ensena": "Calcula los días permitidos, disfrutados y pendientes según la política de la empresa. Lo ves sin abrir tres hojas.",
+  "demo": "«Calcula el saldo de vacaciones de esta persona».",
+  "texto_pantalla": [
+    "Saldo de vacaciones",
+    "Permitidos y disfrutados",
+    "Días restantes"
+  ],
+  "publico": "pymes con empleados",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "calendar vacation",
+    "beach holiday",
+    "planning note"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

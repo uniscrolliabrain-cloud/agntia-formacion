@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-020",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.fleet.service.list",
+  "capacidad_titulo": "Leer servicios de flota",
+  "resumen_capacidad": "Mantenimientos y costes de vehiculos (modulo Odoo Community 19 'fleet'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "fleet",
+  "modulo_odoo": "fleet",
+  "requiere_odoo": true,
+  "titulo": "Servicios de flota (Odoo)",
+  "gancho": "Mantenimientos de tu flota, listados.",
+  "ensena": "Lee los mantenimientos y costes de vehículos en Odoo. Ves qué toca y cuánto costó.",
+  "demo": "«Lee los servicios de la flota».",
+  "texto_pantalla": [
+    "Mantenimientos",
+    "Costes de vehículo",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "car repair",
+    "fleet truck",
+    "workshop"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

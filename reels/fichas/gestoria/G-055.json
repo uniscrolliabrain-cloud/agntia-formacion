@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-055",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.modelo_390",
+  "capacidad_titulo": "Preparacion del modelo 390",
+  "resumen_capacidad": "Resumen anual de IVA por tipo y bloqueos documentales.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Preparación del modelo 390",
+  "gancho": "El resumen anual del IVA.",
+  "ensena": "Resume el IVA anual por tipo y marca los bloqueos documentales. Compruebas qué falta antes de presentar.",
+  "demo": "«Prepara el modelo 390 del año».",
+  "texto_pantalla": [
+    "Modelo 390",
+    "Resumen anual de IVA",
+    "Bloqueos documentales"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "annual report",
+    "tax summary",
+    "office desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

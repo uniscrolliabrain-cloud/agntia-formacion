@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-081",
+  "serie": "gestoria",
+  "bloque": "VeriFactu",
+  "capacidad": "gestoria.verifactu.lote_resumen",
+  "capacidad_titulo": "Resumen de lote VeriFactu",
+  "resumen_capacidad": "Resume altas, anulaciones, importes y huellas de un lote.",
+  "area": "verifactu",
+  "tema": "verifactu",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Resumen de lote VeriFactu",
+  "gancho": "¿Qué lleva tu lote?",
+  "ensena": "Resume altas, anulaciones, importes y huellas de un lote. Revisas el lote antes de remitirlo.",
+  "demo": "«Resume este lote VeriFactu».",
+  "texto_pantalla": [
+    "Resumen del lote",
+    "Altas y anulaciones",
+    "Importes y huellas"
+  ],
+  "publico": "autónomos y pymes con obligación VeriFactu",
+  "cta": "Prepara tu VeriFactu con Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "report summary",
+    "invoice list",
+    "computer screen"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

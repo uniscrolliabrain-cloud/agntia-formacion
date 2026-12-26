@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-006",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.account.journal.list",
+  "capacidad_titulo": "Leer diarios contables Odoo",
+  "resumen_capacidad": "Lee account.journal de una conexion Odoo validada.",
+  "area": "odoo",
+  "tema": "account",
+  "modulo_odoo": "account",
+  "requiere_odoo": true,
+  "titulo": "Diarios contables de Odoo",
+  "gancho": "¿Qué diarios tienes abiertos?",
+  "ensena": "Lee los diarios contables de tu Odoo validado. Ves sus cuentas y su configuración.",
+  "demo": "«Lee los diarios contables».",
+  "texto_pantalla": [
+    "Diarios contables",
+    "Configuración visible",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "accounting journal",
+    "ledger book",
+    "finance office"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

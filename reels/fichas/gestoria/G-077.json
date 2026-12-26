@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-077",
+  "serie": "gestoria",
+  "bloque": "VeriFactu",
+  "capacidad": "gestoria.verifactu.estado",
+  "capacidad_titulo": "Estado VeriFactu de la empresa",
+  "resumen_capacidad": "Evalua datos del emisor y bloqueos para preparar registros VeriFactu.",
+  "area": "verifactu",
+  "tema": "verifactu",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Estado VeriFactu de la empresa",
+  "gancho": "¿Puede tu empresa emitir con VeriFactu?",
+  "ensena": "Evalúa los datos del emisor y los bloqueos para preparar registros VeriFactu. Ves qué falta antes de empezar.",
+  "demo": "«Revisa el estado VeriFactu de mi empresa».",
+  "texto_pantalla": [
+    "Estado VeriFactu",
+    "Datos del emisor",
+    "Bloqueos claros"
+  ],
+  "publico": "autónomos y pymes con obligación VeriFactu",
+  "cta": "Prepara tu VeriFactu con Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "business check",
+    "tax office",
+    "laptop review"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

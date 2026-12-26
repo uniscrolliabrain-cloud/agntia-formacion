@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-043",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.maintenance.request.list",
+  "capacidad_titulo": "Leer solicitudes de mantenimiento",
+  "resumen_capacidad": "Equipos y ordenes de mantenimiento (modulo Odoo Community 19 'maintenance'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "maintenance",
+  "modulo_odoo": "maintenance",
+  "requiere_odoo": true,
+  "titulo": "Mantenimiento (Odoo)",
+  "gancho": "¿Qué equipo necesita arreglo?",
+  "ensena": "Lee los equipos y órdenes de mantenimiento de Odoo. Ves las solicitudes abiertas.",
+  "demo": "«Lee las solicitudes de mantenimiento».",
+  "texto_pantalla": [
+    "Solicitudes de mantenimiento",
+    "Equipos y órdenes",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "repair tools",
+    "industrial maintenance",
+    "workshop"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

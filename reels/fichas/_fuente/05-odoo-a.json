@@ -1,0 +1,362 @@
+[
+  {
+    "capacidad": "odoo.account.account.list",
+    "titulo": "Leer cuentas contables de Odoo",
+    "gancho": "Tu plan de cuentas, desde Agntia.",
+    "ensena": "Lee las cuentas contables de tu Odoo validado. Consultas el plan sin cambiar de pantalla.",
+    "demo": "Con Odoo conectado: «Lee las cuentas contables».",
+    "texto": ["Cuentas contables", "Directo de tu Odoo", "Solo lectura"],
+    "stock": ["accounting software", "chart of accounts", "computer screen"]
+  },
+  {
+    "capacidad": "odoo.account.check.printing.preview",
+    "titulo": "Cheques: borrador de impresión",
+    "gancho": "Cheques preparados, no impresos.",
+    "ensena": "Prepara los datos de impresión de cheques desde Odoo. No imprime ni firma: deja el borrador listo para revisar.",
+    "demo": "«Prepara la impresión de este cheque».",
+    "texto": ["Borrador de cheque", "Solo preparar", "No imprime"],
+    "stock": ["bank check", "printer paper", "office finance"]
+  },
+  {
+    "capacidad": "odoo.account.debit.note.preview",
+    "titulo": "Notas de débito",
+    "gancho": "Nota de débito, a borrador.",
+    "ensena": "Prepara una nota de débito a partir de tu Odoo validado. No la emite: tú revisas antes.",
+    "demo": "«Prepara la nota de débito de esta factura».",
+    "texto": ["Nota de débito", "Borrador listo", "Tú revisas"],
+    "stock": ["debit card invoice", "accounting desk", "paperwork"]
+  },
+  {
+    "capacidad": "odoo.account.edi.ubl.list",
+    "titulo": "Facturas UBL y CII",
+    "gancho": "Tus facturas electrónicas, listadas.",
+    "ensena": "Lista los documentos electrónicos UBL y CII de Odoo. Ves qué facturas electrónicas tienes.",
+    "demo": "«Lista las facturas UBL y CII».",
+    "texto": ["Facturas UBL/CII", "Documentos electrónicos", "Desde Odoo"],
+    "stock": ["electronic invoice", "xml file", "computer office"]
+  },
+  {
+    "capacidad": "odoo.account.invoice.list",
+    "titulo": "Facturas en Odoo",
+    "gancho": "Tus facturas de Odoo, aquí.",
+    "ensena": "Lee las facturas de Odoo validado. Consultas estado e importes desde Agntia sin exportar.",
+    "demo": "«Lee las facturas del último trimestre».",
+    "texto": ["Facturas de Odoo", "Estado e importes", "Solo lectura"],
+    "stock": ["invoice list", "accounting software", "office laptop"]
+  },
+  {
+    "capacidad": "odoo.account.journal.list",
+    "titulo": "Diarios contables de Odoo",
+    "gancho": "¿Qué diarios tienes abiertos?",
+    "ensena": "Lee los diarios contables de tu Odoo validado. Ves sus cuentas y su configuración.",
+    "demo": "«Lee los diarios contables».",
+    "texto": ["Diarios contables", "Configuración visible", "Desde Odoo"],
+    "stock": ["accounting journal", "ledger book", "finance office"]
+  },
+  {
+    "capacidad": "odoo.account.move.line.list",
+    "titulo": "Apuntes contables de Odoo",
+    "gancho": "Apunte a apunte, sin exportar.",
+    "ensena": "Lee los apuntes contables de Odoo validado. Revisas movimientos sin tocar la base.",
+    "demo": "«Lee los apuntes contables de este mes».",
+    "texto": ["Apuntes contables", "Mes a mes", "Solo lectura"],
+    "stock": ["accounting entries", "spreadsheet screen", "office desk"]
+  },
+  {
+    "capacidad": "odoo.account.payment.list",
+    "titulo": "Pagos de Odoo",
+    "gancho": "¿Quién pagó y quién no?",
+    "ensena": "Lee los pagos recibidos y emitidos, conciliados con facturas en Odoo. Aclaras cobros y pagos.",
+    "demo": "«Lee los pagos conciliados de este mes».",
+    "texto": ["Pagos recibidos y emitidos", "Conciliados con facturas", "En Odoo"],
+    "stock": ["online payment", "bank transfer", "finance desk"]
+  },
+  {
+    "capacidad": "odoo.account.qr.sepa.preview",
+    "titulo": "QR SEPA de pago",
+    "gancho": "Cobra con un QR SEPA.",
+    "ensena": "Prepara el contenido de un QR SEPA de pago. No genera la factura: ves el contenido antes de usarlo.",
+    "demo": "«Prepara el QR SEPA de este pago».",
+    "texto": ["QR SEPA", "Borrador listo", "Solo preparar"],
+    "stock": ["qr payment", "phone paying", "europe bank"]
+  },
+  {
+    "capacidad": "odoo.account.tax.list",
+    "titulo": "Impuestos de Odoo",
+    "gancho": "Los impuestos de tu Odoo, a la vista.",
+    "ensena": "Lee los impuestos configurados en Odoo validado. Compruebas tipos y cuentas.",
+    "demo": "«Lee los impuestos de Odoo».",
+    "texto": ["Impuestos Odoo", "Tipos y cuentas", "Solo lectura"],
+    "stock": ["tax percentage", "accounting screen", "calculator"]
+  },
+  {
+    "capacidad": "odoo.calendar.event.list",
+    "titulo": "Eventos de calendario (Odoo)",
+    "gancho": "Tu agenda de Odoo, desde Agntia.",
+    "ensena": "Lee las citas y reuniones de Odoo. Consultas tu agenda conectada sin abrir el calendario.",
+    "demo": "«Lee los eventos de esta semana».",
+    "texto": ["Citas y reuniones", "Desde Odoo", "Solo lectura"],
+    "stock": ["calendar app", "meeting schedule", "desk calendar"]
+  },
+  {
+    "capacidad": "odoo.contacts.partner.list",
+    "titulo": "Contactos de Odoo",
+    "gancho": "Clientes y proveedores, al día.",
+    "ensena": "Lee los contactos de Odoo validado. Consultas los datos de clientes y proveedores.",
+    "demo": "«Lee los contactos de Odoo».",
+    "texto": ["Contactos", "Clientes y proveedores", "Solo lectura"],
+    "stock": ["contacts list", "address book", "business phone"]
+  },
+  {
+    "capacidad": "odoo.crm.lead.list",
+    "titulo": "Oportunidades comerciales (Odoo)",
+    "gancho": "¿Qué ventas tienes abiertas?",
+    "ensena": "Lee las oportunidades del embudo comercial en Odoo. Ves qué negocios siguen vivos.",
+    "demo": "«Lee las oportunidades abiertas».",
+    "texto": ["Oportunidades", "Embudo comercial", "Desde Odoo"],
+    "stock": ["sales pipeline", "business meeting", "crm screen"]
+  },
+  {
+    "capacidad": "odoo.crm.pipeline",
+    "titulo": "Pipeline comercial ponderado",
+    "gancho": "¿Cuánto vale tu embudo de verdad?",
+    "ensena": "Agrupa oportunidades por etapa y probabilidad. Ves el valor ponderado sin abrir el CRM.",
+    "demo": "«Calcula el pipeline comercial ponderado».",
+    "texto": ["Pipeline ponderado", "Por etapa y probabilidad", "Cifra clara"],
+    "stock": ["sales chart", "funnel diagram", "office meeting"]
+  },
+  {
+    "capacidad": "odoo.crm.team.list",
+    "titulo": "Equipos comerciales (Odoo)",
+    "gancho": "¿Quién vende qué?",
+    "ensena": "Lee los equipos y comerciales de Odoo. Consultas la estructura comercial conectada.",
+    "demo": "«Lee los equipos comerciales».",
+    "texto": ["Equipos comerciales", "Estructura visible", "Desde Odoo"],
+    "stock": ["sales team", "team meeting", "office whiteboard"]
+  },
+  {
+    "capacidad": "odoo.currency.list",
+    "titulo": "Monedas de Odoo",
+    "gancho": "Monedas activas en tu Odoo.",
+    "ensena": "Lee las monedas configuradas en Odoo validado. Compruebas con qué monedas trabajas.",
+    "demo": "«Lee las monedas de Odoo».",
+    "texto": ["Monedas activas", "Configuración Odoo", "Solo lectura"],
+    "stock": ["world currencies", "exchange money", "finance desk"]
+  },
+  {
+    "capacidad": "odoo.delivery.carrier.list",
+    "titulo": "Transportistas (Odoo)",
+    "gancho": "¿Con quién envías?",
+    "ensena": "Lee los métodos de envío y tarifas de Odoo. Consultas tus transportistas conectados.",
+    "demo": "«Lee los transportistas y sus tarifas».",
+    "texto": ["Transportistas", "Tarifas de envío", "Desde Odoo"],
+    "stock": ["delivery van", "parcel shipping", "warehouse boxes"]
+  },
+  {
+    "capacidad": "odoo.event.registration.list",
+    "titulo": "Inscripciones a eventos (Odoo)",
+    "gancho": "¿Quién viene a tu evento?",
+    "ensena": "Lee asistentes y entradas de eventos en Odoo. Consultas las inscripciones al día.",
+    "demo": "«Lee las inscripciones al evento».",
+    "texto": ["Inscripciones", "Asistentes y entradas", "Desde Odoo"],
+    "stock": ["event tickets", "conference audience", "registration desk"]
+  },
+  {
+    "capacidad": "odoo.fleet.coste_km",
+    "titulo": "Coste por kilómetro de flota",
+    "gancho": "¿Cuánto te cuesta cada kilómetro?",
+    "ensena": "Calcula el coste por kilómetro con los costes y kilómetros que indiques. Sirve para vehículos, reparto y rutas.",
+    "demo": "«Calcula el coste por kilómetro de este vehículo».",
+    "texto": ["Coste por km", "Vehículos y rutas", "Tú pones los datos"],
+    "stock": ["van dashboard", "road travel", "fuel receipt"]
+  },
+  {
+    "capacidad": "odoo.fleet.service.list",
+    "titulo": "Servicios de flota (Odoo)",
+    "gancho": "Mantenimientos de tu flota, listados.",
+    "ensena": "Lee los mantenimientos y costes de vehículos en Odoo. Ves qué toca y cuánto costó.",
+    "demo": "«Lee los servicios de la flota».",
+    "texto": ["Mantenimientos", "Costes de vehículo", "Desde Odoo"],
+    "stock": ["car repair", "fleet truck", "workshop"]
+  },
+  {
+    "capacidad": "odoo.fleet.vehicle.list",
+    "titulo": "Vehículos de flota (Odoo)",
+    "gancho": "Tu flota, en una lista.",
+    "ensena": "Lee vehículos, contratos y odómetro de Odoo. Consultas la flota conectada sin abrir otra pestaña.",
+    "demo": "«Lee los vehículos de la flota».",
+    "texto": ["Vehículos", "Contratos y odómetro", "Solo lectura"],
+    "stock": ["company vans", "parking lot", "car keys"]
+  },
+  {
+    "capacidad": "odoo.hr.attendance.list",
+    "titulo": "Fichajes de Odoo",
+    "gancho": "¿Quién fichó y cuándo?",
+    "ensena": "Lee las presencias y salidas del módulo de asistencia de Odoo. Consultas los fichajes al día.",
+    "demo": "«Lee los fichajes de esta semana».",
+    "texto": ["Fichajes", "Presencias y salidas", "Desde Odoo"],
+    "stock": ["time clock", "employee badge", "office entrance"]
+  },
+  {
+    "capacidad": "odoo.hr.employee.list",
+    "titulo": "Empleados de Odoo",
+    "gancho": "Tu plantilla, conectada.",
+    "ensena": "Lee la plantilla y los datos laborales básicos de Odoo. Ves empleados y puestos activos.",
+    "demo": "«Lee los empleados activos».",
+    "texto": ["Plantilla", "Datos laborales básicos", "Desde Odoo"],
+    "stock": ["team portrait", "office employees", "hr desk"]
+  },
+  {
+    "capacidad": "odoo.hr.expense.list",
+    "titulo": "Gastos de empleados (Odoo)",
+    "gancho": "Notas de gasto, sin revisar a mano.",
+    "ensena": "Lee los gastos y notas de gasto de empleados en Odoo. Ves qué hay pendiente.",
+    "demo": "«Lee los gastos de empleados».",
+    "texto": ["Gastos de empleados", "Notas de gasto", "Desde Odoo"],
+    "stock": ["expense receipts", "business travel", "receipts tray"]
+  },
+  {
+    "capacidad": "odoo.hr.horas_extra",
+    "titulo": "Horas por encima del umbral",
+    "gancho": "¿Quién hizo horas de más?",
+    "ensena": "Suma las horas diarias y calcula el exceso sobre el umbral que indiques. Ves el exceso por persona.",
+    "demo": "«Calcula las horas extra sobre 8 horas diarias».",
+    "texto": ["Horas extra", "Sobre el umbral", "Por persona"],
+    "stock": ["clock overtime", "office night", "timesheet"]
+  },
+  {
+    "capacidad": "odoo.hr.leave.list",
+    "titulo": "Ausencias y vacaciones (Odoo)",
+    "gancho": "Vacaciones solicitadas, a la vista.",
+    "ensena": "Lee solicitudes y saldos de ausencias de Odoo. Consultas el calendario de ausencias conectado.",
+    "demo": "«Lee las ausencias y vacaciones».",
+    "texto": ["Ausencias", "Solicitudes y saldos", "Desde Odoo"],
+    "stock": ["vacation calendar", "beach umbrella", "team planning"]
+  },
+  {
+    "capacidad": "odoo.hr.recruitment.list",
+    "titulo": "Candidaturas (Odoo)",
+    "gancho": "¿Quién se apuntó a la oferta?",
+    "ensena": "Lee vacantes y procesos de selección de Odoo. Sigues las candidaturas al día.",
+    "demo": "«Lee las candidaturas abiertas».",
+    "texto": ["Candidaturas", "Vacantes y procesos", "Desde Odoo"],
+    "stock": ["job interview", "resume stack", "office hiring"]
+  },
+  {
+    "capacidad": "odoo.hr.work.entry.list",
+    "titulo": "Registros de trabajo (Odoo)",
+    "gancho": "Jornada y ausencias, registradas.",
+    "ensena": "Lee las entradas de jornada y las ausencias de Odoo. Consultas los registros del módulo conectado.",
+    "demo": "«Lee los registros de trabajo de este mes».",
+    "texto": ["Registros de trabajo", "Jornada y ausencias", "Desde Odoo"],
+    "stock": ["timesheet paper", "employee schedule", "office desk"]
+  },
+  {
+    "capacidad": "odoo.installed.modules.list",
+    "titulo": "Módulos instalados en Odoo",
+    "gancho": "¿Qué tienes instalado en Odoo?",
+    "ensena": "Lee el inventario de módulos y la versión de tu instancia Odoo conectada. Sabes qué funciones tienes.",
+    "demo": "«Lee los módulos instalados».",
+    "texto": ["Módulos instalados", "Versión de tu Odoo", "Inventario claro"],
+    "stock": ["software list", "settings screen", "it desk"]
+  },
+  {
+    "capacidad": "odoo.l10n_es.chart.list",
+    "titulo": "Plan contable español (Odoo)",
+    "gancho": "Tu plan contable español, listo para consultar.",
+    "ensena": "Lee cuentas e impuestos del plan español en Odoo. Consultas las cuentas localizadas sin abrir el contable.",
+    "demo": "«Lee el plan contable español».",
+    "texto": ["Plan contable español", "Cuentas e impuestos", "Desde Odoo"],
+    "stock": ["spanish accounting", "ledger book", "finance office"]
+  },
+  {
+    "capacidad": "odoo.l10n_es.facturae.preview",
+    "titulo": "Previsualizar Facturae",
+    "gancho": "Facturae listo para verlo.",
+    "ensena": "Genera un borrador Facturae desde Odoo. No lo envía: puedes revisar el contenido antes.",
+    "demo": "«Previsualiza esta factura en Facturae».",
+    "texto": ["Borrador Facturae", "Solo previsualizar", "Tú revisas"],
+    "stock": ["electronic invoice", "pdf document", "computer office"]
+  },
+  {
+    "capacidad": "odoo.l10n_es.pos.list",
+    "titulo": "IVA en TPV español (Odoo)",
+    "gancho": "Los impuestos de tu TPV, claros.",
+    "ensena": "Lee el mapa de impuestos del punto de venta español en Odoo. Compruebas qué impuesto aplica cada producto.",
+    "demo": "«Lee el mapa de impuestos del TPV».",
+    "texto": ["IVA en TPV", "Mapa de impuestos", "Desde Odoo"],
+    "stock": ["shop checkout", "cash register", "receipt hand"]
+  },
+  {
+    "capacidad": "odoo.l10n_es.sii.status",
+    "titulo": "Estado SII",
+    "gancho": "¿Tus libros del SII están al día?",
+    "ensena": "Lee las presentaciones y libros del SII en Odoo. Consultas el estado sin entrar en la AEAT.",
+    "demo": "«Lee el estado del SII».",
+    "texto": ["Estado SII", "Presentaciones y libros", "Desde Odoo"],
+    "stock": ["spanish tax papers", "computer report", "accounting desk"]
+  },
+  {
+    "capacidad": "odoo.l10n_es.tbai.status",
+    "titulo": "Estado TicketBAI",
+    "gancho": "TicketBAI: ¿todo correcto?",
+    "ensena": "Lee los documentos y el estado de TicketBAI en Odoo. Ves si quedan facturas pendientes.",
+    "demo": "«Lee el estado de TicketBAI».",
+    "texto": ["Estado TicketBAI", "Documentos y estado", "Desde Odoo"],
+    "stock": ["basque invoice", "digital receipt", "shop counter"]
+  },
+  {
+    "capacidad": "odoo.l10n_es.verifactu.cancel.preview",
+    "titulo": "Previsualizar anulación VeriFactu (Odoo)",
+    "gancho": "Anular en VeriFactu, sin enviar.",
+    "ensena": "Prepara una anulación VeriFactu desde Odoo sin enviarla. Revisas el resultado antes de remitir.",
+    "demo": "«Previsualiza la anulación VeriFactu de esta factura».",
+    "texto": ["Anulación VeriFactu", "Solo previsualizar", "Sin enviar"],
+    "stock": ["invoice cancel", "computer screen", "accounting desk"]
+  },
+  {
+    "capacidad": "odoo.l10n_es.verifactu.document.list",
+    "titulo": "Documentos VeriFactu de Odoo",
+    "gancho": "Tus registros VeriFactu, a la vista.",
+    "ensena": "Lee los registros y el estado de remisión de VeriFactu en Odoo. Ves qué se envió y qué falta.",
+    "demo": "«Lee los documentos VeriFactu».",
+    "texto": ["Documentos VeriFactu", "Estado de remisión", "Desde Odoo"],
+    "stock": ["digital documents", "server screen", "invoices"]
+  },
+  {
+    "capacidad": "odoo.l10n_es.verifactu.pos.list",
+    "titulo": "VeriFactu en TPV (Odoo)",
+    "gancho": "VeriFactu del mostrador.",
+    "ensena": "Lee los documentos VeriFactu del punto de venta en Odoo. Consultas los tickets emitidos.",
+    "demo": "«Lee los documentos VeriFactu del TPV».",
+    "texto": ["VeriFactu en TPV", "Tickets emitidos", "Desde Odoo"],
+    "stock": ["shop cashier", "pos terminal", "receipt"]
+  },
+  {
+    "capacidad": "odoo.l10n_es.verifactu.qr.preview",
+    "titulo": "QR VeriFactu de factura (Odoo)",
+    "gancho": "El QR VeriFactu de tu factura.",
+    "ensena": "Lee el QR tributario de una factura concreta de Odoo. Compruebas su contenido antes de imprimir.",
+    "demo": "«Enseña el QR VeriFactu de esta factura».",
+    "texto": ["QR VeriFactu", "De una factura concreta", "Desde Odoo"],
+    "stock": ["qr code invoice", "scan qr", "invoice paper"]
+  },
+  {
+    "capacidad": "odoo.l10n_es.verifactu.status",
+    "titulo": "Estado VeriFactu en Odoo",
+    "gancho": "¿Tu Odoo está listo para VeriFactu?",
+    "ensena": "Lee la empresa, el certificado y la cadena VeriFactu en Odoo. Ves qué falta para emitir.",
+    "demo": "«Lee el estado VeriFactu en Odoo».",
+    "texto": ["Estado VeriFactu", "Empresa, certificado y cadena", "Desde Odoo"],
+    "stock": ["certificate document", "laptop security", "accounting office"]
+  },
+  {
+    "capacidad": "odoo.l10n_es.verifactu_estado",
+    "titulo": "Estado VeriFactu según perfil",
+    "gancho": "Tu perfil VeriFactu, revisado.",
+    "ensena": "Revisa el perfil español de la empresa para preparar VeriFactu. No envía nada y no cambia datos.",
+    "demo": "«Revisa el estado VeriFactu según mi perfil».",
+    "texto": ["Perfil VeriFactu", "Revisión previa", "Sin cambiar datos"],
+    "stock": ["profile checklist", "spanish business", "computer desk"]
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-044",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.iva_resumen",
+  "capacidad_titulo": "Resumen de IVA por periodo",
+  "resumen_capacidad": "Agrega registros de IVA por tipo, base, cuota y retencion de un periodo.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Resumen de IVA por periodo",
+  "gancho": "El IVA del trimestre, ordenado.",
+  "ensena": "Agrupa registros de IVA por tipo, base, cuota y retención de un periodo. Llegas a la liquidación con los datos claros.",
+  "demo": "«Resume el IVA del primer trimestre».",
+  "texto_pantalla": [
+    "IVA por periodo",
+    "Tipo, base y cuota",
+    "Resumen ordenado"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "quarter report",
+    "spanish taxes",
+    "spreadsheet"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

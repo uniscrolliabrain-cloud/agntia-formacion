@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-058",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.obligaciones_propuesta",
+  "capacidad_titulo": "Simulacion de expedientes",
+  "resumen_capacidad": "Simula que expedientes se crearian desde las obligaciones; no escribe nada.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Simulación de expedientes",
+  "gancho": "¿Qué expedientes se abrirían?",
+  "ensena": "Simula qué expedientes se crearían desde las obligaciones de la empresa. No escribe nada: solo te enseña el resultado.",
+  "demo": "«Simula los expedientes que saldrían de estas obligaciones».",
+  "texto_pantalla": [
+    "Simulación",
+    "Expedientes y obligaciones",
+    "No escribe nada"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Solo revisa y avisa: no modifica nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "planning board",
+    "task list",
+    "office desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

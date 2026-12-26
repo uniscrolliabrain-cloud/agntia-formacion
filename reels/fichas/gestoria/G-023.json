@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-023",
+  "serie": "gestoria",
+  "bloque": "Empresa",
+  "capacidad": "gestoria.empresa.expediente_resumen",
+  "capacidad_titulo": "Resumen de expediente",
+  "resumen_capacidad": "Devuelve un expediente y su trazabilidad de auditoria.",
+  "area": "empresa",
+  "tema": "empresa",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Resumen de expediente",
+  "gancho": "Un expediente, con su rastro entero.",
+  "ensena": "Devuelve un expediente y su trazabilidad de auditoría. Ves su historia completa.",
+  "demo": "«Resume el expediente y su trazabilidad».",
+  "texto_pantalla": [
+    "Resumen de expediente",
+    "Trazabilidad",
+    "Todo su rastro"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Míralo en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "corporativa suave",
+  "stock": [
+    "case files",
+    "paper binder",
+    "office desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

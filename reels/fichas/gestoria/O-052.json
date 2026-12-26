@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-052",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.mrp.workorder.list",
+  "capacidad_titulo": "Leer ordenes de trabajo",
+  "resumen_capacidad": "Operaciones de taller y tiempos (modulo Odoo Community 19 'mrp'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "mrp",
+  "modulo_odoo": "mrp",
+  "requiere_odoo": true,
+  "titulo": "Órdenes de trabajo (Odoo)",
+  "gancho": "El taller, orden por orden.",
+  "ensena": "Lee las operaciones de taller y sus tiempos en Odoo. Consultas el trabajo pendiente.",
+  "demo": "«Lee las órdenes de trabajo».",
+  "texto_pantalla": [
+    "Órdenes de trabajo",
+    "Operaciones y tiempos",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "workshop bench",
+    "blueprint",
+    "industrial machine"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

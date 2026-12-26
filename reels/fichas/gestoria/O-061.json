@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-061",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.project.timesheet.list",
+  "capacidad_titulo": "Leer partes de horas",
+  "resumen_capacidad": "Horas imputadas a tareas y proyectos (modulo Odoo Community 19 'hr_timesheet'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "hr_timesheet",
+  "modulo_odoo": "hr_timesheet",
+  "requiere_odoo": true,
+  "titulo": "Partes de horas (Odoo)",
+  "gancho": "¿Cuántas horas se imputaron?",
+  "ensena": "Lee las horas imputadas a tareas y proyectos en Odoo. Consultas los partes sin abrir el sistema.",
+  "demo": "«Lee los partes de horas de la semana».",
+  "texto_pantalla": [
+    "Partes de horas",
+    "Horas por tarea",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "timesheet clock",
+    "office laptop",
+    "work log"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

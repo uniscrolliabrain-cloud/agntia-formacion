@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-021",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.fleet.vehicle.list",
+  "capacidad_titulo": "Leer flota",
+  "resumen_capacidad": "Vehiculos, contratos y odometro (modulo Odoo Community 19 'fleet'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "fleet",
+  "modulo_odoo": "fleet",
+  "requiere_odoo": true,
+  "titulo": "Vehículos de flota (Odoo)",
+  "gancho": "Tu flota, en una lista.",
+  "ensena": "Lee vehículos, contratos y odómetro de Odoo. Consultas la flota conectada sin abrir otra pestaña.",
+  "demo": "«Lee los vehículos de la flota».",
+  "texto_pantalla": [
+    "Vehículos",
+    "Contratos y odómetro",
+    "Solo lectura"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "company vans",
+    "parking lot",
+    "car keys"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

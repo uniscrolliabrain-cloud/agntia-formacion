@@ -1,0 +1,19 @@
+{
+  "_nota": "EJEMPLO de guion corto para probar el boletín y la tubería. NO es el guion definitivo de G-001. Usa plantillas/guion.plantilla.json para escribir los tuyos.",
+  "schema": "reel-guion/1",
+  "ficha": "G-001",
+  "titulo": "Ficha resumida de cliente",
+  "briefing": "Reel vertical para autónomos y pymes. Explica que Agntia resume borradores y operaciones de un cliente en una ficha. Lectura local: no cambia datos ni emite nada.",
+  "subtitulos": "original",
+  "escenas": [
+    { "tipo": "gancho", "duracion_s": 3, "voz": "Tu cliente, en una sola ficha.", "texto": "Tu cliente en una ficha" },
+    { "tipo": "problema", "duracion_s": 5, "voz": "Tienes datos sueltos en cinco pantallas y quieres ver la foto completa.", "texto": "Cinco pantallas" },
+    { "tipo": "ensena", "duracion_s": 14, "voz": "Agntia reúne los borradores y las operaciones de un cliente en una ficha corta. Te ahorra abrir cinco pantallas.", "texto": "Borradores y operaciones" },
+    { "tipo": "demo", "duracion_s": 10, "voz": "Pídelo así: resume la ficha del cliente de ejemplo.", "texto": "Pídelo así" },
+    { "tipo": "limite", "duracion_s": 5, "voz": "Solo lectura. No cambia ni guarda nada.", "texto": "Solo lectura" },
+    { "tipo": "cta", "duracion_s": 4, "voz": "Pide esta revisión en Agntia.", "texto": "Pídelo en Agntia" }
+  ],
+  "voz_en_off": { "archivo": "", "origen": "servidor propio", "licencia": "voz sintética propia" },
+  "musica": { "archivo": "", "titulo": "", "autor": "", "fuente": "", "licencia": "", "volumen": 0.15, "ducking": true },
+  "stock": []
+}

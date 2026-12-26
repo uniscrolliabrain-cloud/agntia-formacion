@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-050",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.mrp.coste",
+  "capacidad_titulo": "Coste de fabricacion",
+  "resumen_capacidad": "Coste por despiece con componentes y operaciones, inspirado en mrp.",
+  "area": "odoo",
+  "tema": "mrp",
+  "modulo_odoo": "mrp",
+  "requiere_odoo": false,
+  "titulo": "Coste de fabricación",
+  "gancho": "¿Cuánto cuesta fabricar una unidad?",
+  "ensena": "Calcula el coste por despiece con componentes y operaciones. Inspirado en el módulo mrp de Odoo.",
+  "demo": "«Calcula el coste de fabricación de este producto».",
+  "texto_pantalla": [
+    "Coste de fabricación",
+    "Componentes y operaciones",
+    "Por unidad"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "factory production",
+    "workshop tools",
+    "cost calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

@@ -1,5 +1,7 @@
 # agntia-formacion
 
+> **Trabajo nuevo (diciembre 2026): curso de reels de gestoría.** El material nuevo vive en [reels/](reels/README.md): 167 fichas simples, contexto, plantillas, prompts y media. El resto de este documento es el baseline documental antiguo (se conserva sin borrar nada).
+
 Formación empresarial, tutoría y aprendizaje verificable: diseño de empresa SaaS especialista con middleware hacia AgntiaPro/`agente`. Entrega documental de la familia Agntia · 2026-11-13.
 
 **DOCUMENTATION_ONLY. No hay aplicación, SDK, proveedores conectados o tests de producto ejecutados. Las 42 campañas están NOT_STARTED; sus pruebas están NOT_EXECUTED.** Aspiración de calidad inspirada en referentes mundiales; no afirmación de paridad, certificación o cumplimiento universal.

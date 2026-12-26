@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-054",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.pos.order.list",
+  "capacidad_titulo": "Leer tickets de TPV",
+  "resumen_capacidad": "Ventas de punto de venta (modulo Odoo Community 19 'point_of_sale'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "point_of_sale",
+  "modulo_odoo": "point_of_sale",
+  "requiere_odoo": true,
+  "titulo": "Tickets de TPV (Odoo)",
+  "gancho": "Tus ventas de mostrador, listadas.",
+  "ensena": "Lee las ventas del punto de venta en Odoo. Consultas los tickets emitidos.",
+  "demo": "«Lee los tickets de TPV de hoy».",
+  "texto_pantalla": [
+    "Tickets de TPV",
+    "Ventas de mostrador",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "shop receipt",
+    "sales counter",
+    "cash register"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

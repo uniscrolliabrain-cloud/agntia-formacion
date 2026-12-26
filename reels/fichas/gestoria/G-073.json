@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-073",
+  "serie": "gestoria",
+  "bloque": "VeriFactu",
+  "capacidad": "gestoria.verifactu.anulacion_preparar",
+  "capacidad_titulo": "Preparar anulacion con motivo",
+  "resumen_capacidad": "Prepara el registro de anulacion y su motivo sin enviarlo a la AEAT.",
+  "area": "verifactu",
+  "tema": "verifactu",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Preparar anulación con motivo",
+  "gancho": "Anular una factura, con motivo.",
+  "ensena": "Prepara el registro de anulación y su motivo. No envía nada a la AEAT: tú decides cuándo remitir.",
+  "demo": "«Prepara la anulación de esta factura con su motivo».",
+  "texto_pantalla": [
+    "Anulación con motivo",
+    "Registro preparado",
+    "Solo local"
+  ],
+  "publico": "autónomos y pymes con obligación VeriFactu",
+  "cta": "Prepara tu VeriFactu con Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "invoice correction",
+    "accounting desk",
+    "paperwork"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

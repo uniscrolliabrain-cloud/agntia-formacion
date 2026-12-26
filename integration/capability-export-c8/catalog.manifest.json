@@ -1,0 +1,500 @@
+{
+  "packageName": "agntia-formacion",
+  "version": "1.0.0",
+  "contractVersion": 1,
+  "origin": "agntia-formacion",
+  "capabilities": [
+    {
+      "id": "formacion.ficha.listar",
+      "version": "1.0.0",
+      "name": "Listar fichas de reel",
+      "description": "Lista y filtra las fichas simples del curso de reels por bloque, area, requiere_odoo o texto. Solo lectura.",
+      "kind": "tool",
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "bloque": {
+            "type": "string"
+          },
+          "area": {
+            "type": "string"
+          },
+          "requiere_odoo": {
+            "type": "boolean"
+          },
+          "q": {
+            "type": "string"
+          },
+          "limite": {
+            "type": "integer"
+          }
+        },
+        "additionalProperties": false
+      },
+      "outputs": {
+        "type": "object"
+      },
+      "preconditions": [],
+      "sideEffects": [
+        {
+          "kind": "read",
+          "target": "agntia-formacion",
+          "reversible": true,
+          "description": "Lectura o propuesta local sin efectos externos: no publica, no sube archivos, no envia, no firma ni emite certificados."
+        }
+      ],
+      "permissions": [],
+      "risk": "low",
+      "cost": {},
+      "idempotency": "idempotent",
+      "retryable": true,
+      "compensatable": false,
+      "requiresApproval": false,
+      "tags": [
+        "reels",
+        "fichas",
+        "formacion"
+      ]
+    },
+    {
+      "id": "formacion.ficha.obtener",
+      "version": "1.0.0",
+      "name": "Obtener ficha de reel",
+      "description": "Devuelve una ficha simple del curso por su id (G-001 u O-001). Solo lectura.",
+      "kind": "tool",
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false
+      },
+      "outputs": {
+        "type": "object"
+      },
+      "preconditions": [],
+      "sideEffects": [
+        {
+          "kind": "read",
+          "target": "agntia-formacion",
+          "reversible": true,
+          "description": "Lectura o propuesta local sin efectos externos: no publica, no sube archivos, no envia, no firma ni emite certificados."
+        }
+      ],
+      "permissions": [],
+      "risk": "low",
+      "cost": {},
+      "idempotency": "idempotent",
+      "retryable": true,
+      "compensatable": false,
+      "requiresApproval": false,
+      "tags": [
+        "reels",
+        "fichas",
+        "formacion"
+      ]
+    },
+    {
+      "id": "formacion.ficha.validar",
+      "version": "1.0.0",
+      "name": "Validar ficha de reel",
+      "description": "Comprueba una ficha simple (la guardada o una propuesta) contra el esquema y el catalogo de fichas. Devuelve errores y avisos; no corrige ni guarda.",
+      "kind": "tool",
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "ficha": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": false
+      },
+      "outputs": {
+        "type": "object"
+      },
+      "preconditions": [],
+      "sideEffects": [
+        {
+          "kind": "read",
+          "target": "agntia-formacion",
+          "reversible": true,
+          "description": "Lectura o propuesta local sin efectos externos: no publica, no sube archivos, no envia, no firma ni emite certificados."
+        }
+      ],
+      "permissions": [],
+      "risk": "low",
+      "cost": {},
+      "idempotency": "idempotent",
+      "retryable": true,
+      "compensatable": false,
+      "requiresApproval": false,
+      "tags": [
+        "reels",
+        "fichas",
+        "formacion"
+      ]
+    },
+    {
+      "id": "formacion.guion.validar",
+      "version": "1.0.0",
+      "name": "Validar guion de reel",
+      "description": "Comprueba un guion reel-guion/1 contra su ficha: escenas, tiempos, textos, limite obligatorio y verbos permitidos. No publica ni monta.",
+      "kind": "tool",
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "ficha": {
+            "type": "string"
+          },
+          "guion": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "ficha",
+          "guion"
+        ],
+        "additionalProperties": false
+      },
+      "outputs": {
+        "type": "object"
+      },
+      "preconditions": [],
+      "sideEffects": [
+        {
+          "kind": "read",
+          "target": "agntia-formacion",
+          "reversible": true,
+          "description": "Lectura o propuesta local sin efectos externos: no publica, no sube archivos, no envia, no firma ni emite certificados."
+        }
+      ],
+      "permissions": [],
+      "risk": "low",
+      "cost": {},
+      "idempotency": "idempotent",
+      "retryable": true,
+      "compensatable": false,
+      "requiresApproval": false,
+      "tags": [
+        "reels",
+        "guion",
+        "formacion"
+      ]
+    },
+    {
+      "id": "formacion.guion.borrador",
+      "version": "1.0.0",
+      "name": "Borrador de guion de reel",
+      "description": "Prepara un borrador de guion de 41 s a partir de una ficha, marcado como borrador para revision humana. No publica ni sube medios.",
+      "kind": "tool",
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "ficha": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "ficha"
+        ],
+        "additionalProperties": false
+      },
+      "outputs": {
+        "type": "object"
+      },
+      "preconditions": [],
+      "sideEffects": [
+        {
+          "kind": "read",
+          "target": "agntia-formacion",
+          "reversible": true,
+          "description": "Lectura o propuesta local sin efectos externos: no publica, no sube archivos, no envia, no firma ni emite certificados."
+        }
+      ],
+      "permissions": [],
+      "risk": "low",
+      "cost": {},
+      "idempotency": "idempotent",
+      "retryable": true,
+      "compensatable": false,
+      "requiresApproval": false,
+      "tags": [
+        "reels",
+        "guion",
+        "formacion"
+      ]
+    },
+    {
+      "id": "formacion.objetivo.proponer",
+      "version": "1.0.0",
+      "name": "Proponer objetivo de aprendizaje",
+      "description": "Propone objetivo general, objetivos especificos y criterio de logro a partir de una ficha de reel. No acredita ni certifica.",
+      "kind": "tool",
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "ficha": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "ficha"
+        ],
+        "additionalProperties": false
+      },
+      "outputs": {
+        "type": "object"
+      },
+      "preconditions": [],
+      "sideEffects": [
+        {
+          "kind": "read",
+          "target": "agntia-formacion",
+          "reversible": true,
+          "description": "Lectura o propuesta local sin efectos externos: no publica, no sube archivos, no envia, no firma ni emite certificados."
+        }
+      ],
+      "permissions": [],
+      "risk": "low",
+      "cost": {},
+      "idempotency": "idempotent",
+      "retryable": true,
+      "compensatable": false,
+      "requiresApproval": false,
+      "tags": [
+        "aprendizaje",
+        "formacion"
+      ]
+    },
+    {
+      "id": "formacion.pistas.dar",
+      "version": "1.0.0",
+      "name": "Dar pistas de aprendizaje",
+      "description": "Da de una a tres pistas graduadas para escribir o mejorar el reel de una ficha. No escribe el guion por el alumno.",
+      "kind": "tool",
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "ficha": {
+            "type": "string"
+          },
+          "nivel": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "ficha"
+        ],
+        "additionalProperties": false
+      },
+      "outputs": {
+        "type": "object"
+      },
+      "preconditions": [],
+      "sideEffects": [
+        {
+          "kind": "read",
+          "target": "agntia-formacion",
+          "reversible": true,
+          "description": "Lectura o propuesta local sin efectos externos: no publica, no sube archivos, no envia, no firma ni emite certificados."
+        }
+      ],
+      "permissions": [],
+      "risk": "low",
+      "cost": {},
+      "idempotency": "idempotent",
+      "retryable": true,
+      "compensatable": false,
+      "requiresApproval": false,
+      "tags": [
+        "aprendizaje",
+        "formacion"
+      ]
+    },
+    {
+      "id": "formacion.rubrica.proponer",
+      "version": "1.0.0",
+      "name": "Proponer rubrica de evaluacion",
+      "description": "Propone una rubrica de 6 criterios y 3 niveles para revisar un reel educativo. No pone nota oficial ni emite certificado.",
+      "kind": "tool",
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "ficha": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "ficha"
+        ],
+        "additionalProperties": false
+      },
+      "outputs": {
+        "type": "object"
+      },
+      "preconditions": [],
+      "sideEffects": [
+        {
+          "kind": "read",
+          "target": "agntia-formacion",
+          "reversible": true,
+          "description": "Lectura o propuesta local sin efectos externos: no publica, no sube archivos, no envia, no firma ni emite certificados."
+        }
+      ],
+      "permissions": [],
+      "risk": "low",
+      "cost": {},
+      "idempotency": "idempotent",
+      "retryable": true,
+      "compensatable": false,
+      "requiresApproval": false,
+      "tags": [
+        "aprendizaje",
+        "formacion"
+      ]
+    },
+    {
+      "id": "formacion.licencias.revisar",
+      "version": "1.0.0",
+      "name": "Revisar licencias de medios",
+      "description": "Revisa una lista de medios (stock, musica o voz) contra las reglas de licencias del curso. No descarga, no sube y no acredita derechos.",
+      "kind": "tool",
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "medios": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": [
+          "medios"
+        ],
+        "additionalProperties": false
+      },
+      "outputs": {
+        "type": "object"
+      },
+      "preconditions": [],
+      "sideEffects": [
+        {
+          "kind": "read",
+          "target": "agntia-formacion",
+          "reversible": true,
+          "description": "Lectura o propuesta local sin efectos externos: no publica, no sube archivos, no envia, no firma ni emite certificados."
+        }
+      ],
+      "permissions": [],
+      "risk": "low",
+      "cost": {},
+      "idempotency": "idempotent",
+      "retryable": true,
+      "compensatable": false,
+      "requiresApproval": false,
+      "tags": [
+        "derechos",
+        "medios",
+        "formacion"
+      ]
+    },
+    {
+      "id": "formacion.editor.plan",
+      "version": "1.0.0",
+      "name": "Plan parcial para el editor",
+      "description": "Convierte un guion reel-guion/1 en briefing, ajustes verticales y overlays con tiempos para el editor de Agntia Code. No sube archivos ni renderiza.",
+      "kind": "tool",
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "guion": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "guion"
+        ],
+        "additionalProperties": false
+      },
+      "outputs": {
+        "type": "object"
+      },
+      "preconditions": [],
+      "sideEffects": [
+        {
+          "kind": "read",
+          "target": "agntia-formacion",
+          "reversible": true,
+          "description": "Lectura o propuesta local sin efectos externos: no publica, no sube archivos, no envia, no firma ni emite certificados."
+        }
+      ],
+      "permissions": [],
+      "risk": "low",
+      "cost": {},
+      "idempotency": "idempotent",
+      "retryable": true,
+      "compensatable": false,
+      "requiresApproval": false,
+      "tags": [
+        "reels",
+        "editor",
+        "formacion"
+      ]
+    },
+    {
+      "id": "formacion.curso.temario",
+      "version": "1.0.0",
+      "name": "Temario del curso de reels",
+      "description": "Agrupa las fichas por bloque y devuelve el orden recomendado del curso. No matricula, no emite certificados y no sustituye a un asesor.",
+      "kind": "tool",
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "bloques": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "incluir_odoo": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "outputs": {
+        "type": "object"
+      },
+      "preconditions": [],
+      "sideEffects": [
+        {
+          "kind": "read",
+          "target": "agntia-formacion",
+          "reversible": true,
+          "description": "Lectura o propuesta local sin efectos externos: no publica, no sube archivos, no envia, no firma ni emite certificados."
+        }
+      ],
+      "permissions": [],
+      "risk": "low",
+      "cost": {},
+      "idempotency": "idempotent",
+      "retryable": true,
+      "compensatable": false,
+      "requiresApproval": false,
+      "tags": [
+        "reels",
+        "curso",
+        "formacion"
+      ]
+    }
+  ]
+}

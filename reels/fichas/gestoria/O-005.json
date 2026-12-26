@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-005",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.account.invoice.list",
+  "capacidad_titulo": "Leer facturas Odoo",
+  "resumen_capacidad": "Lee account.move de una conexion Odoo validada.",
+  "area": "odoo",
+  "tema": "account",
+  "modulo_odoo": "account",
+  "requiere_odoo": true,
+  "titulo": "Facturas en Odoo",
+  "gancho": "Tus facturas de Odoo, aquí.",
+  "ensena": "Lee las facturas de Odoo validado. Consultas estado e importes desde Agntia sin exportar.",
+  "demo": "«Lee las facturas del último trimestre».",
+  "texto_pantalla": [
+    "Facturas de Odoo",
+    "Estado e importes",
+    "Solo lectura"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "invoice list",
+    "accounting software",
+    "office laptop"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-089",
+  "serie": "gestoria",
+  "bloque": "VeriFactu",
+  "capacidad": "gestoria.verifactu.xml_alta",
+  "capacidad_titulo": "XML borrador de RegistroAlta",
+  "resumen_capacidad": "Genera XML borrador sin firma XAdES con los campos del RegistroAlta.",
+  "area": "verifactu",
+  "tema": "verifactu",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "XML borrador de alta",
+  "gancho": "El XML del alta, sin firma.",
+  "ensena": "Genera un XML borrador con los campos del registro de alta, sin firma XAdES. Te sirve para revisar el contenido.",
+  "demo": "«Genera el XML borrador del registro de alta».",
+  "texto_pantalla": [
+    "XML borrador",
+    "Campos del registro",
+    "Sin firma"
+  ],
+  "publico": "autónomos y pymes con obligación VeriFactu",
+  "cta": "Prepara tu VeriFactu con Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "xml code screen",
+    "invoice file",
+    "developer desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

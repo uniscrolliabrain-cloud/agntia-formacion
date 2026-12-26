@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-042",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.iva_deducible_limite",
+  "capacidad_titulo": "Limite de IVA deducible",
+  "resumen_capacidad": "Compara cuota soportada y deducible e informa del exceso.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Límite de IVA deducible",
+  "gancho": "¿Puedes deducir todo ese IVA?",
+  "ensena": "Compara la cuota soportada con la deducible e informa del exceso. Sabes qué parte no puedes deducir.",
+  "demo": "«¿Cuánto IVA puedo deducir de esta cuota?».",
+  "texto_pantalla": [
+    "IVA deducible",
+    "Soportado frente a deducible",
+    "Exceso claro"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Solo revisa y avisa: no modifica nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "receipts tax",
+    "calculator invoice",
+    "tax review"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

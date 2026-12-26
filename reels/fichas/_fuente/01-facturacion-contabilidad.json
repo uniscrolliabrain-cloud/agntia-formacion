@@ -1,0 +1,263 @@
+[
+  {
+    "capacidad": "gestoria.cliente.ficha",
+    "titulo": "Ficha resumida de cliente",
+    "gancho": "Tu cliente, en una sola ficha.",
+    "ensena": "Agntia reúne los borradores y las operaciones de un cliente en una ficha corta. Dejas de abrir cinco pantallas.",
+    "demo": "Pide a Agntia: «Resume la ficha del cliente de ejemplo».",
+    "texto": ["Tu cliente en una ficha", "Borradores y operaciones", "Solo lectura"],
+    "stock": ["small office desk", "paperwork folder", "laptop spreadsheet"]
+  },
+  {
+    "capacidad": "gestoria.cobro.antiguedad",
+    "titulo": "Antigüedad de saldos",
+    "gancho": "¿Quién te debe y desde cuándo?",
+    "ensena": "Clasifica lo que te deben en tramos de vencimiento. Ves de un vistazo qué cobros están atrasados.",
+    "demo": "«Clasifica los saldos pendientes por antigüedad».",
+    "texto": ["Quién te debe", "Tramos de vencimiento", "Cobros atrasados"],
+    "stock": ["calculator bills", "invoice paper", "small business owner"]
+  },
+  {
+    "capacidad": "gestoria.cobro.recordatorios",
+    "titulo": "Plan de recordatorios",
+    "gancho": "Cobra sin escribir a mano.",
+    "ensena": "Propone qué recordatorio enviar a cada cliente según el tramo de deuda. Tú revisas y decides; Agntia no envía nada.",
+    "demo": "«Prepara el plan de recordatorios de los saldos vencidos».",
+    "texto": ["Plan de recordatorios", "Por tramos", "No envía nada"],
+    "stock": ["writing email laptop", "phone message", "office desk"]
+  },
+  {
+    "capacidad": "gestoria.factura.borrador_chequeo",
+    "titulo": "Chequeo de borrador de factura",
+    "gancho": "Antes de enviar, repasa la factura.",
+    "ensena": "Lista los campos que faltan en un borrador de factura. Evitas devoluciones y retrasos.",
+    "demo": "«Revisa qué le falta al borrador de factura».",
+    "texto": ["¿Falta algún dato?", "Chequeo del borrador", "Antes de enviar"],
+    "stock": ["checklist clipboard", "invoice document", "hand writing desk"]
+  },
+  {
+    "capacidad": "gestoria.factura.borradores_listar",
+    "titulo": "Listar borradores de factura",
+    "gancho": "Tus facturas a medio hacer, a la vista.",
+    "ensena": "Lista los borradores guardados de la empresa. Ves qué está pendiente sin revisar carpeta por carpeta.",
+    "demo": "«Lista los borradores de factura que tengo».",
+    "texto": ["Borradores guardados", "Pendientes de revisar", "En un solo listado"],
+    "stock": ["documents pile", "office computer", "paper folder"]
+  },
+  {
+    "capacidad": "gestoria.factura.cambio_divisa",
+    "titulo": "Conversión de divisa",
+    "gancho": "Factura en euros. Cobra en otra moneda.",
+    "ensena": "Convierte un importe con el tipo de cambio que tú indicas. El resultado queda claro antes de facturar.",
+    "demo": "«Convierte 1.200 dólares a euros con este tipo de cambio».",
+    "texto": ["Cambio de divisa", "Tú pones el tipo", "Resultado claro"],
+    "stock": ["world currency", "euro bills", "international business"]
+  },
+  {
+    "capacidad": "gestoria.factura.descuento",
+    "titulo": "Descuento sobre base",
+    "gancho": "¿Cuánto queda con el descuento?",
+    "ensena": "Calcula el descuento y el neto a partir de la base. Compruebas el precio antes de enviarlo.",
+    "demo": "«Aplica un 10 % de descuento a una base de 800 euros».",
+    "texto": ["Descuento y neto", "Sin calculadora", "Tú pones el porcentaje"],
+    "stock": ["price tag", "calculator desk", "shopping sale"]
+  },
+  {
+    "capacidad": "gestoria.factura.desglose_impuestos",
+    "titulo": "Desglose por tipo de impuesto",
+    "gancho": "Tus impuestos, tipo por tipo.",
+    "ensena": "Agrupa bases y cuotas por tipo de impuesto. Ves cuánto es 21 %, cuánto es 10 % y cuánto es 4 %.",
+    "demo": "«Desglosa los impuestos por tipo».",
+    "texto": ["21 %, 10 %, 4 %", "Base y cuota", "Desglose ordenado"],
+    "stock": ["receipt calculator", "tax paperwork", "spreadsheet"]
+  },
+  {
+    "capacidad": "gestoria.factura.interes_demora",
+    "titulo": "Interés por pago vencido",
+    "gancho": "Te pagan tarde. ¿Cuánto te deben?",
+    "ensena": "Calcula el interés simple por días sobre el principal. Tienes una cifra para reclamar con criterio.",
+    "demo": "«Calcula el interés por pago vencido de 2.000 euros a 30 días».",
+    "texto": ["Pago vencido", "Interés por días", "Cifra para reclamar"],
+    "stock": ["calendar money", "late payment", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.factura.linea",
+    "titulo": "Línea de factura",
+    "gancho": "Una línea bien calculada.",
+    "ensena": "Calcula base, cuota y total de una línea de factura. Sin errores de redondeo a mano.",
+    "demo": "«Calcula la línea: 3 unidades a 150 euros con IVA».",
+    "texto": ["Base, cuota y total", "Una línea", "Sin errores"],
+    "stock": ["invoice writing", "calculator", "accountant desk"]
+  },
+  {
+    "capacidad": "gestoria.factura.numero_preview",
+    "titulo": "Vista previa de numeración",
+    "gancho": "El siguiente número, sin reservarlo.",
+    "ensena": "Propone el próximo número de la serie sin reservarlo ni asignarlo. Ves la serie antes de emitir.",
+    "demo": "«¿Qué número toca en la serie de facturas 2026?».",
+    "texto": ["Siguiente número", "Solo vista previa", "No reserva nada"],
+    "stock": ["numbered documents", "invoice book", "office printing"]
+  },
+  {
+    "capacidad": "gestoria.factura.rectificativa_calcular",
+    "titulo": "Diferencia de rectificativa",
+    "gancho": "Cambiar una factura sin perder el hilo.",
+    "ensena": "Compara los importes originales con los nuevos de una rectificativa. Ves la diferencia antes de prepararla.",
+    "demo": "«Calcula la diferencia de la factura original a la nueva».",
+    "texto": ["Original frente a nueva", "Diferencia clara", "Rectificativa"],
+    "stock": ["paperwork correction", "invoice edit", "office hand"]
+  },
+  {
+    "capacidad": "gestoria.factura.retencion",
+    "titulo": "Retención sobre factura",
+    "gancho": "¿Cuánto retiene y cuánto te pagan?",
+    "ensena": "Calcula la retención y el neto sobre una base. Sabes lo que cobras de verdad.",
+    "demo": "«Calcula la retención del 15 % sobre una base de 1.000 euros».",
+    "texto": ["Retención y neto", "Lo que cobras", "Base clara"],
+    "stock": ["payslip invoice", "payroll papers", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.factura.totales_borrador",
+    "titulo": "Totales de borrador",
+    "gancho": "El total de la factura, bien hecho.",
+    "ensena": "Calcula base, impuesto, retención y total por líneas con redondeo correcto. Compruebas el borrador completo.",
+    "demo": "«Calcula los totales del borrador».",
+    "texto": ["Base, impuesto y total", "Por líneas", "Redondeo correcto"],
+    "stock": ["invoice total", "calculator office", "accounting papers"]
+  },
+  {
+    "capacidad": "gestoria.factura.vencimiento",
+    "titulo": "Fecha de vencimiento",
+    "gancho": "¿Qué día vence esta factura?",
+    "ensena": "Suma los días de pago a la fecha de emisión. Fijas el vencimiento sin mirar el calendario.",
+    "demo": "«¿Qué día vence una factura emitida hoy a 30 días?».",
+    "texto": ["Fecha de vencimiento", "Días de pago", "Sin mirar calendario"],
+    "stock": ["calendar desk", "date reminder", "office planning"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.activo_valor_neto",
+    "titulo": "Valor neto contable de un activo",
+    "gancho": "¿Cuánto vale hoy tu máquina?",
+    "ensena": "Calcula el valor neto de un activo: adquisición menos amortización y deterioro. Ves lo que vale hoy en tus libros.",
+    "demo": "«Calcula el valor neto de un activo de 12.000 euros con su amortización».",
+    "texto": ["Valor neto contable", "Adquisición menos amortización", "Lo que vale hoy"],
+    "stock": ["machinery factory", "accounting ledger", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.amortizacion_cuadro",
+    "titulo": "Cuadro de amortización lineal",
+    "gancho": "Cada año de amortización, en su fila.",
+    "ensena": "Genera el cuadro anual con cuota, amortización acumulada y valor neto. Lo tienes listo para revisar.",
+    "demo": "«Genera el cuadro de amortización lineal de este equipo».",
+    "texto": ["Cuadro de amortización", "Cuota y acumulada", "Año a año"],
+    "stock": ["spreadsheet table", "accountant working", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.amortizacion_lineal",
+    "titulo": "Amortización lineal",
+    "gancho": "La cuota anual, en un dato.",
+    "ensena": "Calcula la cuota anual y el porcentaje de amortización lineal. Compruebas la cifra en segundos.",
+    "demo": "«Calcula la amortización lineal de 3.000 euros al 20 %».",
+    "texto": ["Amortización lineal", "Cuota anual", "Porcentaje claro"],
+    "stock": ["calculator numbers", "accounting office", "paper and pen"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.asiento_validar",
+    "titulo": "Validar asiento borrador",
+    "gancho": "¿Cuadra tu asiento?",
+    "ensena": "Comprueba líneas, debe, haber y equilibrio de un asiento. Te dice qué falla antes de contabilizarlo.",
+    "demo": "«Valida este asiento borrador».",
+    "texto": ["¿Cuadra?", "Debe y haber", "Aviso antes de guardar"],
+    "stock": ["accounting ledger", "bookkeeping desk", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.balance_sumas",
+    "titulo": "Balance de sumas y saldos",
+    "gancho": "Todas tus cuentas, de un vistazo.",
+    "ensena": "Agrupa debe y haber por cuenta sobre tus borradores de asiento. Ves el balance ordenado sin exportar nada.",
+    "demo": "«Saca el balance de sumas y saldos».",
+    "texto": ["Sumas y saldos", "Debe y haber", "Por cuenta"],
+    "stock": ["accounting report", "spreadsheet screen", "office desk"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.banco_conciliar",
+    "titulo": "Propuesta de conciliación bancaria",
+    "gancho": "¿Qué movimiento es cada cobro?",
+    "ensena": "Empareja movimientos del banco con tus registros por importe y fecha. Revisas las propuestas y decides.",
+    "demo": "«Propón la conciliación entre estos movimientos y estos registros».",
+    "texto": ["Banco y registros", "Mismo importe y fecha", "Tú revisas"],
+    "stock": ["bank statement", "online banking", "reconciliation work"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.caja_prevision",
+    "titulo": "Previsión de caja",
+    "gancho": "¿Llegas a fin de mes?",
+    "ensena": "Calcula el saldo final previsto con las entradas y salidas que indiques. Ves el futuro cercano con números.",
+    "demo": "«Calcula la previsión de caja con estos ingresos y gastos».",
+    "texto": ["Previsión de caja", "Entradas y salidas", "Saldo previsto"],
+    "stock": ["cash flow", "coins calculator", "finance planning"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.gasto_clasificar",
+    "titulo": "Sugerencia de clasificación de gasto",
+    "gancho": "Tus gastos, mejor colocados.",
+    "ensena": "Propone cuentas contables según palabras clave del gasto. Tú revisas la propuesta antes de aceptarla.",
+    "demo": "«¿En qué cuenta va este gasto?».",
+    "texto": ["Gasto clasificado", "Cuentas PGC", "Revisión humana"],
+    "stock": ["receipts stack", "accounting sorting", "office desk"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.libro_mayor",
+    "titulo": "Libro mayor por cuenta",
+    "gancho": "Todo lo que movió esa cuenta.",
+    "ensena": "Lista los movimientos y el saldo corriente de una cuenta. Ves el histórico sin buscar en el sistema.",
+    "demo": "«Saca el libro mayor de la cuenta 430».",
+    "texto": ["Libro mayor", "Por cuenta", "Movimientos y saldo"],
+    "stock": ["accounting book", "ledger pages", "office accountant"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.margen_explotacion",
+    "titulo": "Margen de explotación",
+    "gancho": "¿Ganas dinero con lo que vendes?",
+    "ensena": "Calcula el margen y su porcentaje con los ingresos y costes que indiques. Tienes una cifra clara para decidir.",
+    "demo": "«Calcula el margen de explotación con estos ingresos y costes».",
+    "texto": ["Margen de explotación", "Ingresos menos costes", "En porcentaje"],
+    "stock": ["profit chart", "business meeting", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.pgc_cuenta",
+    "titulo": "Validar código de cuenta PGC",
+    "gancho": "¿Ese código de cuenta existe?",
+    "ensena": "Comprueba la estructura y el grupo de un código de cuenta español. Evitas usar una cuenta que no toca.",
+    "demo": "«Valida el código de cuenta 430».",
+    "texto": ["Código de cuenta", "Estructura PGC", "Comprobación rápida"],
+    "stock": ["accounting chart", "numbers screen", "desk calculator"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.presupuesto_desviacion",
+    "titulo": "Desviación presupuestaria",
+    "gancho": "¿Qué partida se te fue de las manos?",
+    "ensena": "Compara lo presupuestado con lo real por partidas. Ves dónde te desvías y cuánto.",
+    "demo": "«Compara el presupuesto con lo real por partidas».",
+    "texto": ["Presupuesto frente a real", "Por partidas", "Dónde te desvías"],
+    "stock": ["budget chart", "finance spreadsheet", "business planning"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.ratio_endeudamiento",
+    "titulo": "Ratio de endeudamiento",
+    "gancho": "¿Cuánto dependes del banco?",
+    "ensena": "Calcula la deuda total sobre el patrimonio neto en porcentaje. Ves tu nivel de endeudamiento.",
+    "demo": "«Calcula el ratio de endeudamiento con esta deuda y patrimonio».",
+    "texto": ["Ratio de endeudamiento", "Deuda sobre patrimonio", "En porcentaje"],
+    "stock": ["debt finance", "balance sheet", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.contabilidad.ratio_liquidez",
+    "titulo": "Ratio de liquidez",
+    "gancho": "¿Puedes pagar lo que debes este año?",
+    "ensena": "Calcula el activo corriente entre el pasivo corriente. Ves si tu empresa respira en el corto plazo.",
+    "demo": "«Calcula el ratio de liquidez con estos datos».",
+    "texto": ["Ratio de liquidez", "Activo entre pasivo", "Corto plazo"],
+    "stock": ["liquidity cash", "finance report", "business desk"]
+  }
+]

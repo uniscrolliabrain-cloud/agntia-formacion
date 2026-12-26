@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-072",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.stock.picking.list",
+  "capacidad_titulo": "Leer albaranes",
+  "resumen_capacidad": "Recepciones, entregas y transferencias (modulo Odoo Community 19 'stock'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "stock",
+  "modulo_odoo": "stock",
+  "requiere_odoo": true,
+  "titulo": "Albaranes (Odoo)",
+  "gancho": "Recepciones y entregas, al día.",
+  "ensena": "Lee las recepciones, entregas y transferencias de Odoo. Consultas el almacén conectado.",
+  "demo": "«Lee los albaranes pendientes».",
+  "texto_pantalla": [
+    "Albaranes",
+    "Recepciones y entregas",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "warehouse workers",
+    "delivery boxes",
+    "loading dock"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

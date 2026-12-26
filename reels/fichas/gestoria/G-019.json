@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-019",
+  "serie": "gestoria",
+  "bloque": "Empresa",
+  "capacidad": "gestoria.empresa.auditoria_resumen",
+  "capacidad_titulo": "Resumen de auditoria",
+  "resumen_capacidad": "Cuenta eventos y verifica la cadena de hashes de auditoria.",
+  "area": "empresa",
+  "tema": "empresa",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Resumen de auditoría",
+  "gancho": "¿La cadena de auditoría está entera?",
+  "ensena": "Cuenta los eventos y comprueba la cadena de hashes. Detecta si algo se rompió.",
+  "demo": "«Resume la auditoría y verifica la cadena».",
+  "texto_pantalla": [
+    "Resumen de auditoría",
+    "Cadena de hashes",
+    "Todo o alerta"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Míralo en Agntia.",
+  "aviso": "Solo revisa y avisa: no modifica nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "corporativa suave",
+  "stock": [
+    "data integrity",
+    "code screen",
+    "security check"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

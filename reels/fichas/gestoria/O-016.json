@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-016",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.currency.list",
+  "capacidad_titulo": "Leer monedas Odoo",
+  "resumen_capacidad": "Lee res.currency de una conexion Odoo validada.",
+  "area": "odoo",
+  "tema": "account",
+  "modulo_odoo": "account",
+  "requiere_odoo": true,
+  "titulo": "Monedas de Odoo",
+  "gancho": "Monedas activas en tu Odoo.",
+  "ensena": "Lee las monedas configuradas en Odoo validado. Compruebas con qué monedas trabajas.",
+  "demo": "«Lee las monedas de Odoo».",
+  "texto_pantalla": [
+    "Monedas activas",
+    "Configuración Odoo",
+    "Solo lectura"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "world currencies",
+    "exchange money",
+    "finance desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

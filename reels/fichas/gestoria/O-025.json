@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-025",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.hr.horas_extra",
+  "capacidad_titulo": "Horas por encima del umbral",
+  "resumen_capacidad": "Suma horas diarias y calcula exceso sobre el umbral indicado.",
+  "area": "odoo",
+  "tema": "hr_attendance",
+  "modulo_odoo": "hr_attendance",
+  "requiere_odoo": false,
+  "titulo": "Horas por encima del umbral",
+  "gancho": "¿Quién hizo horas de más?",
+  "ensena": "Suma las horas diarias y calcula el exceso sobre el umbral que indiques. Ves el exceso por persona.",
+  "demo": "«Calcula las horas extra sobre 8 horas diarias».",
+  "texto_pantalla": [
+    "Horas extra",
+    "Sobre el umbral",
+    "Por persona"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "clock overtime",
+    "office night",
+    "timesheet"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-022",
+  "serie": "gestoria",
+  "bloque": "Empresa",
+  "capacidad": "gestoria.empresa.documentos_listar",
+  "capacidad_titulo": "Listar documentos",
+  "resumen_capacidad": "Lista documentos almacenados con su hash y estado.",
+  "area": "empresa",
+  "tema": "empresa",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Listar documentos",
+  "gancho": "Tus documentos, con su huella.",
+  "ensena": "Lista los documentos guardados con su hash y su estado. Sabes qué tienes y qué está completo.",
+  "demo": "«Lista los documentos guardados con su estado».",
+  "texto_pantalla": [
+    "Documentos guardados",
+    "Hash y estado",
+    "Todo localizado"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Míralo en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "corporativa suave",
+  "stock": [
+    "document folder",
+    "digital files",
+    "desk documents"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

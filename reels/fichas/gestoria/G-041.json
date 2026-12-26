@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-041",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.irpf_retencion",
+  "capacidad_titulo": "Retencion de IRPF",
+  "resumen_capacidad": "Calcula la retencion sobre una base y un tipo indicados.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Retención de IRPF",
+  "gancho": "El IRPF, calculado en un paso.",
+  "ensena": "Calcula la retención sobre una base con el tipo que indiques. Ves el importe exacto.",
+  "demo": "«Calcula una retención de IRPF del 15 % sobre 2.000 euros».",
+  "texto_pantalla": [
+    "Retención de IRPF",
+    "Base y tipo",
+    "Sin calculadora"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "spanish tax forms",
+    "payroll desk",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-009",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.account.qr.sepa.preview",
+  "capacidad_titulo": "QR SEPA de pago",
+  "resumen_capacidad": "Preparar contenido QR SEPA (modulo Odoo Community 19 'account_qr_code_sepa'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "account_qr_code_sepa",
+  "modulo_odoo": "account_qr_code_sepa",
+  "requiere_odoo": true,
+  "titulo": "QR SEPA de pago",
+  "gancho": "Cobra con un QR SEPA.",
+  "ensena": "Prepara el contenido de un QR SEPA de pago. No genera la factura: ves el contenido antes de usarlo.",
+  "demo": "«Prepara el QR SEPA de este pago».",
+  "texto_pantalla": [
+    "QR SEPA",
+    "Borrador listo",
+    "Solo preparar"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "qr payment",
+    "phone paying",
+    "europe bank"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}
