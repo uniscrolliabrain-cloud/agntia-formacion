@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-062",
+  "serie": "gestoria",
+  "bloque": "Laboral",
+  "capacidad": "gestoria.laboral.cierre_jornada",
+  "capacidad_titulo": "Cierre de jornada",
+  "resumen_capacidad": "Ejecuta el motor RRHH de cierre sobre un snapshot sin persistir.",
+  "area": "laboral",
+  "tema": "laboral",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Cierre de jornada",
+  "gancho": "Horas trabajadas, cerradas.",
+  "ensena": "Ejecuta el cierre de jornada sobre una foto de los fichajes. Ves el resultado antes de guardar.",
+  "demo": "«Haz el cierre de jornada con estos fichajes».",
+  "texto_pantalla": [
+    "Cierre de jornada",
+    "Sobre los fichajes",
+    "Sin guardar cambios"
+  ],
+  "publico": "pymes con empleados",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "time clock",
+    "employee schedule",
+    "office desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

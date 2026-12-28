@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-002",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.account.check.printing.preview",
+  "capacidad_titulo": "Cheques",
+  "resumen_capacidad": "Preparar impresion de cheques (modulo Odoo Community 19 'account_check_printing'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "account_check_printing",
+  "modulo_odoo": "account_check_printing",
+  "requiere_odoo": true,
+  "titulo": "Cheques: borrador de impresión",
+  "gancho": "Cheques preparados, no impresos.",
+  "ensena": "Prepara los datos de impresión de cheques desde Odoo. No imprime ni firma: deja el borrador listo para revisar.",
+  "demo": "«Prepara la impresión de este cheque».",
+  "texto_pantalla": [
+    "Borrador de cheque",
+    "Solo preparar",
+    "No imprime"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "bank check",
+    "printer paper",
+    "office finance"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

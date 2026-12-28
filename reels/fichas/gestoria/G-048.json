@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-048",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.modelo_131",
+  "capacidad_titulo": "Preparacion del modelo 131",
+  "resumen_capacidad": "Resumen y bloqueos del pago fraccionado en estimacion objetiva.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Preparación del modelo 131",
+  "gancho": "Pago fraccionado en estimación objetiva.",
+  "ensena": "Resume y marca los bloqueos del pago fraccionado en estimación objetiva. Ves qué falta antes de presentar.",
+  "demo": "«Prepara el modelo 131 de este trimestre».",
+  "texto_pantalla": [
+    "Modelo 131",
+    "Estimación objetiva",
+    "Resumen y bloqueos"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "quarterly taxes",
+    "bar business",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

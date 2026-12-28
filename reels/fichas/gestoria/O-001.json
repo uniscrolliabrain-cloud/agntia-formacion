@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-001",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.account.account.list",
+  "capacidad_titulo": "Leer cuentas contables Odoo",
+  "resumen_capacidad": "Lee account.account de una conexion Odoo validada.",
+  "area": "odoo",
+  "tema": "account",
+  "modulo_odoo": "account",
+  "requiere_odoo": true,
+  "titulo": "Leer cuentas contables de Odoo",
+  "gancho": "Tu plan de cuentas, desde Agntia.",
+  "ensena": "Lee las cuentas contables de tu Odoo validado. Consultas el plan sin cambiar de pantalla.",
+  "demo": "Con Odoo conectado: «Lee las cuentas contables».",
+  "texto_pantalla": [
+    "Cuentas contables",
+    "Directo de tu Odoo",
+    "Solo lectura"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "accounting software",
+    "chart of accounts",
+    "computer screen"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

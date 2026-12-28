@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-012",
+  "serie": "gestoria",
+  "bloque": "Contabilidad",
+  "capacidad": "gestoria.contabilidad.libro_mayor",
+  "capacidad_titulo": "Libro mayor por cuenta",
+  "resumen_capacidad": "Lista movimientos y saldo corriente de una cuenta.",
+  "area": "contabilidad",
+  "tema": "contabilidad",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Libro mayor por cuenta",
+  "gancho": "Todo lo que movió esa cuenta.",
+  "ensena": "Lista los movimientos y el saldo corriente de una cuenta. Ves el histórico sin buscar en el sistema.",
+  "demo": "«Saca el libro mayor de la cuenta 430».",
+  "texto_pantalla": [
+    "Libro mayor",
+    "Por cuenta",
+    "Movimientos y saldo"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "accounting book",
+    "ledger pages",
+    "office accountant"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

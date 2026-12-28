@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-011",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.calendar.event.list",
+  "capacidad_titulo": "Leer eventos de calendario",
+  "resumen_capacidad": "Citas y reuniones (modulo Odoo Community 19 'calendar'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "calendar",
+  "modulo_odoo": "calendar",
+  "requiere_odoo": true,
+  "titulo": "Eventos de calendario (Odoo)",
+  "gancho": "Tu agenda de Odoo, desde Agntia.",
+  "ensena": "Lee las citas y reuniones de Odoo. Consultas tu agenda conectada sin abrir el calendario.",
+  "demo": "«Lee los eventos de esta semana».",
+  "texto_pantalla": [
+    "Citas y reuniones",
+    "Desde Odoo",
+    "Solo lectura"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "calendar app",
+    "meeting schedule",
+    "desk calendar"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

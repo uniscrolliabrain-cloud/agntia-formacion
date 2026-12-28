@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-070",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.sale.quotation.list",
+  "capacidad_titulo": "Leer presupuestos",
+  "resumen_capacidad": "Presupuestos enviados y aceptados (modulo Odoo Community 19 'sale'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "sale",
+  "modulo_odoo": "sale",
+  "requiere_odoo": true,
+  "titulo": "Presupuestos (Odoo)",
+  "gancho": "¿Qué presupuesto sigue vivo?",
+  "ensena": "Lee los presupuestos enviados y aceptados en Odoo. Ves qué ofertas siguen abiertas.",
+  "demo": "«Lee los presupuestos enviados».",
+  "texto_pantalla": [
+    "Presupuestos",
+    "Enviados y aceptados",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "business proposal",
+    "contract offer",
+    "office handshake"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

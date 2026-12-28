@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-032",
+  "serie": "gestoria",
+  "bloque": "Facturación y cobros",
+  "capacidad": "gestoria.factura.interes_demora",
+  "capacidad_titulo": "Interes por pago vencido",
+  "resumen_capacidad": "Calcula interes simple por dias sobre el principal.",
+  "area": "facturacion",
+  "tema": "factura",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Interés por pago vencido",
+  "gancho": "Te pagan tarde. ¿Cuánto te deben?",
+  "ensena": "Calcula el interés simple por días sobre el principal. Tienes una cifra para reclamar con criterio.",
+  "demo": "«Calcula el interés por pago vencido de 2.000 euros a 30 días».",
+  "texto_pantalla": [
+    "Pago vencido",
+    "Interés por días",
+    "Cifra para reclamar"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide esta revisión en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "calendar money",
+    "late payment",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

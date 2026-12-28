@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-019",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.fleet.coste_km",
+  "capacidad_titulo": "Coste por kilometro de flota",
+  "resumen_capacidad": "Calcula coste por kilometro con costes y km indicados.",
+  "area": "odoo",
+  "tema": "fleet",
+  "modulo_odoo": "fleet",
+  "requiere_odoo": false,
+  "titulo": "Coste por kilómetro de flota",
+  "gancho": "¿Cuánto te cuesta cada kilómetro?",
+  "ensena": "Calcula el coste por kilómetro con los costes y kilómetros que indiques. Sirve para vehículos, reparto y rutas.",
+  "demo": "«Calcula el coste por kilómetro de este vehículo».",
+  "texto_pantalla": [
+    "Coste por km",
+    "Vehículos y rutas",
+    "Tú pones los datos"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "van dashboard",
+    "road travel",
+    "fuel receipt"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

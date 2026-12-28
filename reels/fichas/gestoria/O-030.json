@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-030",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.l10n_es.chart.list",
+  "capacidad_titulo": "Plan contable espanol",
+  "resumen_capacidad": "Cuentas e impuestos del plan espanol (modulo Odoo Community 19 'l10n_es'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "l10n_es",
+  "modulo_odoo": "l10n_es",
+  "requiere_odoo": true,
+  "titulo": "Plan contable español (Odoo)",
+  "gancho": "Tu plan contable español, listo para consultar.",
+  "ensena": "Lee cuentas e impuestos del plan español en Odoo. Consultas las cuentas localizadas sin abrir el contable.",
+  "demo": "«Lee el plan contable español».",
+  "texto_pantalla": [
+    "Plan contable español",
+    "Cuentas e impuestos",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "spanish accounting",
+    "ledger book",
+    "finance office"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

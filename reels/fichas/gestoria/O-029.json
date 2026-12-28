@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-029",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.installed.modules.list",
+  "capacidad_titulo": "Leer modulos instalados en Odoo",
+  "resumen_capacidad": "Inventario de modulos y version de la instancia conectada.",
+  "area": "odoo",
+  "tema": "base",
+  "modulo_odoo": "base",
+  "requiere_odoo": true,
+  "titulo": "Módulos instalados en Odoo",
+  "gancho": "¿Qué tienes instalado en Odoo?",
+  "ensena": "Lee el inventario de módulos y la versión de tu instancia Odoo conectada. Sabes qué funciones tienes.",
+  "demo": "«Lee los módulos instalados».",
+  "texto_pantalla": [
+    "Módulos instalados",
+    "Versión de tu Odoo",
+    "Inventario claro"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "software list",
+    "settings screen",
+    "it desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

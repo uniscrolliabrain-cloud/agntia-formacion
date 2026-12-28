@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-027",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.hr.recruitment.list",
+  "capacidad_titulo": "Leer candidaturas",
+  "resumen_capacidad": "Vacantes y procesos de seleccion (modulo Odoo Community 19 'hr_recruitment'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "hr_recruitment",
+  "modulo_odoo": "hr_recruitment",
+  "requiere_odoo": true,
+  "titulo": "Candidaturas (Odoo)",
+  "gancho": "¿Quién se apuntó a la oferta?",
+  "ensena": "Lee vacantes y procesos de selección de Odoo. Sigues las candidaturas al día.",
+  "demo": "«Lee las candidaturas abiertas».",
+  "texto_pantalla": [
+    "Candidaturas",
+    "Vacantes y procesos",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "job interview",
+    "resume stack",
+    "office hiring"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

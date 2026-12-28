@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-069",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.sale.order.list",
+  "capacidad_titulo": "Leer pedidos de venta",
+  "resumen_capacidad": "Pedidos, estado de entrega y facturacion (modulo Odoo Community 19 'sale'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "sale",
+  "modulo_odoo": "sale",
+  "requiere_odoo": true,
+  "titulo": "Pedidos de venta (Odoo)",
+  "gancho": "Tus pedidos, con entrega y factura.",
+  "ensena": "Lee los pedidos de venta, su estado de entrega y facturación en Odoo. Sigues las ventas conectadas.",
+  "demo": "«Lee los pedidos de venta abiertos».",
+  "texto_pantalla": [
+    "Pedidos de venta",
+    "Entrega y facturación",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "sales order",
+    "warehouse delivery",
+    "business desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

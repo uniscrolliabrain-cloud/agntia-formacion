@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-006",
+  "serie": "gestoria",
+  "bloque": "Contabilidad",
+  "capacidad": "gestoria.contabilidad.amortizacion_lineal",
+  "capacidad_titulo": "Amortizacion lineal",
+  "resumen_capacidad": "Calcula cuota anual y porcentaje de amortizacion lineal.",
+  "area": "contabilidad",
+  "tema": "contabilidad",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Amortización lineal",
+  "gancho": "La cuota anual, en un dato.",
+  "ensena": "Calcula la cuota anual y el porcentaje de amortización lineal. Compruebas la cifra en segundos.",
+  "demo": "«Calcula la amortización lineal de 3.000 euros al 20 %».",
+  "texto_pantalla": [
+    "Amortización lineal",
+    "Cuota anual",
+    "Porcentaje claro"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "calculator numbers",
+    "accounting office",
+    "paper and pen"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

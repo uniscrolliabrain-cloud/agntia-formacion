@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-022",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.hr.attendance.list",
+  "capacidad_titulo": "Leer fichajes Odoo",
+  "resumen_capacidad": "Presencias y salidas (modulo Odoo Community 19 'hr_attendance'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "hr_attendance",
+  "modulo_odoo": "hr_attendance",
+  "requiere_odoo": true,
+  "titulo": "Fichajes de Odoo",
+  "gancho": "¿Quién fichó y cuándo?",
+  "ensena": "Lee las presencias y salidas del módulo de asistencia de Odoo. Consultas los fichajes al día.",
+  "demo": "«Lee los fichajes de esta semana».",
+  "texto_pantalla": [
+    "Fichajes",
+    "Presencias y salidas",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "time clock",
+    "employee badge",
+    "office entrance"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

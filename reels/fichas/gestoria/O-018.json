@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-018",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.event.registration.list",
+  "capacidad_titulo": "Leer inscripciones a eventos",
+  "resumen_capacidad": "Asistentes y entradas (modulo Odoo Community 19 'event_sale'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "event_sale",
+  "modulo_odoo": "event_sale",
+  "requiere_odoo": true,
+  "titulo": "Inscripciones a eventos (Odoo)",
+  "gancho": "¿Quién viene a tu evento?",
+  "ensena": "Lee asistentes y entradas de eventos en Odoo. Consultas las inscripciones al día.",
+  "demo": "«Lee las inscripciones al evento».",
+  "texto_pantalla": [
+    "Inscripciones",
+    "Asistentes y entradas",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "event tickets",
+    "conference audience",
+    "registration desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

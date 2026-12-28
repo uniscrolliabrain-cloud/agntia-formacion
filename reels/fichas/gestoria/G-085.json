@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-085",
+  "serie": "gestoria",
+  "bloque": "VeriFactu",
+  "capacidad": "gestoria.verifactu.rectificativa_preparar",
+  "capacidad_titulo": "Preparar rectificativa R1-R5",
+  "resumen_capacidad": "Prepara tipo, factura rectificada y motivo de una rectificativa.",
+  "area": "verifactu",
+  "tema": "verifactu",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Preparar rectificativa R1-R5",
+  "gancho": "Rectificar una factura, bien tipificada.",
+  "ensena": "Prepara el tipo, la factura rectificada y el motivo de una rectificativa. Tú revisas antes de emitirla.",
+  "demo": "«Prepara la rectificativa de esta factura con su motivo».",
+  "texto_pantalla": [
+    "Rectificativa",
+    "Tipo y motivo",
+    "Factura original y nueva"
+  ],
+  "publico": "autónomos y pymes con obligación VeriFactu",
+  "cta": "Prepara tu VeriFactu con Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "invoice change",
+    "paperwork correction",
+    "accounting desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

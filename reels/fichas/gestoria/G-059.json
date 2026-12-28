@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-059",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.recargo_equivalencia",
+  "capacidad_titulo": "Recargo de equivalencia",
+  "resumen_capacidad": "Calcula cuota de IVA, recargo y total con los tipos indicados.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Recargo de equivalencia",
+  "gancho": "Comercio minorista: IVA más recargo.",
+  "ensena": "Calcula cuota de IVA, recargo y total con los tipos indicados. Tienes el importe exacto de la factura.",
+  "demo": "«Calcula IVA y recargo de equivalencia de 500 euros».",
+  "texto_pantalla": [
+    "Recargo de equivalencia",
+    "IVA más recargo",
+    "Total claro"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "retail shop",
+    "receipt",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

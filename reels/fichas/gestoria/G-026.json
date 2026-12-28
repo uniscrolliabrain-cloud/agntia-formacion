@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-026",
+  "serie": "gestoria",
+  "bloque": "Empresa",
+  "capacidad": "gestoria.empresa.informes_listar",
+  "capacidad_titulo": "Listar informes",
+  "resumen_capacidad": "Lista los informes guardados de la empresa.",
+  "area": "empresa",
+  "tema": "empresa",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Listar informes",
+  "gancho": "Todos tus informes guardados.",
+  "ensena": "Lista los informes guardados de la empresa. Encuentras el que buscas sin abrir carpetas.",
+  "demo": "«Lista los informes guardados».",
+  "texto_pantalla": [
+    "Informes guardados",
+    "Listado ordenado",
+    "Sin abrir carpetas"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Míralo en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "corporativa suave",
+  "stock": [
+    "report printout",
+    "charts stack",
+    "office desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

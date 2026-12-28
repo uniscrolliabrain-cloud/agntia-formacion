@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-065",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.sale.expense.list",
+  "capacidad_titulo": "Gastos imputados a ventas",
+  "resumen_capacidad": "Gastos reembolsables ligados a pedidos (modulo Odoo Community 19 'sale_expense'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "sale_expense",
+  "modulo_odoo": "sale_expense",
+  "requiere_odoo": true,
+  "titulo": "Gastos imputados a ventas (Odoo)",
+  "gancho": "¿Qué gasto va con cada venta?",
+  "ensena": "Lee los gastos reembolsables ligados a pedidos en Odoo. Ves los gastos de una venta concreta.",
+  "demo": "«Lee los gastos de este pedido».",
+  "texto_pantalla": [
+    "Gastos de venta",
+    "Reembolsables por pedido",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "receipts order",
+    "business expense",
+    "accounting desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

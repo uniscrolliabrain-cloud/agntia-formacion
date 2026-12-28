@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-038",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.l10n_es.verifactu.qr.preview",
+  "capacidad_titulo": "QR VeriFactu de factura Odoo",
+  "resumen_capacidad": "QR tributario de una factura concreta (modulo Odoo Community 19 'l10n_es_edi_verifactu'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "l10n_es_edi_verifactu",
+  "modulo_odoo": "l10n_es_edi_verifactu",
+  "requiere_odoo": true,
+  "titulo": "QR VeriFactu de factura (Odoo)",
+  "gancho": "El QR VeriFactu de tu factura.",
+  "ensena": "Lee el QR tributario de una factura concreta de Odoo. Compruebas su contenido antes de imprimir.",
+  "demo": "«Enseña el QR VeriFactu de esta factura».",
+  "texto_pantalla": [
+    "QR VeriFactu",
+    "De una factura concreta",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "qr code invoice",
+    "scan qr",
+    "invoice paper"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

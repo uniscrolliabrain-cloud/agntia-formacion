@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-011",
+  "serie": "gestoria",
+  "bloque": "Contabilidad",
+  "capacidad": "gestoria.contabilidad.gasto_clasificar",
+  "capacidad_titulo": "Sugerencia de clasificacion de gasto",
+  "resumen_capacidad": "Propone cuentas PGC por palabras clave para revision humana.",
+  "area": "contabilidad",
+  "tema": "contabilidad",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Sugerencia de clasificación de gasto",
+  "gancho": "Tus gastos, mejor colocados.",
+  "ensena": "Propone cuentas contables según palabras clave del gasto. Tú revisas la propuesta antes de aceptarla.",
+  "demo": "«¿En qué cuenta va este gasto?».",
+  "texto_pantalla": [
+    "Gasto clasificado",
+    "Cuentas PGC",
+    "Revisión humana"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "receipts stack",
+    "accounting sorting",
+    "office desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

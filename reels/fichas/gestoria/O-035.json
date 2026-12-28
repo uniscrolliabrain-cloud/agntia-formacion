@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-035",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.l10n_es.verifactu.cancel.preview",
+  "capacidad_titulo": "Previsualizar anulacion VeriFactu",
+  "resumen_capacidad": "Preparar anulacion sin enviarla (modulo Odoo Community 19 'l10n_es_edi_verifactu'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "l10n_es_edi_verifactu",
+  "modulo_odoo": "l10n_es_edi_verifactu",
+  "requiere_odoo": true,
+  "titulo": "Previsualizar anulación VeriFactu (Odoo)",
+  "gancho": "Anular en VeriFactu, sin enviar.",
+  "ensena": "Prepara una anulación VeriFactu desde Odoo sin enviarla. Revisas el resultado antes de remitir.",
+  "demo": "«Previsualiza la anulación VeriFactu de esta factura».",
+  "texto_pantalla": [
+    "Anulación VeriFactu",
+    "Solo previsualizar",
+    "Sin enviar"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "invoice cancel",
+    "computer screen",
+    "accounting desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

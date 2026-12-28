@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-049",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.modelo_180",
+  "capacidad_titulo": "Preparacion del modelo 180",
+  "resumen_capacidad": "Resumen anual de retenciones de arrendamientos.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Preparación del modelo 180",
+  "gancho": "El resumen anual de alquileres.",
+  "ensena": "Resume las retenciones de arrendamientos del año. Tienes el borrador anual preparado.",
+  "demo": "«Prepara el modelo 180 del año».",
+  "texto_pantalla": [
+    "Modelo 180",
+    "Resumen anual",
+    "Alquileres"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "annual report",
+    "calendar year",
+    "rental paperwork"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

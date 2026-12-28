@@ -1,0 +1,164 @@
+[
+  {
+    "capacidad": "gestoria.verifactu.anulacion_preparar",
+    "titulo": "Preparar anulación con motivo",
+    "gancho": "Anular una factura, con motivo.",
+    "ensena": "Prepara el registro de anulación y su motivo. No envía nada a la AEAT: tú decides cuándo remitir.",
+    "demo": "«Prepara la anulación de esta factura con su motivo».",
+    "texto": ["Anulación con motivo", "Registro preparado", "Solo local"],
+    "stock": ["invoice correction", "accounting desk", "paperwork"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.cadena_validar",
+    "titulo": "Validar cadena de huellas",
+    "gancho": "¿Tu cadena VeriFactu está entera?",
+    "ensena": "Recalcula las huellas y comprueba el encadenamiento, los duplicados y los eslabones rotos. Te dice dónde falla.",
+    "demo": "«Valida la cadena de huellas de estos registros».",
+    "texto": ["Cadena VeriFactu", "Huellas y encadenamiento", "Eslabones rotos"],
+    "stock": ["chain link", "security hashes", "computer audit"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.checklist",
+    "titulo": "Checklist de preparación VeriFactu",
+    "gancho": "¿Listo para VeriFactu?",
+    "ensena": "Te da la lista de comprobación técnica y documental para adaptarte. Mantener el criterio ordenado ayuda a llegar.",
+    "demo": "«Dame el checklist de preparación VeriFactu».",
+    "texto": ["Checklist VeriFactu", "Técnico y documental", "Paso a paso"],
+    "stock": ["checklist clipboard", "spanish invoice", "office planning"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.ejemplos_oficiales",
+    "titulo": "Ejemplos oficiales AEAT",
+    "gancho": "Comprueba tu huella contra la AEAT.",
+    "ensena": "Tres registros publicados por la AEAT con su huella esperada. Verificas que tu cálculo coincide con el oficial.",
+    "demo": "«Enseña los ejemplos oficiales y su huella».",
+    "texto": ["Ejemplos AEAT", "Tres registros", "Huella esperada"],
+    "stock": ["official document", "tax office papers", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.estado",
+    "titulo": "Estado VeriFactu de la empresa",
+    "gancho": "¿Puede tu empresa emitir con VeriFactu?",
+    "ensena": "Evalúa los datos del emisor y los bloqueos para preparar registros VeriFactu. Ves qué falta antes de empezar.",
+    "demo": "«Revisa el estado VeriFactu de mi empresa».",
+    "texto": ["Estado VeriFactu", "Datos del emisor", "Bloqueos claros"],
+    "stock": ["business check", "tax office", "laptop review"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.huella_alta",
+    "titulo": "Huella de alta VeriFactu",
+    "gancho": "La huella de alta, paso a paso.",
+    "ensena": "Calcula la huella SHA-256 de un registro de alta con la cadena oficial de la AEAT. Sirve para comprobar tu implementación.",
+    "demo": "«Calcula la huella de alta de este registro».",
+    "texto": ["Huella de alta", "SHA-256 oficial", "Cadena AEAT"],
+    "stock": ["hash code screen", "invoice paper", "security lock"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.huella_anulacion",
+    "titulo": "Huella de anulación VeriFactu",
+    "gancho": "Anulación: la huella correcta.",
+    "ensena": "Calcula la huella SHA-256 de un registro de anulación con la cadena oficial de la AEAT. Compruebas que coincide.",
+    "demo": "«Calcula la huella de anulación de este registro».",
+    "texto": ["Huella de anulación", "SHA-256 oficial", "Cadena AEAT"],
+    "stock": ["digital signature", "code screen", "accounting paper"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.lote_construir",
+    "titulo": "Construir lote VeriFactu",
+    "gancho": "Varios registros, un lote ordenado.",
+    "ensena": "Encadena registros en un lote local sin firma ni remisión. Dejas el lote listo para revisar.",
+    "demo": "«Construye un lote VeriFactu con estos registros».",
+    "texto": ["Lote VeriFactu", "Registros encadenados", "Sin firmar ni enviar"],
+    "stock": ["stacked documents", "barcode scanner", "computer process"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.lote_resumen",
+    "titulo": "Resumen de lote VeriFactu",
+    "gancho": "¿Qué lleva tu lote?",
+    "ensena": "Resume altas, anulaciones, importes y huellas de un lote. Revisas el lote antes de remitirlo.",
+    "demo": "«Resume este lote VeriFactu».",
+    "texto": ["Resumen del lote", "Altas y anulaciones", "Importes y huellas"],
+    "stock": ["report summary", "invoice list", "computer screen"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.numeracion_validar",
+    "titulo": "Validar numeración de serie",
+    "gancho": "¿Huecos o duplicados en tu serie?",
+    "ensena": "Detecta duplicados y huecos básicos en una serie de números. Compruebas la numeración antes de continuar.",
+    "demo": "«Valida la numeración de esta serie de facturas».",
+    "texto": ["Numeración", "Duplicados y huecos", "Serie revisada"],
+    "stock": ["numbered invoices", "sequence numbers", "accounting desk"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.qr_contenido",
+    "titulo": "Contenido y etiquetas del QR",
+    "gancho": "El QR tributario, con su leyenda.",
+    "ensena": "Devuelve la etiqueta «QR tributario», la leyenda VERI*FACTU y el contenido del QR. Compruebas que el texto es el correcto.",
+    "demo": "«Enseña el contenido y las etiquetas del QR tributario».",
+    "texto": ["QR tributario", "Leyenda VERI*FACTU", "Contenido correcto"],
+    "stock": ["qr code scan", "invoice closeup", "smartphone scan"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.qr_url",
+    "titulo": "URL del QR tributario",
+    "gancho": "La URL del QR, de pruebas o real.",
+    "ensena": "Genera la URL de cotejo del QR tributario para pruebas o producción. La comparas con la que imprime tu factura.",
+    "demo": "«Genera la URL del QR tributario en pruebas».",
+    "texto": ["URL del QR", "Pruebas o producción", "Lista para comparar"],
+    "stock": ["url address bar", "qr code", "laptop screen"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.rectificativa_preparar",
+    "titulo": "Preparar rectificativa R1-R5",
+    "gancho": "Rectificar una factura, bien tipificada.",
+    "ensena": "Prepara el tipo, la factura rectificada y el motivo de una rectificativa. Tú revisas antes de emitirla.",
+    "demo": "«Prepara la rectificativa de esta factura con su motivo».",
+    "texto": ["Rectificativa", "Tipo y motivo", "Factura original y nueva"],
+    "stock": ["invoice change", "paperwork correction", "accounting desk"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.registro_alta",
+    "titulo": "Registro de alta VeriFactu",
+    "gancho": "Un alta VeriFactu completa.",
+    "ensena": "Construye un registro de alta con su huella y su encadenamiento. No firma ni envía: deja el registro preparado.",
+    "demo": "«Construye el registro de alta de esta factura».",
+    "texto": ["Registro de alta", "Huella y encadenamiento", "Listo para revisar"],
+    "stock": ["invoice document", "barcode", "computer accounting"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.registro_anulacion",
+    "titulo": "Registro de anulación VeriFactu",
+    "gancho": "El registro de anulación, completo.",
+    "ensena": "Construye un registro de anulación con su huella y su encadenamiento. Queda listo para que tú lo revises.",
+    "demo": "«Construye el registro de anulación de esta factura».",
+    "texto": ["Registro de anulación", "Huella y encadenamiento", "Sin enviar a AEAT"],
+    "stock": ["cancelled invoice", "red stamp", "accounting desk"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.simulacion_remision",
+    "titulo": "Simular remisión AEAT",
+    "gancho": "¿Qué aceptaría la AEAT?",
+    "ensena": "Simula en local qué registros se aceptarían y cuáles no. No envía nada a la AEAT.",
+    "demo": "«Simula la remisión de estos registros a la AEAT».",
+    "texto": ["Simulación local", "Aceptados y rechazados", "Nada enviado"],
+    "stock": ["test screen", "server check", "tax papers"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.xml_alta",
+    "titulo": "XML borrador de alta",
+    "gancho": "El XML del alta, sin firma.",
+    "ensena": "Genera un XML borrador con los campos del registro de alta, sin firma XAdES. Te sirve para revisar el contenido.",
+    "demo": "«Genera el XML borrador del registro de alta».",
+    "texto": ["XML borrador", "Campos del registro", "Sin firma"],
+    "stock": ["xml code screen", "invoice file", "developer desk"]
+  },
+  {
+    "capacidad": "gestoria.verifactu.xml_anulacion",
+    "titulo": "XML borrador de anulación",
+    "gancho": "El XML de la anulación, listo para revisar.",
+    "ensena": "Genera un XML borrador con los campos del registro de anulación, sin firma XAdES. Revisas el contenido antes de firmar.",
+    "demo": "«Genera el XML borrador del registro de anulación».",
+    "texto": ["XML de anulación", "Campos del registro", "Sin firma"],
+    "stock": ["xml code screen", "document review", "computer desk"]
+  }
+]

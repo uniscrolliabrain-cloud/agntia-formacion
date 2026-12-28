@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-075",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.stock.valuation",
+  "capacidad_titulo": "Valoracion de inventario",
+  "resumen_capacidad": "Coste y valor contable del stock (modulo Odoo Community 19 'stock_account'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "stock_account",
+  "modulo_odoo": "stock_account",
+  "requiere_odoo": true,
+  "titulo": "Valoración de inventario (Odoo)",
+  "gancho": "¿Cuánto vale tu almacén?",
+  "ensena": "Lee la valoración de inventario de Odoo: coste y valor contable del stock. Inspirado en stock_account.",
+  "demo": "«Lee la valoración del inventario».",
+  "texto_pantalla": [
+    "Valoración de stock",
+    "Coste y valor contable",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "warehouse finance",
+    "stock shelves",
+    "accounting calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

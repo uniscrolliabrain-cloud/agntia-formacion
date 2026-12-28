@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-068",
+  "serie": "gestoria",
+  "bloque": "Laboral",
+  "capacidad": "gestoria.laboral.turno_cobertura",
+  "capacidad_titulo": "Cobertura de turnos",
+  "resumen_capacidad": "Calcula personas asignadas y huecos por dia.",
+  "area": "laboral",
+  "tema": "laboral",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Cobertura de turnos",
+  "gancho": "¿Queda alguien sin cubrir?",
+  "ensena": "Calcula personas asignadas y huecos por día. Ves los días cojos del cuadrante antes de publicarlo.",
+  "demo": "«Calcula la cobertura de los turnos de la semana».",
+  "texto_pantalla": [
+    "Cobertura de turnos",
+    "Asignados y huecos",
+    "Día por día"
+  ],
+  "publico": "pymes con empleados",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo revisa y avisa: no modifica nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "shift schedule",
+    "team roster",
+    "work planning"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

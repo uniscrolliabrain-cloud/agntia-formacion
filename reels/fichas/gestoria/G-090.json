@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-090",
+  "serie": "gestoria",
+  "bloque": "VeriFactu",
+  "capacidad": "gestoria.verifactu.xml_anulacion",
+  "capacidad_titulo": "XML borrador de RegistroAnulacion",
+  "resumen_capacidad": "Genera XML borrador sin firma XAdES con los campos del RegistroAnulacion.",
+  "area": "verifactu",
+  "tema": "verifactu",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "XML borrador de anulación",
+  "gancho": "El XML de la anulación, listo para revisar.",
+  "ensena": "Genera un XML borrador con los campos del registro de anulación, sin firma XAdES. Revisas el contenido antes de firmar.",
+  "demo": "«Genera el XML borrador del registro de anulación».",
+  "texto_pantalla": [
+    "XML de anulación",
+    "Campos del registro",
+    "Sin firma"
+  ],
+  "publico": "autónomos y pymes con obligación VeriFactu",
+  "cta": "Prepara tu VeriFactu con Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "xml code screen",
+    "document review",
+    "computer desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

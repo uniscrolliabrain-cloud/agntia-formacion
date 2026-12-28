@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-067",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.sale.management.report",
+  "capacidad_titulo": "Resumen de ventas",
+  "resumen_capacidad": "Agregados de ventas y margenes (modulo Odoo Community 19 'sale_management'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "sale_management",
+  "modulo_odoo": "sale_management",
+  "requiere_odoo": true,
+  "titulo": "Resumen de ventas (Odoo)",
+  "gancho": "¿Cómo van las ventas?",
+  "ensena": "Lee los agregados de ventas y márgenes de Odoo. Tienes el resumen sin exportar a hojas de cálculo.",
+  "demo": "«Lee el resumen de ventas del mes».",
+  "texto_pantalla": [
+    "Resumen de ventas",
+    "Agregados y márgenes",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "sales report",
+    "growth chart",
+    "office meeting"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

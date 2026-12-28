@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-061",
+  "serie": "gestoria",
+  "bloque": "Laboral",
+  "capacidad": "gestoria.laboral.ausencia_solape",
+  "capacidad_titulo": "Solape de ausencias",
+  "resumen_capacidad": "Detecta solapes de una ausencia candidata con otras vigentes.",
+  "area": "laboral",
+  "tema": "laboral",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Solape de ausencias",
+  "gancho": "¿Se pisan las vacaciones?",
+  "ensena": "Detecta si una ausencia choca con otras ya aprobadas. Evitas quedarte sin cobertura sin darte cuenta.",
+  "demo": "«Comprueba si esta ausencia solapa con otras».",
+  "texto_pantalla": [
+    "Solape de ausencias",
+    "Vacaciones y bajas",
+    "Aviso temprano"
+  ],
+  "publico": "pymes con empleados",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo revisa y avisa: no modifica nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "calendar conflict",
+    "team planning",
+    "wall calendar"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

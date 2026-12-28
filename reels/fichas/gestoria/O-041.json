@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-041",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.lunch.order.list",
+  "capacidad_titulo": "Leer pedidos de comedor",
+  "resumen_capacidad": "Pedidos y usuarios de comedor (modulo Odoo Community 19 'lunch'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "lunch",
+  "modulo_odoo": "lunch",
+  "requiere_odoo": true,
+  "titulo": "Pedidos de comedor (Odoo)",
+  "gancho": "¿Qué pidió el equipo hoy?",
+  "ensena": "Lee los pedidos y usuarios de comedor en Odoo. Consultas el servicio conectado.",
+  "demo": "«Lee los pedidos de comedor».",
+  "texto_pantalla": [
+    "Pedidos de comedor",
+    "Del equipo",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "office lunch",
+    "cafeteria tray",
+    "team break"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

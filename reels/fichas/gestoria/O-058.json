@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-058",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.project.milestone.list",
+  "capacidad_titulo": "Leer hitos",
+  "resumen_capacidad": "Hitos facturables y su estado (modulo Odoo Community 19 'project'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "project",
+  "modulo_odoo": "project",
+  "requiere_odoo": true,
+  "titulo": "Hitos de proyecto (Odoo)",
+  "gancho": "¿Qué hitos están facturables?",
+  "ensena": "Lee los hitos facturables y su estado en Odoo. Consultas qué puedes facturar.",
+  "demo": "«Lee los hitos del proyecto».",
+  "texto_pantalla": [
+    "Hitos",
+    "Facturables y su estado",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "project timeline",
+    "team planning",
+    "whiteboard goals"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-012",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.contacts.partner.list",
+  "capacidad_titulo": "Leer contactos Odoo",
+  "resumen_capacidad": "Lee res.partner de una conexion Odoo validada.",
+  "area": "odoo",
+  "tema": "contacts",
+  "modulo_odoo": "contacts",
+  "requiere_odoo": true,
+  "titulo": "Contactos de Odoo",
+  "gancho": "Clientes y proveedores, al día.",
+  "ensena": "Lee los contactos de Odoo validado. Consultas los datos de clientes y proveedores.",
+  "demo": "«Lee los contactos de Odoo».",
+  "texto_pantalla": [
+    "Contactos",
+    "Clientes y proveedores",
+    "Solo lectura"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "contacts list",
+    "address book",
+    "business phone"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

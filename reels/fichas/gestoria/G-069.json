@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-069",
+  "serie": "gestoria",
+  "bloque": "Laboral",
+  "capacidad": "gestoria.laboral.turno_validar",
+  "capacidad_titulo": "Validar cuadrante de turnos",
+  "resumen_capacidad": "Detecta solapes y descanso inferior al minimo indicado.",
+  "area": "laboral",
+  "tema": "laboral",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Validar cuadrante de turnos",
+  "gancho": "Turnos que no deberían pasar.",
+  "ensena": "Detecta solapes y descansos por debajo del mínimo indicado. Revisas el cuadrante antes de aprobarlo.",
+  "demo": "«Valida este cuadrante de turnos».",
+  "texto_pantalla": [
+    "Validar turnos",
+    "Solapes y descansos",
+    "Antes de aprobar"
+  ],
+  "publico": "pymes con empleados",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo revisa y avisa: no modifica nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "work roster",
+    "clock in team",
+    "supervisor planning"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

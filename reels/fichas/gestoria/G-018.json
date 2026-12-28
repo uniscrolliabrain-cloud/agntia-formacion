@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-018",
+  "serie": "gestoria",
+  "bloque": "Empresa",
+  "capacidad": "gestoria.empresa.auditoria_listar",
+  "capacidad_titulo": "Listar eventos de auditoria",
+  "resumen_capacidad": "Devuelve los ultimos eventos de la auditoria interna.",
+  "area": "empresa",
+  "tema": "empresa",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Listar eventos de auditoría",
+  "gancho": "Qué pasó y quién lo hizo.",
+  "ensena": "Devuelve los últimos eventos de la auditoría interna. Ves el rastro de la actividad reciente.",
+  "demo": "«Lista los últimos eventos de auditoría».",
+  "texto_pantalla": [
+    "Eventos de auditoría",
+    "Últimos movimientos",
+    "Rastro claro"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Míralo en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "corporativa suave",
+  "stock": [
+    "server logs screen",
+    "security audit",
+    "office computer"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

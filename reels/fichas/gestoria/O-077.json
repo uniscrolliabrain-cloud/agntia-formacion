@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-077",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.website.sale.order.list",
+  "capacidad_titulo": "Pedidos de tienda online",
+  "resumen_capacidad": "Pedidos y carritos (modulo Odoo Community 19 'website_sale'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "website_sale",
+  "modulo_odoo": "website_sale",
+  "requiere_odoo": true,
+  "titulo": "Pedidos de tienda online (Odoo)",
+  "gancho": "¿Qué pasa en tu tienda online?",
+  "ensena": "Lee los pedidos y carritos abandonados de la tienda online en Odoo. Dejas de adivinar qué se vende.",
+  "demo": "«Lee los pedidos de la tienda online».",
+  "texto_pantalla": [
+    "Tienda online",
+    "Pedidos y carritos",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "online shopping",
+    "ecommerce laptop",
+    "shopping cart"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

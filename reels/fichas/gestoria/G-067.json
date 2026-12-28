@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-067",
+  "serie": "gestoria",
+  "bloque": "Laboral",
+  "capacidad": "gestoria.laboral.finiquito",
+  "capacidad_titulo": "Liquidacion de finiquito",
+  "resumen_capacidad": "Calcula salario de dias trabajados y vacaciones pendientes.",
+  "area": "laboral",
+  "tema": "laboral",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Liquidación de finiquito",
+  "gancho": "Finiquito sin sorpresas.",
+  "ensena": "Calcula el salario de los días trabajados y las vacaciones pendientes. Tienes las cifras antes de revisar el finiquito.",
+  "demo": "«Calcula el finiquito de estos días trabajados y vacaciones pendientes».",
+  "texto_pantalla": [
+    "Finiquito",
+    "Días trabajados",
+    "Vacaciones pendientes"
+  ],
+  "publico": "pymes con empleados",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "farewell office",
+    "payroll papers",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

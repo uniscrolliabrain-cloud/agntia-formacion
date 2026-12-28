@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-072",
+  "serie": "gestoria",
+  "bloque": "Legal",
+  "capacidad": "gestoria.legal.rgpd_registro",
+  "capacidad_titulo": "Borrador de registro RGPD",
+  "resumen_capacidad": "Revisa actividades de tratamiento y campos que faltan.",
+  "area": "legal",
+  "tema": "legal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Borrador de registro RGPD",
+  "gancho": "El registro de tratamientos, más fácil.",
+  "ensena": "Revisa las actividades de tratamiento y marca los campos que faltan. Te sirve de borrador para tu registro.",
+  "demo": "«Revisa estas actividades y dime qué falta en el registro RGPD».",
+  "texto_pantalla": [
+    "Registro RGPD",
+    "Actividades de tratamiento",
+    "Campos que faltan"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Revisa este punto en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "piano suave",
+  "stock": [
+    "privacy documents",
+    "gdpr office",
+    "data protection lock"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

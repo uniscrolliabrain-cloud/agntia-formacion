@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-008",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.account.payment.list",
+  "capacidad_titulo": "Pagos recibidos y emitidos",
+  "resumen_capacidad": "Pagos conciliados con facturas (modulo Odoo Community 19 'account_payment'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "account_payment",
+  "modulo_odoo": "account_payment",
+  "requiere_odoo": true,
+  "titulo": "Pagos de Odoo",
+  "gancho": "¿Quién pagó y quién no?",
+  "ensena": "Lee los pagos recibidos y emitidos, conciliados con facturas en Odoo. Aclaras cobros y pagos.",
+  "demo": "«Lee los pagos conciliados de este mes».",
+  "texto_pantalla": [
+    "Pagos recibidos y emitidos",
+    "Conciliados con facturas",
+    "En Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "online payment",
+    "bank transfer",
+    "finance desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

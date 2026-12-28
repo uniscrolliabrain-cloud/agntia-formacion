@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-070",
+  "serie": "gestoria",
+  "bloque": "Legal",
+  "capacidad": "gestoria.legal.contrato_checklist",
+  "capacidad_titulo": "Checklist de contrato mercantil",
+  "resumen_capacidad": "Revisa clausulas basicas de un contrato propuesto.",
+  "area": "legal",
+  "tema": "legal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Checklist de contrato mercantil",
+  "gancho": "Cláusulas que sí deben estar.",
+  "ensena": "Revisa las cláusulas básicas de un contrato propuesto. Te señala lo que conviene revisar con tu abogado.",
+  "demo": "«Revisa este contrato mercantil con el checklist».",
+  "texto_pantalla": [
+    "Contrato mercantil",
+    "Cláusulas básicas",
+    "Revisión previa"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Revisa este punto en Agntia.",
+  "aviso": "Solo revisa y avisa: no modifica nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "piano suave",
+  "stock": [
+    "business contract",
+    "handshake meeting",
+    "legal papers"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

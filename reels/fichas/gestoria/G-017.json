@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-017",
+  "serie": "gestoria",
+  "bloque": "Contabilidad",
+  "capacidad": "gestoria.contabilidad.ratio_liquidez",
+  "capacidad_titulo": "Ratio de liquidez",
+  "resumen_capacidad": "Calcula activo corriente entre pasivo corriente.",
+  "area": "contabilidad",
+  "tema": "contabilidad",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Ratio de liquidez",
+  "gancho": "¿Puedes pagar lo que debes este año?",
+  "ensena": "Calcula el activo corriente entre el pasivo corriente. Ves si tu empresa respira en el corto plazo.",
+  "demo": "«Calcula el ratio de liquidez con estos datos».",
+  "texto_pantalla": [
+    "Ratio de liquidez",
+    "Activo entre pasivo",
+    "Corto plazo"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "liquidity cash",
+    "finance report",
+    "business desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

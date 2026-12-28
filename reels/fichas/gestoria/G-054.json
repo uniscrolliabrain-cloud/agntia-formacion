@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-054",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.modelo_349",
+  "capacidad_titulo": "Preparacion del modelo 349",
+  "resumen_capacidad": "Agrupa operaciones intracomunitarias declaradas.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Preparación del modelo 349",
+  "gancho": "Operaciones con Europa, declaradas.",
+  "ensena": "Agrupa las operaciones intracomunitarias declaradas. Ordena los datos antes de preparar el 349.",
+  "demo": "«Prepara el modelo 349 con estas operaciones».",
+  "texto_pantalla": [
+    "Modelo 349",
+    "Operaciones intracomunitarias",
+    "Datos agrupados"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "europe map",
+    "shipping invoices",
+    "international trade"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

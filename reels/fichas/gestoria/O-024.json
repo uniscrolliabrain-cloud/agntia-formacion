@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-024",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.hr.expense.list",
+  "capacidad_titulo": "Leer gastos de empleados",
+  "resumen_capacidad": "Gastos y notas de gasto (modulo Odoo Community 19 'hr_expense'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "hr_expense",
+  "modulo_odoo": "hr_expense",
+  "requiere_odoo": true,
+  "titulo": "Gastos de empleados (Odoo)",
+  "gancho": "Notas de gasto, sin revisar a mano.",
+  "ensena": "Lee los gastos y notas de gasto de empleados en Odoo. Ves qué hay pendiente.",
+  "demo": "«Lee los gastos de empleados».",
+  "texto_pantalla": [
+    "Gastos de empleados",
+    "Notas de gasto",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "expense receipts",
+    "business travel",
+    "receipts tray"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

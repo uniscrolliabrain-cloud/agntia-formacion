@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-017",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.delivery.carrier.list",
+  "capacidad_titulo": "Leer transportistas",
+  "resumen_capacidad": "Metodos de envio y tarifas (modulo Odoo Community 19 'delivery'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "delivery",
+  "modulo_odoo": "delivery",
+  "requiere_odoo": true,
+  "titulo": "Transportistas (Odoo)",
+  "gancho": "¿Con quién envías?",
+  "ensena": "Lee los métodos de envío y tarifas de Odoo. Consultas tus transportistas conectados.",
+  "demo": "«Lee los transportistas y sus tarifas».",
+  "texto_pantalla": [
+    "Transportistas",
+    "Tarifas de envío",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "delivery van",
+    "parcel shipping",
+    "warehouse boxes"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

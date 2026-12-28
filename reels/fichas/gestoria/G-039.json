@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-039",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.calendario",
+  "capacidad_titulo": "Calendario de obligaciones",
+  "resumen_capacidad": "Propone obligaciones fiscales, laborales y societarias desde el perfil de empresa.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Calendario de obligaciones",
+  "gancho": "Tus impuestos, con fecha.",
+  "ensena": "Propone las obligaciones fiscales, laborales y societarias según el perfil de tu empresa. Sabes qué toca y cuándo.",
+  "demo": "«Prepara el calendario de obligaciones de mi empresa».",
+  "texto_pantalla": [
+    "Calendario de obligaciones",
+    "Fiscal, laboral y societario",
+    "Según tu empresa"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "calendar deadline",
+    "tax calendar",
+    "desk planner"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

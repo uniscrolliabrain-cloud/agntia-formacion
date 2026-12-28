@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-056",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.motor_130",
+  "capacidad_titulo": "Motor acotado del modelo 130",
+  "resumen_capacidad": "Ejecuta el motor AEAT 2026 del 130 (autonomo, estimacion directa normal) sin persistir.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Motor del modelo 130",
+  "gancho": "El 130, calculado con el motor AEAT.",
+  "ensena": "Calcula el modelo 130 para autónomo en estimación directa normal con datos oficiales 2026. Solo calcula: no guarda nada.",
+  "demo": "«Calcula el modelo 130 de este trimestre».",
+  "texto_pantalla": [
+    "Modelo 130",
+    "Motor AEAT 2026",
+    "No guarda nada"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "freelancer tax",
+    "calculator office",
+    "spanish forms"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

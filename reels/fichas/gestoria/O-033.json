@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-033",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.l10n_es.sii.status",
+  "capacidad_titulo": "Estado SII",
+  "resumen_capacidad": "Presentaciones y libros del SII (modulo Odoo Community 19 'l10n_es_edi_sii'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "l10n_es_edi_sii",
+  "modulo_odoo": "l10n_es_edi_sii",
+  "requiere_odoo": true,
+  "titulo": "Estado SII",
+  "gancho": "¿Tus libros del SII están al día?",
+  "ensena": "Lee las presentaciones y libros del SII en Odoo. Consultas el estado sin entrar en la AEAT.",
+  "demo": "«Lee el estado del SII».",
+  "texto_pantalla": [
+    "Estado SII",
+    "Presentaciones y libros",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "spanish tax papers",
+    "computer report",
+    "accounting desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

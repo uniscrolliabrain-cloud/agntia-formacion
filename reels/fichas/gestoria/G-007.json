@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-007",
+  "serie": "gestoria",
+  "bloque": "Contabilidad",
+  "capacidad": "gestoria.contabilidad.asiento_validar",
+  "capacidad_titulo": "Validar asiento borrador",
+  "resumen_capacidad": "Comprueba lineas, debe, haber y equilibrio de un asiento.",
+  "area": "contabilidad",
+  "tema": "contabilidad",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Validar asiento borrador",
+  "gancho": "¿Cuadra tu asiento?",
+  "ensena": "Comprueba líneas, debe, haber y equilibrio de un asiento. Te dice qué falla antes de contabilizarlo.",
+  "demo": "«Valida este asiento borrador».",
+  "texto_pantalla": [
+    "¿Cuadra?",
+    "Debe y haber",
+    "Aviso antes de guardar"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo revisa y avisa: no modifica nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "accounting ledger",
+    "bookkeeping desk",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

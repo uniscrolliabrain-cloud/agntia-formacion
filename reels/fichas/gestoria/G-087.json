@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-087",
+  "serie": "gestoria",
+  "bloque": "VeriFactu",
+  "capacidad": "gestoria.verifactu.registro_anulacion",
+  "capacidad_titulo": "Registro de anulacion VeriFactu",
+  "resumen_capacidad": "Construye un RegistroAnulacion completo con huella y encadenamiento.",
+  "area": "verifactu",
+  "tema": "verifactu",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Registro de anulación VeriFactu",
+  "gancho": "El registro de anulación, completo.",
+  "ensena": "Construye un registro de anulación con su huella y su encadenamiento. Queda listo para que tú lo revises.",
+  "demo": "«Construye el registro de anulación de esta factura».",
+  "texto_pantalla": [
+    "Registro de anulación",
+    "Huella y encadenamiento",
+    "Sin enviar a AEAT"
+  ],
+  "publico": "autónomos y pymes con obligación VeriFactu",
+  "cta": "Prepara tu VeriFactu con Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "cancelled invoice",
+    "red stamp",
+    "accounting desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

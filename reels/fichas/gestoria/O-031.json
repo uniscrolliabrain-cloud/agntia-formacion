@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-031",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.l10n_es.facturae.preview",
+  "capacidad_titulo": "Previsualizar Facturae",
+  "resumen_capacidad": "Generar borrador Facturae (modulo Odoo Community 19 'l10n_es_edi_facturae'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "l10n_es_edi_facturae",
+  "modulo_odoo": "l10n_es_edi_facturae",
+  "requiere_odoo": true,
+  "titulo": "Previsualizar Facturae",
+  "gancho": "Facturae listo para verlo.",
+  "ensena": "Genera un borrador Facturae desde Odoo. No lo envía: puedes revisar el contenido antes.",
+  "demo": "«Previsualiza esta factura en Facturae».",
+  "texto_pantalla": [
+    "Borrador Facturae",
+    "Solo previsualizar",
+    "Tú revisas"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "electronic invoice",
+    "pdf document",
+    "computer office"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

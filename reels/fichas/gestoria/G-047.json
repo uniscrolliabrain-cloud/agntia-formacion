@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-047",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.modelo_115",
+  "capacidad_titulo": "Preparacion del modelo 115",
+  "resumen_capacidad": "Agrupa retenciones de arrendamientos por contraparte.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Preparación del modelo 115",
+  "gancho": "Alquileres: sus retenciones, en orden.",
+  "ensena": "Agrupa las retenciones de arrendamientos por contraparte. Prepara el borrador sin repasar facturas una a una.",
+  "demo": "«Prepara el modelo 115 con estos alquileres».",
+  "texto_pantalla": [
+    "Modelo 115",
+    "Retenciones de alquiler",
+    "Por contraparte"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "rental contract",
+    "apartment keys",
+    "tax paperwork"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

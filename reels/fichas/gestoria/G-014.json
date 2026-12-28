@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-014",
+  "serie": "gestoria",
+  "bloque": "Contabilidad",
+  "capacidad": "gestoria.contabilidad.pgc_cuenta",
+  "capacidad_titulo": "Validar codigo de cuenta PGC",
+  "resumen_capacidad": "Comprueba estructura y grupo de un codigo de cuenta espanol.",
+  "area": "contabilidad",
+  "tema": "contabilidad",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Validar código de cuenta PGC",
+  "gancho": "¿Ese código de cuenta existe?",
+  "ensena": "Comprueba la estructura y el grupo de un código de cuenta español. Evitas usar una cuenta que no toca.",
+  "demo": "«Valida el código de cuenta 430».",
+  "texto_pantalla": [
+    "Código de cuenta",
+    "Estructura PGC",
+    "Comprobación rápida"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo revisa y avisa: no modifica nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "accounting chart",
+    "numbers screen",
+    "desk calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

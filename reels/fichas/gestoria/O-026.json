@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-026",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.hr.leave.list",
+  "capacidad_titulo": "Leer ausencias y vacaciones",
+  "resumen_capacidad": "Solicitudes y saldos (modulo Odoo Community 19 'hr_holidays'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "hr_holidays",
+  "modulo_odoo": "hr_holidays",
+  "requiere_odoo": true,
+  "titulo": "Ausencias y vacaciones (Odoo)",
+  "gancho": "Vacaciones solicitadas, a la vista.",
+  "ensena": "Lee solicitudes y saldos de ausencias de Odoo. Consultas el calendario de ausencias conectado.",
+  "demo": "«Lee las ausencias y vacaciones».",
+  "texto_pantalla": [
+    "Ausencias",
+    "Solicitudes y saldos",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "vacation calendar",
+    "beach umbrella",
+    "team planning"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

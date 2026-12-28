@@ -1,0 +1,200 @@
+[
+  {
+    "capacidad": "gestoria.laboral.ausencia_saldo",
+    "titulo": "Saldo de vacaciones",
+    "gancho": "¿Cuántos días le quedan?",
+    "ensena": "Calcula los días permitidos, disfrutados y pendientes según la política de la empresa. Lo ves sin abrir tres hojas.",
+    "demo": "«Calcula el saldo de vacaciones de esta persona».",
+    "texto": ["Saldo de vacaciones", "Permitidos y disfrutados", "Días restantes"],
+    "stock": ["calendar vacation", "beach holiday", "planning note"]
+  },
+  {
+    "capacidad": "gestoria.laboral.ausencia_solape",
+    "titulo": "Solape de ausencias",
+    "gancho": "¿Se pisan las vacaciones?",
+    "ensena": "Detecta si una ausencia choca con otras ya aprobadas. Evitas quedarte sin cobertura sin darte cuenta.",
+    "demo": "«Comprueba si esta ausencia solapa con otras».",
+    "texto": ["Solape de ausencias", "Vacaciones y bajas", "Aviso temprano"],
+    "stock": ["calendar conflict", "team planning", "wall calendar"]
+  },
+  {
+    "capacidad": "gestoria.laboral.cierre_jornada",
+    "titulo": "Cierre de jornada",
+    "gancho": "Horas trabajadas, cerradas.",
+    "ensena": "Ejecuta el cierre de jornada sobre una foto de los fichajes. Ves el resultado antes de guardar.",
+    "demo": "«Haz el cierre de jornada con estos fichajes».",
+    "texto": ["Cierre de jornada", "Sobre los fichajes", "Sin guardar cambios"],
+    "stock": ["time clock", "employee schedule", "office desk"]
+  },
+  {
+    "capacidad": "gestoria.laboral.contrato_checklist",
+    "titulo": "Checklist de contrato laboral",
+    "gancho": "Antes de firmar, repasa el contrato.",
+    "ensena": "Lista las comprobaciones básicas según la modalidad de contrato. Te avisa de lo que falta.",
+    "demo": "«Revisa el checklist de este contrato laboral».",
+    "texto": ["Checklist laboral", "Según la modalidad", "Antes de firmar"],
+    "stock": ["signing contract", "employment papers", "office meeting"]
+  },
+  {
+    "capacidad": "gestoria.laboral.cotizacion",
+    "titulo": "Cuotas de cotización",
+    "gancho": "¿Cuánto cuesta la nómina de verdad?",
+    "ensena": "Calcula la cuota de empresa y trabajador con los tipos que indiques. Ves el coste total de la plantilla.",
+    "demo": "«Calcula las cuotas de cotización de esta nómina».",
+    "texto": ["Cuotas de cotización", "Empresa y trabajador", "Coste real"],
+    "stock": ["payslip", "payroll calculator", "spain social security"]
+  },
+  {
+    "capacidad": "gestoria.laboral.fichaje_emparejar",
+    "titulo": "Emparejar fichajes",
+    "gancho": "Entradas, salidas y minutos netos.",
+    "ensena": "Empareja fichajes y calcula minutos netos e incidencias. Detecta quién olvidó fichar la salida.",
+    "demo": "«Empareja estos fichajes y calcula los minutos netos».",
+    "texto": ["Entradas y salidas", "Minutos netos", "Incidencias claras"],
+    "stock": ["time clock machine", "office employees", "work schedule"]
+  },
+  {
+    "capacidad": "gestoria.laboral.fichaje_minutos",
+    "titulo": "Minutos netos de fichaje",
+    "gancho": "¿Cuánto duró la jornada de verdad?",
+    "ensena": "Calcula minutos brutos, pausa y netos de un intervalo. Sin restar de cabeza.",
+    "demo": "«Calcula los minutos netos de 08:00 a 15:30 con 30 minutos de pausa».",
+    "texto": ["Minutos netos", "Brutos menos pausa", "Sin calcular a mano"],
+    "stock": ["wristwatch clock", "office clock", "timesheet"]
+  },
+  {
+    "capacidad": "gestoria.laboral.finiquito",
+    "titulo": "Liquidación de finiquito",
+    "gancho": "Finiquito sin sorpresas.",
+    "ensena": "Calcula el salario de los días trabajados y las vacaciones pendientes. Tienes las cifras antes de revisar el finiquito.",
+    "demo": "«Calcula el finiquito de estos días trabajados y vacaciones pendientes».",
+    "texto": ["Finiquito", "Días trabajados", "Vacaciones pendientes"],
+    "stock": ["farewell office", "payroll papers", "calculator"]
+  },
+  {
+    "capacidad": "gestoria.laboral.turno_cobertura",
+    "titulo": "Cobertura de turnos",
+    "gancho": "¿Queda alguien sin cubrir?",
+    "ensena": "Calcula personas asignadas y huecos por día. Ves los días cojos del cuadrante antes de publicarlo.",
+    "demo": "«Calcula la cobertura de los turnos de la semana».",
+    "texto": ["Cobertura de turnos", "Asignados y huecos", "Día por día"],
+    "stock": ["shift schedule", "team roster", "work planning"]
+  },
+  {
+    "capacidad": "gestoria.laboral.turno_validar",
+    "titulo": "Validar cuadrante de turnos",
+    "gancho": "Turnos que no deberían pasar.",
+    "ensena": "Detecta solapes y descansos por debajo del mínimo indicado. Revisas el cuadrante antes de aprobarlo.",
+    "demo": "«Valida este cuadrante de turnos».",
+    "texto": ["Validar turnos", "Solapes y descansos", "Antes de aprobar"],
+    "stock": ["work roster", "clock in team", "supervisor planning"]
+  },
+  {
+    "capacidad": "gestoria.legal.contrato_checklist",
+    "titulo": "Checklist de contrato mercantil",
+    "gancho": "Cláusulas que sí deben estar.",
+    "ensena": "Revisa las cláusulas básicas de un contrato propuesto. Te señala lo que conviene revisar con tu abogado.",
+    "demo": "«Revisa este contrato mercantil con el checklist».",
+    "texto": ["Contrato mercantil", "Cláusulas básicas", "Revisión previa"],
+    "stock": ["business contract", "handshake meeting", "legal papers"]
+  },
+  {
+    "capacidad": "gestoria.legal.retencion_plan",
+    "titulo": "Plan de conservación documental",
+    "gancho": "¿Cuánto tiempo guardar cada papel?",
+    "ensena": "Calcula los plazos generales fiscales, mercantiles y laborales. Sabes qué puedes guardar y hasta cuándo.",
+    "demo": "«Prepara el plan de conservación documental».",
+    "texto": ["Conservar documentos", "Fiscal, mercantil y laboral", "Plazos generales"],
+    "stock": ["archive boxes", "files cabinet", "old documents"]
+  },
+  {
+    "capacidad": "gestoria.legal.rgpd_registro",
+    "titulo": "Borrador de registro RGPD",
+    "gancho": "El registro de tratamientos, más fácil.",
+    "ensena": "Revisa las actividades de tratamiento y marca los campos que faltan. Te sirve de borrador para tu registro.",
+    "demo": "«Revisa estas actividades y dime qué falta en el registro RGPD».",
+    "texto": ["Registro RGPD", "Actividades de tratamiento", "Campos que faltan"],
+    "stock": ["privacy documents", "gdpr office", "data protection lock"]
+  },
+  {
+    "capacidad": "gestoria.empresa.auditoria_listar",
+    "titulo": "Listar eventos de auditoría",
+    "gancho": "Qué pasó y quién lo hizo.",
+    "ensena": "Devuelve los últimos eventos de la auditoría interna. Ves el rastro de la actividad reciente.",
+    "demo": "«Lista los últimos eventos de auditoría».",
+    "texto": ["Eventos de auditoría", "Últimos movimientos", "Rastro claro"],
+    "stock": ["server logs screen", "security audit", "office computer"]
+  },
+  {
+    "capacidad": "gestoria.empresa.auditoria_resumen",
+    "titulo": "Resumen de auditoría",
+    "gancho": "¿La cadena de auditoría está entera?",
+    "ensena": "Cuenta los eventos y comprueba la cadena de hashes. Detecta si algo se rompió.",
+    "demo": "«Resume la auditoría y verifica la cadena».",
+    "texto": ["Resumen de auditoría", "Cadena de hashes", "Todo o alerta"],
+    "stock": ["data integrity", "code screen", "security check"]
+  },
+  {
+    "capacidad": "gestoria.empresa.calendario_ics",
+    "titulo": "Agenda interna ICS",
+    "gancho": "Tus vencimientos, en tu calendario.",
+    "ensena": "Exporta los vencimientos nominales de los expedientes en formato ICS. Los importas en tu agenda en un clic.",
+    "demo": "«Exporta los vencimientos en ICS».",
+    "texto": ["Vencimientos", "Formato ICS", "En tu calendario"],
+    "stock": ["digital calendar", "reminder phone", "desk planner"]
+  },
+  {
+    "capacidad": "gestoria.empresa.dashboard",
+    "titulo": "Panel de negocio",
+    "gancho": "¿Tus números son fiables?",
+    "ensena": "Calcula métricas explicables y la calidad de los datos a partir de tus registros locales. Ves lo que hay y lo que falta.",
+    "demo": "«Enseña el panel de negocio y la calidad de los datos».",
+    "texto": ["Panel de negocio", "Métricas explicables", "Calidad del dato"],
+    "stock": ["dashboard screen", "chart analytics", "business laptop"]
+  },
+  {
+    "capacidad": "gestoria.empresa.documentos_listar",
+    "titulo": "Listar documentos",
+    "gancho": "Tus documentos, con su huella.",
+    "ensena": "Lista los documentos guardados con su hash y su estado. Sabes qué tienes y qué está completo.",
+    "demo": "«Lista los documentos guardados con su estado».",
+    "texto": ["Documentos guardados", "Hash y estado", "Todo localizado"],
+    "stock": ["document folder", "digital files", "desk documents"]
+  },
+  {
+    "capacidad": "gestoria.empresa.expediente_resumen",
+    "titulo": "Resumen de expediente",
+    "gancho": "Un expediente, con su rastro entero.",
+    "ensena": "Devuelve un expediente y su trazabilidad de auditoría. Ves su historia completa.",
+    "demo": "«Resume el expediente y su trazabilidad».",
+    "texto": ["Resumen de expediente", "Trazabilidad", "Todo su rastro"],
+    "stock": ["case files", "paper binder", "office desk"]
+  },
+  {
+    "capacidad": "gestoria.empresa.expedientes_listar",
+    "titulo": "Listar expedientes",
+    "gancho": "¿Qué tienes abierto?",
+    "ensena": "Lista los expedientes internos de la empresa. Tienes la vista general en segundos.",
+    "demo": "«Lista los expedientes internos».",
+    "texto": ["Expedientes abiertos", "Listado interno", "Vista general"],
+    "stock": ["office folders", "task board", "case files"]
+  },
+  {
+    "capacidad": "gestoria.empresa.exportar_resumen",
+    "titulo": "Resumen de exportación",
+    "gancho": "Exporta sin volcar todo.",
+    "ensena": "Cuenta los objetos del expediente sin copiar todo el contenido. Revisas qué incluye antes de exportar.",
+    "demo": "«Dame el resumen de exportación del expediente».",
+    "texto": ["Resumen de exportación", "Qué entra", "Sin volcar todo"],
+    "stock": ["export files", "archive download", "folder documents"]
+  },
+  {
+    "capacidad": "gestoria.empresa.informes_listar",
+    "titulo": "Listar informes",
+    "gancho": "Todos tus informes guardados.",
+    "ensena": "Lista los informes guardados de la empresa. Encuentras el que buscas sin abrir carpetas.",
+    "demo": "«Lista los informes guardados».",
+    "texto": ["Informes guardados", "Listado ordenado", "Sin abrir carpetas"],
+    "stock": ["report printout", "charts stack", "office desk"]
+  }
+]

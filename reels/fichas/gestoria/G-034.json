@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-034",
+  "serie": "gestoria",
+  "bloque": "Facturación y cobros",
+  "capacidad": "gestoria.factura.numero_preview",
+  "capacidad_titulo": "Vista previa de numeracion",
+  "resumen_capacidad": "Propone el siguiente numero de serie sin reservarlo ni asignarlo.",
+  "area": "facturacion",
+  "tema": "factura",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Vista previa de numeración",
+  "gancho": "El siguiente número, sin reservarlo.",
+  "ensena": "Propone el próximo número de la serie sin reservarlo ni asignarlo. Ves la serie antes de emitir.",
+  "demo": "«¿Qué número toca en la serie de facturas 2026?».",
+  "texto_pantalla": [
+    "Siguiente número",
+    "Solo vista previa",
+    "No reserva nada"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide esta revisión en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "numbered documents",
+    "invoice book",
+    "office printing"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

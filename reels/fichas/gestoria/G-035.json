@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-035",
+  "serie": "gestoria",
+  "bloque": "Facturación y cobros",
+  "capacidad": "gestoria.factura.rectificativa_calcular",
+  "capacidad_titulo": "Diferencia de rectificativa",
+  "resumen_capacidad": "Compara importes originales y nuevos de una rectificativa.",
+  "area": "facturacion",
+  "tema": "factura",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Diferencia de rectificativa",
+  "gancho": "Cambiar una factura sin perder el hilo.",
+  "ensena": "Compara los importes originales con los nuevos de una rectificativa. Ves la diferencia antes de prepararla.",
+  "demo": "«Calcula la diferencia de la factura original a la nueva».",
+  "texto_pantalla": [
+    "Original frente a nueva",
+    "Diferencia clara",
+    "Rectificativa"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide esta revisión en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "paperwork correction",
+    "invoice edit",
+    "office hand"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

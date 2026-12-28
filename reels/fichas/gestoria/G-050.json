@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-050",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.modelo_190",
+  "capacidad_titulo": "Preparacion del modelo 190",
+  "resumen_capacidad": "Resumen anual de retenciones de trabajo y profesionales.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Preparación del modelo 190",
+  "gancho": "El resumen anual de retenciones.",
+  "ensena": "Resume las retenciones de trabajo y profesionales del año. Llegas al modelo con los datos agrupados.",
+  "demo": "«Prepara el modelo 190 del año».",
+  "texto_pantalla": [
+    "Modelo 190",
+    "Retenciones anuales",
+    "Trabajo y profesionales"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "annual tax summary",
+    "office file",
+    "calendar"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

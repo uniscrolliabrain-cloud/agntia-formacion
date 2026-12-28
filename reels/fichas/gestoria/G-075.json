@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-075",
+  "serie": "gestoria",
+  "bloque": "VeriFactu",
+  "capacidad": "gestoria.verifactu.checklist",
+  "capacidad_titulo": "Checklist de preparacion VeriFactu",
+  "resumen_capacidad": "Lista de comprobacion tecnica y documental de adaptacion.",
+  "area": "verifactu",
+  "tema": "verifactu",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Checklist de preparación VeriFactu",
+  "gancho": "¿Listo para VeriFactu?",
+  "ensena": "Te da la lista de comprobación técnica y documental para adaptarte. Mantener el criterio ordenado ayuda a llegar.",
+  "demo": "«Dame el checklist de preparación VeriFactu».",
+  "texto_pantalla": [
+    "Checklist VeriFactu",
+    "Técnico y documental",
+    "Paso a paso"
+  ],
+  "publico": "autónomos y pymes con obligación VeriFactu",
+  "cta": "Prepara tu VeriFactu con Agntia.",
+  "aviso": "Calcula o prepara en local. No firma ni envía nada a la AEAT.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "checklist clipboard",
+    "spanish invoice",
+    "office planning"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

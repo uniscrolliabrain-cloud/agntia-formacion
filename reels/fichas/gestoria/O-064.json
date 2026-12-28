@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-064",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.repair.order.list",
+  "capacidad_titulo": "Leer ordenes de reparacion",
+  "resumen_capacidad": "Reparaciones y su estado (modulo Odoo Community 19 'repair'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "repair",
+  "modulo_odoo": "repair",
+  "requiere_odoo": true,
+  "titulo": "Órdenes de reparación (Odoo)",
+  "gancho": "¿Qué está en reparación?",
+  "ensena": "Lee las reparaciones y su estado en Odoo. Sigues los trabajos del taller conectado.",
+  "demo": "«Lee las órdenes de reparación».",
+  "texto_pantalla": [
+    "Reparaciones",
+    "Estado del trabajo",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "repair workshop",
+    "screwdriver hands",
+    "broken device"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

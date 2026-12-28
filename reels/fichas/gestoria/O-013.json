@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-013",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.crm.lead.list",
+  "capacidad_titulo": "Leer oportunidades",
+  "resumen_capacidad": "Oportunidades y embudo comercial (modulo Odoo Community 19 'crm'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "crm",
+  "modulo_odoo": "crm",
+  "requiere_odoo": true,
+  "titulo": "Oportunidades comerciales (Odoo)",
+  "gancho": "¿Qué ventas tienes abiertas?",
+  "ensena": "Lee las oportunidades del embudo comercial en Odoo. Ves qué negocios siguen vivos.",
+  "demo": "«Lee las oportunidades abiertas».",
+  "texto_pantalla": [
+    "Oportunidades",
+    "Embudo comercial",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "sales pipeline",
+    "business meeting",
+    "crm screen"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

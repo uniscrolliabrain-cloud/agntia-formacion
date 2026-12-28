@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-016",
+  "serie": "gestoria",
+  "bloque": "Contabilidad",
+  "capacidad": "gestoria.contabilidad.ratio_endeudamiento",
+  "capacidad_titulo": "Ratio de endeudamiento",
+  "resumen_capacidad": "Calcula deuda total sobre patrimonio neto en porcentaje.",
+  "area": "contabilidad",
+  "tema": "contabilidad",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Ratio de endeudamiento",
+  "gancho": "¿Cuánto dependes del banco?",
+  "ensena": "Calcula la deuda total sobre el patrimonio neto en porcentaje. Ves tu nivel de endeudamiento.",
+  "demo": "«Calcula el ratio de endeudamiento con esta deuda y patrimonio».",
+  "texto_pantalla": [
+    "Ratio de endeudamiento",
+    "Deuda sobre patrimonio",
+    "En porcentaje"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "debt finance",
+    "balance sheet",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-036",
+  "serie": "gestoria",
+  "bloque": "Facturación y cobros",
+  "capacidad": "gestoria.factura.retencion",
+  "capacidad_titulo": "Retencion sobre factura",
+  "resumen_capacidad": "Calcula retencion y neto sobre una base.",
+  "area": "facturacion",
+  "tema": "factura",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Retención sobre factura",
+  "gancho": "¿Cuánto retiene y cuánto te pagan?",
+  "ensena": "Calcula la retención y el neto sobre una base. Sabes lo que cobras de verdad.",
+  "demo": "«Calcula la retención del 15 % sobre una base de 1.000 euros».",
+  "texto_pantalla": [
+    "Retención y neto",
+    "Lo que cobras",
+    "Base clara"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide esta revisión en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "payslip invoice",
+    "payroll papers",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-073",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.stock.quant.list",
+  "capacidad_titulo": "Leer existencias",
+  "resumen_capacidad": "Cuantos por producto y ubicacion (modulo Odoo Community 19 'stock'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "stock",
+  "modulo_odoo": "stock",
+  "requiere_odoo": true,
+  "titulo": "Existencias (Odoo)",
+  "gancho": "¿Cuánto stock tienes de verdad?",
+  "ensena": "Lee las existencias por producto y ubicación en Odoo. Ves el inventario real sin contar a mano.",
+  "demo": "«Lee las existencias de este producto».",
+  "texto_pantalla": [
+    "Existencias",
+    "Por producto y ubicación",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "warehouse shelves",
+    "inventory boxes",
+    "barcode stock"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

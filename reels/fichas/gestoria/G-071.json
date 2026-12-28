@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-071",
+  "serie": "gestoria",
+  "bloque": "Legal",
+  "capacidad": "gestoria.legal.retencion_plan",
+  "capacidad_titulo": "Plan de conservacion documental",
+  "resumen_capacidad": "Calcula plazos generales fiscales, mercantiles y laborales.",
+  "area": "legal",
+  "tema": "legal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Plan de conservación documental",
+  "gancho": "¿Cuánto tiempo guardar cada papel?",
+  "ensena": "Calcula los plazos generales fiscales, mercantiles y laborales. Sabes qué puedes guardar y hasta cuándo.",
+  "demo": "«Prepara el plan de conservación documental».",
+  "texto_pantalla": [
+    "Conservar documentos",
+    "Fiscal, mercantil y laboral",
+    "Plazos generales"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Revisa este punto en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "piano suave",
+  "stock": [
+    "archive boxes",
+    "files cabinet",
+    "old documents"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

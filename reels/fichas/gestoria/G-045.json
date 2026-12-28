@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-045",
+  "serie": "gestoria",
+  "bloque": "Fiscal",
+  "capacidad": "gestoria.fiscal.modelo_100",
+  "capacidad_titulo": "Preparacion del modelo 100",
+  "resumen_capacidad": "Resumen anual y bloqueos del expediente de renta; no calcula cuota.",
+  "area": "fiscal",
+  "tema": "fiscal",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Preparación del modelo 100",
+  "gancho": "La renta, preparada sin prisas.",
+  "ensena": "Resume el ejercicio y marca los bloqueos del expediente de renta. No calcula la cuota: prepara lo que falta.",
+  "demo": "«Prepara el modelo 100 de este ejercicio».",
+  "texto_pantalla": [
+    "Modelo 100",
+    "Resumen y bloqueos",
+    "No calcula la cuota"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide este cálculo en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "tax return",
+    "spanish forms",
+    "paperwork desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

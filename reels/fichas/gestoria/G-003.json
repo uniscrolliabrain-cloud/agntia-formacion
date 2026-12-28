@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-003",
+  "serie": "gestoria",
+  "bloque": "Facturación y cobros",
+  "capacidad": "gestoria.cobro.recordatorios",
+  "capacidad_titulo": "Plan de recordatorios",
+  "resumen_capacidad": "Propone acciones de recordatorio por tramos sin enviar nada.",
+  "area": "facturacion",
+  "tema": "cobro",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Plan de recordatorios",
+  "gancho": "Cobra sin escribir a mano.",
+  "ensena": "Propone qué recordatorio enviar a cada cliente según el tramo de deuda. Tú revisas y decides; Agntia no envía nada.",
+  "demo": "«Prepara el plan de recordatorios de los saldos vencidos».",
+  "texto_pantalla": [
+    "Plan de recordatorios",
+    "Por tramos",
+    "No envía nada"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide esta revisión en Agntia.",
+  "aviso": "Prepara un borrador para que lo revises: no envía, no firma y no presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Entrevista",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "writing email laptop",
+    "phone message",
+    "office desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

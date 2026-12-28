@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-004",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.account.edi.ubl.list",
+  "capacidad_titulo": "Facturas UBL/CII",
+  "resumen_capacidad": "Documentos electronicos UBL y CII (modulo Odoo Community 19 'account_edi_ubl_cii'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "account_edi_ubl_cii",
+  "modulo_odoo": "account_edi_ubl_cii",
+  "requiere_odoo": true,
+  "titulo": "Facturas UBL y CII",
+  "gancho": "Tus facturas electrónicas, listadas.",
+  "ensena": "Lista los documentos electrónicos UBL y CII de Odoo. Ves qué facturas electrónicas tienes.",
+  "demo": "«Lista las facturas UBL y CII».",
+  "texto_pantalla": [
+    "Facturas UBL/CII",
+    "Documentos electrónicos",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "electronic invoice",
+    "xml file",
+    "computer office"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

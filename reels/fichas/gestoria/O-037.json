@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-037",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.l10n_es.verifactu.pos.list",
+  "capacidad_titulo": "VeriFactu en TPV",
+  "resumen_capacidad": "Documentos VeriFactu de punto de venta (modulo Odoo Community 19 'l10n_es_edi_verifactu_pos'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "l10n_es_edi_verifactu_pos",
+  "modulo_odoo": "l10n_es_edi_verifactu_pos",
+  "requiere_odoo": true,
+  "titulo": "VeriFactu en TPV (Odoo)",
+  "gancho": "VeriFactu del mostrador.",
+  "ensena": "Lee los documentos VeriFactu del punto de venta en Odoo. Consultas los tickets emitidos.",
+  "demo": "«Lee los documentos VeriFactu del TPV».",
+  "texto_pantalla": [
+    "VeriFactu en TPV",
+    "Tickets emitidos",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "shop cashier",
+    "pos terminal",
+    "receipt"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

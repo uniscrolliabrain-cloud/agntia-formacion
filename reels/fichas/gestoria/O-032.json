@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-032",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.l10n_es.pos.list",
+  "capacidad_titulo": "IVA en TPV espanol",
+  "resumen_capacidad": "Mapa de impuestos para punto de venta (modulo Odoo Community 19 'l10n_es_pos'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "l10n_es_pos",
+  "modulo_odoo": "l10n_es_pos",
+  "requiere_odoo": true,
+  "titulo": "IVA en TPV español (Odoo)",
+  "gancho": "Los impuestos de tu TPV, claros.",
+  "ensena": "Lee el mapa de impuestos del punto de venta español en Odoo. Compruebas qué impuesto aplica cada producto.",
+  "demo": "«Lee el mapa de impuestos del TPV».",
+  "texto_pantalla": [
+    "IVA en TPV",
+    "Mapa de impuestos",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "shop checkout",
+    "cash register",
+    "receipt hand"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

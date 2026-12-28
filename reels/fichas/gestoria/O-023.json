@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-023",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.hr.employee.list",
+  "capacidad_titulo": "Leer empleados",
+  "resumen_capacidad": "Plantilla y datos laborales basicos (modulo Odoo Community 19 'hr'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "hr",
+  "modulo_odoo": "hr",
+  "requiere_odoo": true,
+  "titulo": "Empleados de Odoo",
+  "gancho": "Tu plantilla, conectada.",
+  "ensena": "Lee la plantilla y los datos laborales básicos de Odoo. Ves empleados y puestos activos.",
+  "demo": "«Lee los empleados activos».",
+  "texto_pantalla": [
+    "Plantilla",
+    "Datos laborales básicos",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "team portrait",
+    "office employees",
+    "hr desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

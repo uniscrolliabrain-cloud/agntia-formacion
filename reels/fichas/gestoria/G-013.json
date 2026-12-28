@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-013",
+  "serie": "gestoria",
+  "bloque": "Contabilidad",
+  "capacidad": "gestoria.contabilidad.margen_explotacion",
+  "capacidad_titulo": "Margen de explotacion",
+  "resumen_capacidad": "Calcula margen y porcentaje con ingresos y costes indicados.",
+  "area": "contabilidad",
+  "tema": "contabilidad",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Margen de explotación",
+  "gancho": "¿Ganas dinero con lo que vendes?",
+  "ensena": "Calcula el margen y su porcentaje con los ingresos y costes que indiques. Tienes una cifra clara para decidir.",
+  "demo": "«Calcula el margen de explotación con estos ingresos y costes».",
+  "texto_pantalla": [
+    "Margen de explotación",
+    "Ingresos menos costes",
+    "En porcentaje"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Prueba este cálculo en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica tranquila",
+  "stock": [
+    "profit chart",
+    "business meeting",
+    "calculator"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

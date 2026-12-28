@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-029",
+  "serie": "gestoria",
+  "bloque": "Facturación y cobros",
+  "capacidad": "gestoria.factura.cambio_divisa",
+  "capacidad_titulo": "Conversion de divisa",
+  "resumen_capacidad": "Convierte un importe por el tipo de cambio indicado.",
+  "area": "facturacion",
+  "tema": "factura",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Conversión de divisa",
+  "gancho": "Factura en euros. Cobra en otra moneda.",
+  "ensena": "Convierte un importe con el tipo de cambio que tú indicas. El resultado queda claro antes de facturar.",
+  "demo": "«Convierte 1.200 dólares a euros con este tipo de cambio».",
+  "texto_pantalla": [
+    "Cambio de divisa",
+    "Tú pones el tipo",
+    "Resultado claro"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide esta revisión en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "world currency",
+    "euro bills",
+    "international business"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

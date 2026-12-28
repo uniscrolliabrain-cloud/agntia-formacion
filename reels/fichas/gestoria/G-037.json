@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-037",
+  "serie": "gestoria",
+  "bloque": "Facturación y cobros",
+  "capacidad": "gestoria.factura.totales_borrador",
+  "capacidad_titulo": "Totales de borrador de factura",
+  "resumen_capacidad": "Calcula base, impuesto, retencion y total por lineas con redondeo HALF_UP.",
+  "area": "facturacion",
+  "tema": "factura",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Totales de borrador",
+  "gancho": "El total de la factura, bien hecho.",
+  "ensena": "Calcula base, impuesto, retención y total por líneas con redondeo correcto. Compruebas el borrador completo.",
+  "demo": "«Calcula los totales del borrador».",
+  "texto_pantalla": [
+    "Base, impuesto y total",
+    "Por líneas",
+    "Redondeo correcto"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide esta revisión en Agntia.",
+  "aviso": "Solo cálculo: no guarda ni presenta nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "invoice total",
+    "calculator office",
+    "accounting papers"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-027",
+  "serie": "gestoria",
+  "bloque": "Facturación y cobros",
+  "capacidad": "gestoria.factura.borrador_chequeo",
+  "capacidad_titulo": "Chequeo de datos de borrador",
+  "resumen_capacidad": "Lista campos que faltan en un borrador de factura.",
+  "area": "facturacion",
+  "tema": "factura",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Chequeo de borrador de factura",
+  "gancho": "Antes de enviar, repasa la factura.",
+  "ensena": "Lista los campos que faltan en un borrador de factura. Evitas devoluciones y retrasos.",
+  "demo": "«Revisa qué le falta al borrador de factura».",
+  "texto_pantalla": [
+    "¿Falta algún dato?",
+    "Chequeo del borrador",
+    "Antes de enviar"
+  ],
+  "publico": "autónomos y pymes",
+  "cta": "Pide esta revisión en Agntia.",
+  "aviso": "Solo revisa y avisa: no modifica nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Dinámico",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "acústica ligera",
+  "stock": [
+    "checklist clipboard",
+    "invoice document",
+    "hand writing desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

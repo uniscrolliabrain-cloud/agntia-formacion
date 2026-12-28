@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "O-028",
+  "serie": "odoo",
+  "bloque": "Odoo 19",
+  "capacidad": "odoo.hr.work.entry.list",
+  "capacidad_titulo": "Leer registros de trabajo",
+  "resumen_capacidad": "Entradas de jornada y ausencias (modulo Odoo Community 19 'hr_work_entry'). Requiere conexion validada y ampliacion del adaptador.",
+  "area": "odoo",
+  "tema": "hr_work_entry",
+  "modulo_odoo": "hr_work_entry",
+  "requiere_odoo": true,
+  "titulo": "Registros de trabajo (Odoo)",
+  "gancho": "Jornada y ausencias, registradas.",
+  "ensena": "Lee las entradas de jornada y las ausencias de Odoo. Consultas los registros del módulo conectado.",
+  "demo": "«Lee los registros de trabajo de este mes».",
+  "texto_pantalla": [
+    "Registros de trabajo",
+    "Jornada y ausencias",
+    "Desde Odoo"
+  ],
+  "publico": "empresas con Odoo 19",
+  "cta": "Conecta tu Odoo y pídelo en Agntia.",
+  "aviso": "Requiere conexión Odoo 19 validada. Sin conexión, avisa y no inventa datos.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "electrónica suave",
+  "stock": [
+    "timesheet paper",
+    "employee schedule",
+    "office desk"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "reel-ficha/1",
+  "id": "G-020",
+  "serie": "gestoria",
+  "bloque": "Empresa",
+  "capacidad": "gestoria.empresa.calendario_ics",
+  "capacidad_titulo": "Agenda interna ICS",
+  "resumen_capacidad": "Exporta los vencimientos nominales de expedientes en formato ICS.",
+  "area": "empresa",
+  "tema": "empresa",
+  "modulo_odoo": null,
+  "requiere_odoo": false,
+  "titulo": "Agenda interna ICS",
+  "gancho": "Tus vencimientos, en tu calendario.",
+  "ensena": "Exporta los vencimientos nominales de los expedientes en formato ICS. Los importas en tu agenda en un clic.",
+  "demo": "«Exporta los vencimientos en ICS».",
+  "texto_pantalla": [
+    "Vencimientos",
+    "Formato ICS",
+    "En tu calendario"
+  ],
+  "publico": "pymes y asesorías",
+  "cta": "Míralo en Agntia.",
+  "aviso": "Solo lectura: no cambia ni guarda nada.",
+  "duracion_objetivo_s": 45,
+  "formato": "1080x1920",
+  "estilo_agntia_code": "Elegante",
+  "voz": "es-ES, cercana, ritmo medio",
+  "musica": "corporativa suave",
+  "stock": [
+    "digital calendar",
+    "reminder phone",
+    "desk planner"
+  ],
+  "estado": "ficha_simple",
+  "guion": null
+}
